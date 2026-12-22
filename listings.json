@@ -1,14 +1,5 @@
 [
   {
-    "listing": "/publications.html",
-    "items": [
-      "/publications/articles/bajaj2025beyond.html",
-      "/publications/articles/mistry2025emergence.html",
-      "/publications/articles/mistry2023comparative.html",
-      "/publications/articles/mistry2021systematic.html"
-    ]
-  },
-  {
     "listing": "/index.html",
     "items": [
       "/posts/autograder.html",
@@ -27,23 +18,42 @@
     ]
   },
   {
-    "listing": "/projects.html",
-    "items": [
-      "/projects/github-streak.html",
-      "/projects/talk-to-a-paper.html",
-      "/projects/ndbev-oauth.html",
-      "/projects/yt-video-annotator.html",
-      "/projects/writes-like-you.html",
-      "/projects/clean-plot.html",
-      "/projects/masters-thesis.html"
-    ]
-  },
-  {
     "listing": "/blog.html",
     "items": [
       "/posts/autograder.html",
       "/posts/experience-with-distributed-training/index.html",
       "/posts/2021-06-15-Cleaning text for NLP tasks.html"
+    ]
+  },
+  {
+    "listing": "/projects.html",
+    "items": [
+      "/projects/ats-resume-checker.html",
+      "/projects/splitter.html",
+      "/projects/yt-video-annotator.html",
+      "/projects/github-streak.html",
+      "/projects/unblunder.html",
+      "/projects/watt-a-beat.html",
+      "/projects/borderless.html",
+      "/projects/unhoard.html",
+      "/projects/article-to-kindle.html",
+      "/projects/writes-like-you.html",
+      "/projects/viz-interest.html",
+      "/projects/autograder.html",
+      "/projects/llamacpp-conversation-viewer.html",
+      "/projects/talk-to-a-file.html",
+      "/projects/nbdev-oauth.html",
+      "/projects/clean-plot.html",
+      "/projects/masters-thesis.html"
+    ]
+  },
+  {
+    "listing": "/publications.html",
+    "items": [
+      "/publications/articles/bajaj2025beyond.html",
+      "/publications/articles/mistry2025emergence.html",
+      "/publications/articles/mistry2023comparative.html",
+      "/publications/articles/mistry2021systematic.html"
     ]
   }
 ]
