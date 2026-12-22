@@ -8,7 +8,7 @@
 
 <meta name="author" content="Deven Mistry">
 <meta name="dcterms.date" content="2026-01-11">
-<meta name="description" content="A browser-only app for tracking shared group expenses and settling up with a simplified list of payments.">
+<meta name="description" content="A free-for-life Splitwise alternative in your browser: no ads, no signup, and no transaction limits.">
 
 <title>Splitter – Deven Mistry</title>
 <style>
@@ -87,9 +87,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-eb42d0c4d57015192adbc64b047abdd5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-36a5ad7bb81d4660f47e9bdb560b44c7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-0667700b6500e19b106f3485a39a8d8f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-36a5ad7bb81d4660f47e9bdb560b44c7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f95e98a2a3c9e049a2f78e450c03db96.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-5a2d3e9caca0d4f2aa64ceeec8a6c55e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-f95e98a2a3c9e049a2f78e450c03db96.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -363,7 +363,7 @@ gtag('config', 'G-W16WSWL8WW', { 'anonymize_ip': true});
       <h1 class="title">Splitter</h1>
                   <div>
         <div class="description">
-          A browser-only app for tracking shared group expenses and settling up with a simplified list of payments.
+          A free-for-life Splitwise alternative in your browser: no ads, no signup, and no transaction limits.
         </div>
       </div>
                               </div>
@@ -403,19 +403,37 @@ gtag('config', 'G-W16WSWL8WW', { 'anonymize_ip': true});
 
 
 <p><a href="https://github.com/deven367/splitter">GitHub</a> · <a href="https://stilltrying.io/splitter/">Live App</a></p>
-<p>Splitter tracks shared expenses for a group and works out the simplest way to settle up. It is a React 18 + Vite app that runs entirely in the browser, with no backend.</p>
+<p>Splitter is a free-for-life Splitwise alternative that tracks shared expenses for a group and works out the simplest way to settle up. Built with React 18 and Vite, it runs entirely in the browser with no backend server.</p>
 <section id="highlights" class="level2">
 <h2 class="anchored" data-anchor-id="highlights">Highlights</h2>
 <ul>
-<li>Data stays in <code>localStorage</code>, or optionally syncs to your own private GitHub repo through a fine-grained token.</li>
-<li>A strict Content Security Policy only allows requests to <code>api.github.com</code>. Sync conflicts offer Keep Local, Use Remote, or Merge.</li>
-<li>Supports groups, members, and equal, percentage, or custom splits, with deterministic cent rounding.</li>
-<li>Suggests a simplified set of settlement payments, tracks payments as they happen, and exports to Excel (<code>.xlsx</code>).</li>
+<li><strong>No ads.</strong> The app shows no ads and loads no ad scripts.</li>
+<li><strong>No transaction limits.</strong> Add as many expenses and payments a day as you need.</li>
+<li><strong>No signup required.</strong> Splitter has no accounts. Open the page and start adding expenses. Only the optional sync needs a GitHub account.</li>
+<li><strong>Unlimited groups and unlimited expenses.</strong> The app puts no cap on either. The only ceiling is storage space.</li>
+<li><strong>No app install required.</strong> Use it directly in the browser.</li>
+<li><strong>No tracking.</strong> The app loads no analytics or third-party scripts. Apart from its own files, the only server it talks to is <code>api.github.com</code>, and only if you turn on sync. A strict Content Security Policy (a browser security rule) blocks every other host.</li>
+<li><strong>Browser storage or private sync.</strong> Data stays in your browser’s built-in storage (<code>localStorage</code>), or optionally syncs to your own private GitHub repository through an access token limited to that repository. If two devices edit at once, you choose Keep Local, Use Remote, or Merge.</li>
+<li><strong>Flexible splits.</strong> Supports groups and members, with equal, percentage, or custom splits, and rounds to the cent the same way every time.</li>
+<li><strong>Settlements and Excel export.</strong> Suggests a simplified set of settlement payments, tracks payments as they happen, and exports to Excel (<code>.xlsx</code>).</li>
 </ul>
+</section>
+<section id="why-i-built-this" class="level2">
+<h2 class="anchored" data-anchor-id="why-i-built-this">Why I built this</h2>
+<p>Splitter was born out of my aversion to Splitwise and my paranoia about it. Its free tier capped me at 4 expenses a day and started showing ads after I added 2. Every other Splitwise alternative I tried was missing something.</p>
+<p>Splitter is my attempt to solve each of those concerns while staying completely free, ad-free, and tracking-free.</p>
 </section>
 <section id="quick-start" class="level2">
 <h2 class="anchored" data-anchor-id="quick-start">Quick Start</h2>
-<p>Use the hosted app at <a href="https://stilltrying.io/splitter/">stilltrying.io/splitter</a>, or run it locally from a clone of the repo:</p>
+<p>Open <a href="https://stilltrying.io/splitter/">stilltrying.io/splitter</a>, add the people in your group, and start adding expenses. There is nothing to set up, and everything is saved in the browser you are using.</p>
+<p>To keep your own copy that syncs across devices, you need a free GitHub account and three steps:</p>
+<ol type="1">
+<li>Fork (copy) <a href="https://github.com/deven367/splitter">the repository</a>, run its deploy workflow, and turn on GitHub Pages to host your copy.</li>
+<li>Create a private repository (an online folder) to hold your data.</li>
+<li>Create a fine-grained access token for that repository and paste it into the settings of your copy.</li>
+</ol>
+<p>The <a href="https://github.com/deven367/splitter#how-to-use-it">step-by-step guide in the README</a> walks through each click.</p>
+<p>For developers, to run the app locally from a clone of the repo:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">npm</span> ci <span class="kw">&amp;&amp;</span> <span class="ex">npm</span> run dev</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 
 
