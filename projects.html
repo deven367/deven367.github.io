@@ -44,7 +44,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-76fa0636f8f0471db87466b1bb44c0ae.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
@@ -84,20 +83,20 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    const listingTargetEl = window.document.querySelector('#listing-portfolio .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title','listing-author','listing-image','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      valueNames: ['listing-project','listing-website','listing-format','listing-engines','listing-language','listing-freeze','listing-title-block-banner','listing-title-block-categories','listing-toc','listing-number-sections','listing-theme','listing-highlight-style','listing-comments','listing-title','listing-description','listing-author','listing-date','listing-categories','listing-path','listing-outputHref','listing-date-modified','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-example','listing-kind','listing-aliases',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description","listing-categories"],
+      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-freeze","listing-title-block-banner","listing-title-block-categories","listing-toc","listing-number-sections","listing-theme","listing-highlight-style","listing-comments","listing-title","listing-description","listing-author","listing-date","listing-categories","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-example","listing-kind","listing-aliases"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+    window['quarto-listings']['listing-portfolio'] = new List('listing-portfolio', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -375,13 +374,13 @@ window.Quarto = {
 <!-- content -->
 <header id="title-block-header" class="quarto-title-block default page-columns page-full">
   <div class="quarto-title-banner page-columns page-full">
-    <div class="quarto-title column-page-left">
+    <div class="quarto-title column-page">
       <h1 class="title">Projects</h1>
                       </div>
   </div>
     
   
-  <div class="quarto-title-meta column-page-left">
+  <div class="quarto-title-meta column-page">
 
       
     
@@ -392,702 +391,172 @@ window.Quarto = {
   </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(17)</span></div><div class="category" data-category="YWdlbnRz">agents <span class="quarto-category-count">(3)</span></div><div class="category" data-category="YW50aHJvcGlj">anthropic <span class="quarto-category-count">(1)</span></div><div class="category" data-category="YXVkaW8=">audio <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Y2FudmFz">canvas <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Y2hlc3M=">chess <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Y2xp">cli <span class="quarto-category-count">(6)</span></div><div class="category" data-category="ZGV2b3Bz">devops <span class="quarto-category-count">(1)</span></div><div class="category" data-category="ZG9ja2Vy">docker <span class="quarto-category-count">(1)</span></div><div class="category" data-category="ZW1iZWRkaW5ncw==">embeddings <span class="quarto-category-count">(1)</span></div><div class="category" data-category="ZXB1Yg==">epub <span class="quarto-category-count">(1)</span></div><div class="category" data-category="ZmluYW5jZQ==">finance <span class="quarto-category-count">(2)</span></div><div class="category" data-category="ZmluZS10dW5pbmc=">fine-tuning <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Z2l0aHVi">github <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Z2l0aHViLWFjdGlvbnM=">github-actions <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Z3B1">gpu <span class="quarto-category-count">(1)</span></div><div class="category" data-category="aHVnZ2luZ2ZhY2U=">huggingface <span class="quarto-category-count">(2)</span></div><div class="category" data-category="aW1taWdyYXRpb24=">immigration <span class="quarto-category-count">(1)</span></div><div class="category" data-category="amF2YXNjcmlwdA==">javascript <span class="quarto-category-count">(2)</span></div><div class="category" data-category="a2luZGxl">kindle <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bGxhbWEtY3Bw">llama-cpp <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bGxtcw==">llms <span class="quarto-category-count">(5)</span></div><div class="category" data-category="bWNw">mcp <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bmJkZXY=">nbdev <span class="quarto-category-count">(2)</span></div><div class="category" data-category="bmxw">nlp <span class="quarto-category-count">(2)</span></div><div class="category" data-category="bm90aW9u">notion <span class="quarto-category-count">(2)</span></div><div class="category" data-category="b2F1dGg=">oauth <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cHl0aG9u">python <span class="quarto-category-count">(14)</span></div><div class="category" data-category="cmVhY3Q=">react <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cmVzZWFyY2g=">research <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cmVzdW1l">resume <span class="quarto-category-count">(1)</span></div><div class="category" data-category="c3FsaXRl">sqlite <span class="quarto-category-count">(1)</span></div><div class="category" data-category="c3RvY2tmaXNo">stockfish <span class="quarto-category-count">(1)</span></div><div class="category" data-category="c3RyZWFtbGl0">streamlit <span class="quarto-category-count">(2)</span></div><div class="category" data-category="dGVhY2hpbmc=">teaching <span class="quarto-category-count">(1)</span></div><div class="category" data-category="dGV4dHVhbA==">textual <span class="quarto-category-count">(1)</span></div><div class="category" data-category="dGtpbnRlcg==">tkinter <span class="quarto-category-count">(1)</span></div><div class="category" data-category="dmlzdWFsaXphdGlvbg==">visualization <span class="quarto-category-count">(2)</span></div><div class="category" data-category="d2ViLWFwcA==">web-app <span class="quarto-category-count">(2)</span></div><div class="category" data-category="d2hpc3Blcg==">whisper <span class="quarto-category-count">(1)</span></div></div></div>
+    
 <!-- main -->
-<main class="content quarto-banner-title-block column-page-left" id="quarto-document-content" tabindex="-1">
-
-
-
-
-
-
-
-
-
-
-<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
-<div class="listing-actions-group">
-   <div class="input-group input-group-sm quarto-listing-sort">
-    <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
-    <select id="listing-listing-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-listing'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
-      <option value="" disabled="" selected="" hidden="">Order By</option>
-      <option value="index" data-direction="asc">Default</option>
-      <option value="listing-date-sort" data-direction="asc">
-        Date - Oldest
-      </option>
-      <option value="listing-date-sort" data-direction="desc">
-        Date - Newest
-      </option>
-      <option value="listing-title" data-direction="asc">
-        Title
-      </option>
-    </select>
-  </div>
-    <div class="input-group input-group-sm quarto-listing-filter">
-      <span class="input-group-text"><i class="bi bi-search"></i></span>
-      <input type="text" class="search form-control" placeholder="Filter">
-    </div>
-</div>
-<div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="cHl0aG9uJTJDY2hlc3MlMkNzdG9ja2Zpc2glMkNjbGklMkNhZ2VudHM=" data-listing-date-sort="1797120000000" data-listing-file-modified-sort="1797901906012" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="172">
-<div class="thumbnail"><a href="./projects/unblunder.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./projects/unblunder.html" class="no-external-icon">unblunder</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Y2hlc3M='); return false;">chess</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('c3RvY2tmaXNo'); return false;">stockfish</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Y2xp'); return false;">cli</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('YWdlbnRz'); return false;">agents</div>
-
-</div>
-<div class="listing-description">
-<a href="./projects/unblunder.html" class="no-external-icon">
-<p>Analyze your Chess.com or Lichess games locally with Stockfish and find the recurring mistakes that cost you the most.</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./projects/unblunder.html" class="no-external-icon">
-<div class="listing-date">
-Dec 13, 2026
-</div>
-<div class="listing-author">
-Deven Mistry
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="1" data-categories="cHl0aG9uJTJDY2xpJTJDaW1taWdyYXRpb24lMkNsbG1zJTJDYWdlbnRz" data-listing-date-sort="1796342400000" data-listing-file-modified-sort="1797901906012" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="121">
-<div class="thumbnail"><a href="./projects/borderless.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./projects/borderless.html" class="no-external-icon">borderless</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Y2xp'); return false;">cli</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('aW1taWdyYXRpb24='); return false;">immigration</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('bGxtcw=='); return false;">llms</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('YWdlbnRz'); return false;">agents</div>
-
-</div>
-<div class="listing-description">
-<a href="./projects/borderless.html" class="no-external-icon">
-<p>A local-first CLI that scores profile evidence against US talent visa criteria and 18 pathways in 15 other countries.</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./projects/borderless.html" class="no-external-icon">
-<div class="listing-date">
-Dec 4, 2026
-</div>
-<div class="listing-author">
-Deven Mistry
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="2" data-categories="cHl0aG9uJTJDbm90aW9uJTJDbWNwJTJDbGxtcyUyQ3NxbGl0ZQ==" data-listing-date-sort="1796083200000" data-listing-file-modified-sort="1797901906012" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="135">
-<div class="thumbnail"><a href="./projects/unhoard.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./projects/unhoard.html" class="no-external-icon">unhoard</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('bm90aW9u'); return false;">notion</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('bWNw'); return false;">mcp</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('bGxtcw=='); return false;">llms</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('c3FsaXRl'); return false;">sqlite</div>
-
-</div>
-<div class="listing-description">
-<a href="./projects/unhoard.html" class="no-external-icon">
-<p>Turn a Notion database of Twitter/X bookmarks into a daily review deck, a weekend digest, and a local MCP server.</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./projects/unhoard.html" class="no-external-icon">
-<div class="listing-date">
-Dec 1, 2026
-</div>
-<div class="listing-author">
-Deven Mistry
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="3" data-categories="cHl0aG9uJTJDY2xpJTJDa2luZGxlJTJDZXB1Yg==" data-listing-date-sort="1786665600000" data-listing-file-modified-sort="1797901906012" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="101">
-<div class="thumbnail"><a href="./projects/article-to-kindle.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./projects/article-to-kindle.html" class="no-external-icon">article-to-kindle</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Y2xp'); return false;">cli</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('a2luZGxl'); return false;">kindle</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZXB1Yg=='); return false;">epub</div>
-
-</div>
-<div class="listing-description">
-<a href="./projects/article-to-kindle.html" class="no-external-icon">
-<p>Convert web articles and archive.today snapshots into Kindle-ready EPUB 3 files with embedded images.</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./projects/article-to-kindle.html" class="no-external-icon">
-<div class="listing-date">
-Aug 14, 2026
-</div>
-<div class="listing-author">
-Deven Mistry
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="4" data-categories="cHl0aG9uJTJDYXVkaW8lMkNncHUlMkNjbGklMkN0a2ludGVy" data-listing-date-sort="1785024000000" data-listing-file-modified-sort="1797901906012" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="118">
-<div class="thumbnail"><a href="./projects/watt-a-beat.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./projects/watt-a-beat.html" class="no-external-icon">watt-a-beat</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('YXVkaW8='); return false;">audio</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Z3B1'); return false;">gpu</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Y2xp'); return false;">cli</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('dGtpbnRlcg=='); return false;">tkinter</div>
-
-</div>
-<div class="listing-description">
-<a href="./projects/watt-a-beat.html" class="no-external-icon">
-<p>Turn live GPU utilization into a procedural drone and beat, with a Winamp-style floating widget.</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./projects/watt-a-beat.html" class="no-external-icon">
-<div class="listing-date">
-Jul 26, 2026
-</div>
-<div class="listing-author">
-Deven Mistry
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="5" data-categories="amF2YXNjcmlwdCUyQ2NhbnZhcyUyQ3Zpc3VhbGl6YXRpb24lMkNmaW5hbmNl" data-listing-date-sort="1775433600000" data-listing-file-modified-sort="1797901906012" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="37">
-<div class="thumbnail"><a href="./projects/viz-interest.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./projects/viz-interest.html" class="no-external-icon">viz-interest</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('amF2YXNjcmlwdA=='); return false;">javascript</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Y2FudmFz'); return false;">canvas</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('dmlzdWFsaXphdGlvbg=='); return false;">visualization</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZmluYW5jZQ=='); return false;">finance</div>
-
-</div>
-<div class="listing-description">
-<a href="./projects/viz-interest.html" class="no-external-icon">
-<p>A small interactive chart of how compound interest grows over time.</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./projects/viz-interest.html" class="no-external-icon">
-<div class="listing-date">
-Apr 6, 2026
-</div>
-<div class="listing-author">
-Deven Mistry
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="6" data-categories="cHl0aG9uJTJDcmVzdW1lJTJDbGxtcyUyQ3dlYi1hcHAlMkNhZ2VudHM=" data-listing-date-sort="1772150400000" data-listing-file-modified-sort="1797901906012" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="150">
-<div class="thumbnail"><a href="./projects/ats-resume-checker.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./projects/ats-resume-checker.html" class="no-external-icon">ATS Resume Checker</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('cmVzdW1l'); return false;">resume</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('bGxtcw=='); return false;">llms</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('d2ViLWFwcA=='); return false;">web-app</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('YWdlbnRz'); return false;">agents</div>
-
-</div>
-<div class="listing-description">
-<a href="./projects/ats-resume-checker.html" class="no-external-icon">
-<p>Score PDF and DOCX resumes for ATS compatibility with offline checks, agent-friendly JSON, or an optional LLM review.</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./projects/ats-resume-checker.html" class="no-external-icon">
-<div class="listing-date">
-Feb 27, 2026
-</div>
-<div class="listing-author">
-Deven Mistry
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="7" data-categories="ZG9ja2VyJTJDZ2l0aHViLWFjdGlvbnMlMkN0ZWFjaGluZyUyQ2Rldm9wcw==" data-listing-date-sort="1770681600000" data-listing-file-modified-sort="1797901906012" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="90">
-<div class="thumbnail"><a href="./projects/autograder.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./projects/autograder.html" class="no-external-icon">Autograder</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZG9ja2Vy'); return false;">docker</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Z2l0aHViLWFjdGlvbnM='); return false;">github-actions</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('dGVhY2hpbmc='); return false;">teaching</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZGV2b3Bz'); return false;">devops</div>
-
-</div>
-<div class="listing-description">
-<a href="./projects/autograder.html" class="no-external-icon">
-<p>Self-hosted, Dockerized GitHub Actions runners for grading coursework on GitHub Enterprise Server.</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./projects/autograder.html" class="no-external-icon">
-<div class="listing-date">
-Feb 10, 2026
-</div>
-<div class="listing-author">
-Deven Mistry
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="8" data-categories="amF2YXNjcmlwdCUyQ3JlYWN0JTJDd2ViLWFwcCUyQ2ZpbmFuY2U=" data-listing-date-sort="1768089600000" data-listing-file-modified-sort="1797901906012" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="124">
-<div class="thumbnail"><a href="./projects/splitter.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./projects/splitter.html" class="no-external-icon">Splitter</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('amF2YXNjcmlwdA=='); return false;">javascript</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('cmVhY3Q='); return false;">react</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('d2ViLWFwcA=='); return false;">web-app</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZmluYW5jZQ=='); return false;">finance</div>
-
-</div>
-<div class="listing-description">
-<a href="./projects/splitter.html" class="no-external-icon">
-<p>A browser-only app for tracking shared group expenses and settling up with a simplified list of payments.</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./projects/splitter.html" class="no-external-icon">
-<div class="listing-date">
-Jan 11, 2026
-</div>
-<div class="listing-author">
-Deven Mistry
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="9" data-categories="cHl0aG9uJTJDc3RyZWFtbGl0JTJDbGxhbWEtY3BwJTJDaHVnZ2luZ2ZhY2U=" data-listing-date-sort="1762646400000" data-listing-file-modified-sort="1797901906012" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="34">
-<div class="thumbnail"><a href="./projects/llamacpp-conversation-viewer.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./projects/llamacpp-conversation-viewer.html" class="no-external-icon">llama.cpp Conversation Viewer</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('c3RyZWFtbGl0'); return false;">streamlit</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('bGxhbWEtY3Bw'); return false;">llama-cpp</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('aHVnZ2luZ2ZhY2U='); return false;">huggingface</div>
-
-</div>
-<div class="listing-description">
-<a href="./projects/llamacpp-conversation-viewer.html" class="no-external-icon">
-<p>Upload and read exported llama.cpp JSON conversations in a clean chat layout.</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./projects/llamacpp-conversation-viewer.html" class="no-external-icon">
-<div class="listing-date">
-Nov 9, 2025
-</div>
-<div class="listing-author">
-Deven Mistry
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="10" data-categories="cHl0aG9uJTJDZ2l0aHViJTJDY2xpJTJDdGV4dHVhbA==" data-listing-date-sort="1729814400000" data-listing-file-modified-sort="1797901906012" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="100">
-<div class="thumbnail"><a href="./projects/github-streak.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./projects/github-streak.html" class="no-external-icon">GitHub Streak</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Z2l0aHVi'); return false;">github</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Y2xp'); return false;">cli</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('dGV4dHVhbA=='); return false;">textual</div>
-
-</div>
-<div class="listing-description">
-<a href="./projects/github-streak.html" class="no-external-icon">
-<p>Track your current, previous, and longest GitHub contribution streaks from the terminal or Python.</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./projects/github-streak.html" class="no-external-icon">
-<div class="listing-date">
-Oct 25, 2024
-</div>
-<div class="listing-author">
-Deven Mistry
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="11" data-categories="cHl0aG9uJTJDYW50aHJvcGljJTJDbGxtcyUyQ2NsaQ==" data-listing-date-sort="1717027200000" data-listing-file-modified-sort="1797901906012" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="43">
-<div class="thumbnail"><a href="./projects/talk-to-a-file.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./projects/talk-to-a-file.html" class="no-external-icon">talk-to-a-file</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('YW50aHJvcGlj'); return false;">anthropic</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('bGxtcw=='); return false;">llms</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Y2xp'); return false;">cli</div>
-
-</div>
-<div class="listing-description">
-<a href="./projects/talk-to-a-file.html" class="no-external-icon">
-<p>A minimal CLI for asking Claude questions about a PDF from your terminal.</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./projects/talk-to-a-file.html" class="no-external-icon">
-<div class="listing-date">
-May 30, 2024
-</div>
-<div class="listing-author">
-Deven Mistry
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="12" data-categories="cHl0aG9uJTJDbmJkZXYlMkNvYXV0aA==" data-listing-date-sort="1677283200000" data-listing-file-modified-sort="1797901906012" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="14">
-<div class="thumbnail"><a href="./projects/nbdev-oauth.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./projects/nbdev-oauth.html" class="no-external-icon">nbdev-oauth</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('bmJkZXY='); return false;">nbdev</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('b2F1dGg='); return false;">oauth</div>
-
-</div>
-<div class="listing-description">
-<a href="./projects/nbdev-oauth.html" class="no-external-icon">
-<p>An experiment in hosting nbdev documentation behind GitHub OAuth.</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./projects/nbdev-oauth.html" class="no-external-icon">
-<div class="listing-date">
-Feb 25, 2023
-</div>
-<div class="listing-author">
-Deven Mistry
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="13" data-categories="cHl0aG9uJTJDd2hpc3BlciUyQ3N0cmVhbWxpdCUyQ2h1Z2dpbmdmYWNl" data-listing-date-sort="1674345600000" data-listing-file-modified-sort="1797901906012" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="99">
-<div class="thumbnail"><a href="./projects/yt-video-annotator.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./projects/yt-video-annotator.html" class="no-external-icon">YT Video Annotator</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('d2hpc3Blcg=='); return false;">whisper</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('c3RyZWFtbGl0'); return false;">streamlit</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('aHVnZ2luZ2ZhY2U='); return false;">huggingface</div>
-
-</div>
-<div class="listing-description">
-<a href="./projects/yt-video-annotator.html" class="no-external-icon">
-<p>Transcribe YouTube videos or audio locally with Whisper, then search and jump through the timestamped transcript.</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./projects/yt-video-annotator.html" class="no-external-icon">
-<div class="listing-date">
-Jan 22, 2023
-</div>
-<div class="listing-author">
-Deven Mistry
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="14" data-categories="cHl0aG9uJTJDbGxtcyUyQ2ZpbmUtdHVuaW5nJTJDbm90aW9u" data-listing-date-sort="1646611200000" data-listing-file-modified-sort="1797901906012" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="83">
-<div class="thumbnail"><a href="./projects/writes-like-you.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./projects/writes-like-you.html" class="no-external-icon">writes-like-you</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('bGxtcw=='); return false;">llms</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZmluZS10dW5pbmc='); return false;">fine-tuning</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('bm90aW9u'); return false;">notion</div>
-
-</div>
-<div class="listing-description">
-<a href="./projects/writes-like-you.html" class="no-external-icon">
-<p>Fine-tune a language model on your own Notion writing archive so it writes in your style.</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./projects/writes-like-you.html" class="no-external-icon">
-<div class="listing-date">
-Mar 7, 2022
-</div>
-<div class="listing-author">
-Deven Mistry
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="15" data-categories="cHl0aG9uJTJDbmxwJTJDZW1iZWRkaW5ncyUyQ3Zpc3VhbGl6YXRpb24lMkNuYmRldg==" data-listing-date-sort="1623369600000" data-listing-file-modified-sort="1797901906012" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="59">
-<div class="thumbnail"><a href="./projects/clean-plot.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./projects/clean-plot.html" class="no-external-icon">clean-plot</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('bmxw'); return false;">nlp</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZW1iZWRkaW5ncw=='); return false;">embeddings</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('dmlzdWFsaXphdGlvbg=='); return false;">visualization</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('bmJkZXY='); return false;">nbdev</div>
-
-</div>
-<div class="listing-description">
-<a href="./projects/clean-plot.html" class="no-external-icon">
-<p>An nbdev library for cleaning text into sentences for sentence encoders and visualizing the resulting embeddings.</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./projects/clean-plot.html" class="no-external-icon">
-<div class="listing-date">
-Jun 11, 2021
-</div>
-<div class="listing-author">
-Deven Mistry
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="16" data-categories="cHl0aG9uJTJDbmxwJTJDcmVzZWFyY2g=" data-listing-date-sort="1608422400000" data-listing-file-modified-sort="1797901906012" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="46">
-<div class="thumbnail"><a href="./projects/masters-thesis.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./projects/masters-thesis.html" class="no-external-icon">Master’s Thesis</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0aG9u'); return false;">python</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('bmxw'); return false;">nlp</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('cmVzZWFyY2g='); return false;">research</div>
-
-</div>
-<div class="listing-description">
-<a href="./projects/masters-thesis.html" class="no-external-icon">
-<p>My master’s thesis at the University of Cincinnati on semantic dynamics and how sentence encoders capture meaning in text.</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./projects/masters-thesis.html" class="no-external-icon">
-<div class="listing-date">
-Dec 20, 2020
-</div>
-<div class="listing-author">
-Deven Mistry
-</div>
-</a>
-</div>
-</div>
+<main class="content quarto-banner-title-block column-page" id="quarto-document-content" tabindex="-1">
+
+
+
+
+
+
+<div id="listing-portfolio" class="quarto-listing quarto-listing-container-custom">
+
+<div class="project-index" style="--groups: 4">
+  <nav aria-label="Project sections">
+    
+    <a href="#selected-tools">Selected tools</a>
+    
+    <a href="#web-apps">Web apps</a>
+    
+    <a href="#research-experiments">Research &amp; experiments</a>
+    
+    <a href="#tools-libraries">Tools &amp; libraries</a>
+    
+  </nav>
+  
+  <section id="selected-tools">
+    <h2><i class="bi bi-terminal"></i>Selected tools <small>6</small></h2>
+    
+    <article>
+      <h3><a href="./projects/unblunder.html">unblunder</a> <time>2026</time></h3>
+      <p>Analyze your Chess.com or Lichess games locally with Stockfish and find the recurring mistakes that cost you the most.</p>
+      
+      <code>uvx unblunder start &lt;username&gt;</code>
+      
+    </article>
+    
+    <article>
+      <h3><a href="./projects/borderless.html">borderless</a> <time>2026</time></h3>
+      <p>A local-first CLI that scores profile evidence against US talent visa criteria and 18 pathways in 15 other countries.</p>
+      
+      <code>uvx borderless -p profile.yaml</code>
+      
+    </article>
+    
+    <article>
+      <h3><a href="./projects/unhoard.html">unhoard</a> <time>2026</time></h3>
+      <p>Turn a Notion database of Twitter/X bookmarks into a daily review deck, a weekend digest, and a local MCP server.</p>
+      
+      <code>unhoard init</code>
+      
+    </article>
+    
+    <article>
+      <h3><a href="./projects/article-to-kindle.html">article-to-kindle</a> <time>2026</time></h3>
+      <p>Convert web articles and archive.today snapshots into Kindle-ready EPUB 3 files with embedded images.</p>
+      
+      <code>article-to-kindle convert &lt;url&gt;</code>
+      
+    </article>
+    
+    <article>
+      <h3><a href="./projects/watt-a-beat.html">watt-a-beat</a> <time>2026</time></h3>
+      <p>Turn live GPU utilization into a procedural drone and beat, with a Winamp-style floating widget.</p>
+      
+      <code>watt-a-beat --gui</code>
+      
+    </article>
+    
+    <article>
+      <h3><a href="./projects/github-streak.html">GitHub Streak</a> <time>2024</time></h3>
+      <p>Track your current, previous, and longest GitHub contribution streaks from the terminal or Python.</p>
+      
+      <code>ghstreak --tui</code>
+      
+    </article>
+    
+  </section>
+  
+  <section id="web-apps">
+    <h2>Web apps <small>5</small></h2>
+    
+    <article>
+      <h3><a href="./projects/viz-interest.html">viz-interest</a> <time>2026</time></h3>
+      <p>A small interactive chart of how compound interest grows over time.</p>
+      
+    </article>
+    
+    <article>
+      <h3><a href="./projects/ats-resume-checker.html">ATS Resume Checker</a> <time>2026</time></h3>
+      <p>Score PDF and DOCX resumes for ATS compatibility with offline checks, agent-friendly JSON, or an optional LLM review.</p>
+      
+    </article>
+    
+    <article>
+      <h3><a href="./projects/splitter.html">Splitter</a> <time>2026</time></h3>
+      <p>A browser-only app for tracking shared group expenses and settling up with a simplified list of payments.</p>
+      
+    </article>
+    
+    <article>
+      <h3><a href="./projects/llamacpp-conversation-viewer.html">llama.cpp Conversation Viewer</a> <time>2025</time></h3>
+      <p>Upload and read exported llama.cpp JSON conversations in a clean chat layout.</p>
+      
+    </article>
+    
+    <article>
+      <h3><a href="./projects/yt-video-annotator.html">YT Video Annotator</a> <time>2023</time></h3>
+      <p>Transcribe YouTube videos or audio locally with Whisper, then search and jump through the timestamped transcript.</p>
+      
+    </article>
+    
+  </section>
+  
+  <section id="research-experiments">
+    <h2>Research &amp; experiments <small>4</small></h2>
+    
+    <article>
+      <h3><a href="./projects/autograder.html">Autograder</a> <time>2026</time></h3>
+      <p>Self-hosted, Dockerized GitHub Actions runners for grading coursework on GitHub Enterprise Server.</p>
+      
+    </article>
+    
+    <article>
+      <h3><a href="./projects/nbdev-oauth.html">nbdev-oauth</a> <time>2023</time></h3>
+      <p>An experiment in hosting nbdev documentation behind GitHub OAuth.</p>
+      
+    </article>
+    
+    <article>
+      <h3><a href="./projects/writes-like-you.html">writes-like-you</a> <time>2022</time></h3>
+      <p>Fine-tune a language model on your own Notion writing archive so it writes in your style.</p>
+      
+    </article>
+    
+    <article>
+      <h3><a href="./projects/masters-thesis.html">Master's Thesis</a> <time>2020</time></h3>
+      <p>My master's thesis at the University of Cincinnati on semantic dynamics and how sentence encoders capture meaning in text.</p>
+      
+    </article>
+    
+  </section>
+  
+  <section id="tools-libraries">
+    <h2>Tools &amp; libraries <small>2</small></h2>
+    
+    <article>
+      <h3><a href="./projects/talk-to-a-file.html">talk-to-a-file</a> <time>2024</time></h3>
+      <p>A minimal CLI for asking Claude questions about a PDF from your terminal.</p>
+      
+    </article>
+    
+    <article>
+      <h3><a href="./projects/clean-plot.html">clean-plot</a> <time>2021</time></h3>
+      <p>An nbdev library for cleaning text into sentences for sentence encoders and visualizing the resulting embeddings.</p>
+      
+    </article>
+    
+  </section>
+  
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
-</div></main> <!-- /main -->
+</div>
+
+
+
+
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
@@ -1138,13 +607,6 @@ Deven Mistry
       window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
