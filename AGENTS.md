@@ -17,7 +17,7 @@ Deven Mistry's personal Quarto site, published at `stilltrying.io` / `deven367.g
 
 ## Project page format
 
-- Frontmatter: `title`, `description`, `author`, `date` (repo creation date), lowercase `categories`.
+- Frontmatter: `title`, `description`, `author`, `date` (repo creation date), lowercase `categories` (used by the RSS feed only; project pages do not display them).
 - Optional `kind` sets the group on the Projects page: `Web apps` or `Research & experiments`. Pages without it are listed under `Tools & libraries`.
 - Optional `example` is one command copied from the page's Quick Start. A page that has it appears in the Selected tools panel instead of its group; keep that panel to about six.
 - No `# H1` in the body; the title banner renders `title`.
