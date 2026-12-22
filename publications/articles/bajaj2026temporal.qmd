@@ -12,6 +12,7 @@ author:
   - Yash Aggarwal
   - Billy Dickson
   - Zoran Tiganj
+equal: 3
 preprint: "https://arxiv.org/abs/2604.01094"
 doi: "10.48550/arXiv.2604.01094"
 toc: false
@@ -23,6 +24,8 @@ categories:
 ## Citation (APA 7)
 
 > Bajaj, A., Mistry, D. M., Maini, S. S., Aggarwal, Y., Dickson, B., & Tiganj, Z. (2026). Temporal Dependencies in In-Context Learning: The Role of Induction Heads. arXiv preprint arXiv:2604.01094.
+
+Anooshka Bajaj, Deven Mahesh Mistry and Sahaj Singh Maini contributed equally to this work.
 
 ## Abstract
 

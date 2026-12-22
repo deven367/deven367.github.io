@@ -67,4 +67,5 @@
 #listing-articles h3 a:hover,
 #listing-articles h3 a:focus-visible { text-decoration: underline; text-underline-offset: .18em; }
 #listing-articles .paper p { font-size: .92rem; line-height: 1.45; margin: .3rem 0 0; }
+#listing-articles .note { font-size: .82rem; color: var(--bs-secondary-color); }
 #listing-articles .links { display: flex; flex-wrap: wrap; gap: 1rem; font-size: .85rem; }
