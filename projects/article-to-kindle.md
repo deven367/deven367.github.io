@@ -3,6 +3,7 @@ title: "article-to-kindle"
 description: "Convert web articles and archive.today snapshots into Kindle-ready EPUB 3 files with embedded images."
 author: "Deven Mistry"
 date: "2026-08-14"
+example: article-to-kindle convert <url>
 categories: [python, cli, kindle, epub]
 ---
 

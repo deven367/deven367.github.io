@@ -3,6 +3,7 @@ title: "borderless"
 description: "A local-first CLI that scores profile evidence against US talent visa criteria and 18 pathways in 15 other countries."
 author: "Deven Mistry"
 date: "2026-12-04"
+example: uvx borderless -p profile.yaml
 categories: [python, cli, immigration, llms, agents]
 ---
 

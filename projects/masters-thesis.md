@@ -3,6 +3,7 @@ title: "Master's Thesis"
 description: "My master's thesis at the University of Cincinnati on semantic dynamics and how sentence encoders capture meaning in text."
 author: "Deven Mistry"
 date: "2020-12-20"
+kind: Research & experiments
 categories: [python, nlp, research]
 ---
 

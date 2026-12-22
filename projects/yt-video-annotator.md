@@ -3,6 +3,7 @@ title: "YT Video Annotator"
 description: "Transcribe YouTube videos or audio locally with Whisper, then search and jump through the timestamped transcript."
 author: "Deven Mistry"
 date: "2023-01-22"
+kind: Web apps
 categories: [python, whisper, streamlit, huggingface]
 ---
 

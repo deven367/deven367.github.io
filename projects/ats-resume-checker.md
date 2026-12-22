@@ -3,6 +3,7 @@ title: "ATS Resume Checker"
 description: "Score PDF and DOCX resumes for ATS compatibility with offline checks, agent-friendly JSON, or an optional LLM review."
 author: "Deven Mistry"
 date: "2026-02-27"
+kind: Web apps
 categories: [python, resume, llms, web-app, agents]
 ---
 
