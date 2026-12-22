@@ -12,6 +12,7 @@ author:
   - Yash Aggarwal
   - Zoran Tiganj
 paper: "https://aclanthology.org/2026.eacl-long.355/"
+equal: 2
 preprint: "https://arxiv.org/abs/2510.22752"
 doi: "10.18653/v1/2026.eacl-long.355"
 toc: false
@@ -23,6 +24,8 @@ categories:
 ## Citation (APA 7)
 
 > Bajaj, A., Mistry, D. M., Maini, S. S., Aggarwal, Y., & Tiganj, Z. (2026). Beyond Semantics: How Temporal Biases Shape Retrieval in Transformer and State-Space Models. In *Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)* (pp. 7562–7581). Association for Computational Linguistics. https://doi.org/10.18653/v1/2026.eacl-long.355
+
+Anooshka Bajaj and Deven Mahesh Mistry contributed equally to this work.
 
 ## Abstract
 

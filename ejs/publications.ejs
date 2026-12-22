@@ -6,7 +6,10 @@ const esc = text => String(text).replaceAll("&", "&amp;").replaceAll("<", "&lt;"
   <% for (const item of items) { %>
   <%
     const outline = ["Preprints", "Thesis"].includes(item.kind);
-    const authors = esc([].concat(item.author).join(", ")).replace(/Deven (Mahesh )?Mistry/, "<strong>$&</strong>");
+    // the first `equal` authors are marked as equal contributors
+    // Quarto may pass the author list as one joined string, so split it again
+    const names = [].concat(item.author).join(", ").split(", ").map((name, i) => i < (item.equal || 0) ? `${name}*` : name);
+    const authors = esc(names.join(", ")).replace(/Deven (Mahesh )?Mistry/, "<strong>$&</strong>");
     const links = [
       [item.paper, "Paper"],
       [item.preprint, "arXiv"],
@@ -36,6 +39,9 @@ const esc = text => String(text).replaceAll("&", "&amp;").replaceAll("<", "&lt;"
       <% } %>
     </div>
   </article>
+  <% } %>
+  <% if (items.some(item => item.equal)) { %>
+  <p class="note">* Equal contribution</p>
   <% } %>
 </div>
 ```

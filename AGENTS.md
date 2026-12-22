@@ -27,7 +27,7 @@ Deven Mistry's personal Quarto site, published at `stilltrying.io` / `deven367.g
 ## Publication page format
 
 - One file per paper in `publications/articles/`; keep existing filenames when a preprint is published, so links keep working.
-- Frontmatter: `title`, `kind` (`Conference papers`, `Journal articles`, `Preprints` or `Thesis`), `venue` (short tag shown beside the entry), `publication`, `year`, `author` (a list, full names), lowercase `categories`; links as `paper`, `preprint`, `doi` (bare, without `https://doi.org/`), `materials`.
+- Frontmatter: `title`, `kind` (`Conference papers`, `Journal articles`, `Preprints` or `Thesis`), `venue` (short tag shown beside the entry), `publication`, `year`, `author` (a list, full names), optional `equal` (how many leading authors contributed equally, as marked in the paper), lowercase `categories`; links as `paper`, `preprint`, `doi` (bare, without `https://doi.org/`), `materials`.
 - Check authors and venue against arXiv or the publisher. Name-based indexes mix in other authors with similar names.
 
 ## Build check
