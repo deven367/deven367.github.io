@@ -381,7 +381,7 @@ font-style: inherit;">-d</span></span></code></pre></div></div>
 <li><strong>No ads.</strong> The app shows no ads and loads no ad scripts.</li>
 <li><strong>No transaction limits.</strong> Add as many expenses and payments a day as you need.</li>
 <li><strong>No signup required.</strong> Splitter has no accounts. Open the page and start adding expenses. Only the optional sync needs a GitHub account.</li>
-<li><strong>Unlimited groups and unlimited expenses.</strong> The app puts no cap on either. The only ceiling is storage space.</li>
+<li><strong>No app-imposed limits.</strong> Unlimited groups, expenses, and daily transactions (bounded only by browser or GitHub storage).</li>
 <li><strong>No app install required.</strong> Use it directly in the browser.</li>
 <li><strong>No tracking.</strong> The app loads no analytics or third-party scripts. Apart from its own files, the only server it talks to is <code>api.github.com</code>, and only if you turn on sync. A strict Content Security Policy (a browser security rule) blocks every other host.</li>
 <li><strong>Browser storage or private sync.</strong> Data stays in your browser’s built-in storage (<code>localStorage</code>), or optionally syncs to your own private GitHub repository through an access token limited to that repository. If two devices edit at once, you choose Keep Local, Use Remote, or Merge.</li>
@@ -396,14 +396,13 @@ font-style: inherit;">-d</span></span></code></pre></div></div>
 </section>
 <section id="quick-start" class="level2">
 <h2 class="anchored" data-anchor-id="quick-start">Quick Start</h2>
-<p>Open <a href="https://stilltrying.io/splitter/">stilltrying.io/splitter</a>, add the people in your group, and start adding expenses. There is nothing to set up, and everything is saved in the browser you are using.</p>
-<p>To keep your own copy that syncs across devices, you need a free GitHub account and three steps:</p>
+<p>Open <a href="https://stilltrying.io/splitter/">stilltrying.io/splitter</a>, add your group members, and start logging expenses. Everything saves in your browser automatically—nothing to set up.</p>
+<p>To sync across your devices, use a free GitHub account (no forking needed):</p>
 <ol type="1">
-<li>Fork (copy) <a href="https://github.com/deven367/splitter">the repository</a>, run its deploy workflow, and turn on GitHub Pages to host your copy.</li>
-<li>Create a private repository (an online folder) to hold your data.</li>
-<li>Create a fine-grained access token for that repository and paste it into the settings of your copy.</li>
+<li>Create a private repository named <code>splitter-data</code> (checked with <strong>Add a README</strong> so it has a default branch).</li>
+<li>Create a fine-grained access token scoped only to <code>splitter-data</code> (<strong>Contents: Read and write</strong>), then open <strong>⚙️</strong> on <a href="https://stilltrying.io/splitter/">stilltrying.io/splitter</a>, paste the token, enter <code>&lt;your-username&gt;/splitter-data</code> (and its default branch), and click <strong>Save &amp; Connect</strong>.</li>
 </ol>
-<p>The <a href="https://github.com/deven367/splitter#how-to-use-it">step-by-step guide in the README</a> walks through each click.</p>
+<p>The <a href="https://github.com/deven367/splitter#how-to-use-it">README</a> has direct links and an optional self-hosting path.</p>
 <p>For developers, to run the app locally from a clone of the repo:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><span class="ex" style="color: null;
 background-color: null;
