@@ -10,187 +10,7 @@
 <atom:link href="https://deven367.github.io/projects.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.11.10</generator>
-<lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
-<item>
-  <title>ATS Resume Checker</title>
-  <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/ats-resume-checker.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-
-<p><a href="https://github.com/deven367/ats-resume-checker">GitHub</a> · <a href="https://stilltrying.io/ats-resume-checker/">Web App</a></p>
-<p>ATS Resume Checker scores a PDF or DOCX resume for applicant tracking system (ATS) compatibility. By default it runs offline heuristic checks. It can also emit structured JSON for coding agents, or call an LLM to review and rewrite the resume.</p>
-<section id="highlights" class="level2">
-<h2 class="anchored" data-anchor-id="highlights">Highlights</h2>
-<ul>
-<li>Seven weighted checks add up to a score out of 100: contact info, standard sections, action verbs, quantified results, length, formatting, and skills.</li>
-<li>The web app runs entirely in the browser. Your resume never leaves your device unless you run the optional AI review with your own API key.</li>
-<li><code>--json --include-text</code> and a bundled <code>SKILL.md</code> let coding agents run a fix-and-rescore loop.</li>
-<li><code>--llm openai|anthropic|auto</code> adds an LLM review and rewrite on top of the heuristic score.</li>
-</ul>
-</section>
-<section id="quick-start" class="level2">
-<h2 class="anchored" data-anchor-id="quick-start">Quick Start</h2>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><span class="ex" style="color: null;
-background-color: null;
-font-style: inherit;">uvx</span> <span class="at" style="color: #657422;
-background-color: null;
-font-style: inherit;">--from</span> git+https://github.com/deven367/ats-resume-checker ats-check resume.pdf</span></code></pre></div></div>
-<p>This project is not published on PyPI (the <code>ats-resume-checker</code> package there is unrelated); install it from GitHub as shown above, or use the <a href="https://stilltrying.io/ats-resume-checker/">web app</a>.</p>
-
-
-</section>
-
- ]]></description>
-  <category>python</category>
-  <category>resume</category>
-  <category>llms</category>
-  <category>web-app</category>
-  <category>agents</category>
-  <guid>https://deven367.github.io/projects/ats-resume-checker.html</guid>
-  <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Splitter</title>
-  <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/splitter.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-
-<p><a href="https://github.com/deven367/splitter">GitHub</a> · <a href="https://stilltrying.io/splitter/">Live App</a></p>
-<p>Splitter tracks shared expenses for a group and works out the simplest way to settle up. It is a React 18 + Vite app that runs entirely in the browser, with no backend.</p>
-<section id="highlights" class="level2">
-<h2 class="anchored" data-anchor-id="highlights">Highlights</h2>
-<ul>
-<li>Data stays in <code>localStorage</code>, or optionally syncs to your own private GitHub repo through a fine-grained token.</li>
-<li>A strict Content Security Policy only allows requests to <code>api.github.com</code>. Sync conflicts offer Keep Local, Use Remote, or Merge.</li>
-<li>Supports groups, members, and equal, percentage, or custom splits, with deterministic cent rounding.</li>
-<li>Suggests a simplified set of settlement payments, tracks payments as they happen, and exports to Excel (<code>.xlsx</code>).</li>
-</ul>
-</section>
-<section id="quick-start" class="level2">
-<h2 class="anchored" data-anchor-id="quick-start">Quick Start</h2>
-<p>Use the hosted app at <a href="https://stilltrying.io/splitter/">stilltrying.io/splitter</a>, or run it locally from a clone of the repo:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><span class="ex" style="color: null;
-background-color: null;
-font-style: inherit;">npm</span> ci <span class="kw" style="color: #003B4F;
-background-color: null;
-font-weight: bold;
-font-style: inherit;">&amp;&amp;</span> <span class="ex" style="color: null;
-background-color: null;
-font-style: inherit;">npm</span> run dev</span></code></pre></div></div>
-
-
-</section>
-
- ]]></description>
-  <category>javascript</category>
-  <category>react</category>
-  <category>web-app</category>
-  <category>finance</category>
-  <guid>https://deven367.github.io/projects/splitter.html</guid>
-  <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>YT Video Annotator</title>
-  <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/yt-video-annotator.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-
-<p><a href="https://github.com/deven367/yt-video-annotator">GitHub</a> · <a href="https://huggingface.co/spaces/deven367/yt-video-annotator-hf/">Live Demo</a></p>
-<p>YT Video Annotator is a Streamlit app that transcribes a YouTube video (fetched with <code>yt-dlp</code>) or an uploaded audio file locally with Whisper (<code>pywhispercpp</code>). You can then search the timestamped transcript and jump straight to the part of the video you care about.</p>
-<section id="highlights" class="level2">
-<h2 class="anchored" data-anchor-id="highlights">Highlights</h2>
-<ul>
-<li>Clicking a search match or a timestamp seeks the player to that point.</li>
-<li>Download the edited transcript or an SRT subtitle file.</li>
-<li>Audio and transcript caches are bounded, and failed downloads or transcriptions can be retried.</li>
-<li>Requires FFmpeg.</li>
-</ul>
-</section>
-<section id="quick-start" class="level2">
-<h2 class="anchored" data-anchor-id="quick-start">Quick Start</h2>
-<p>From a clone of the repo:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><span class="ex" style="color: null;
-background-color: null;
-font-style: inherit;">pip</span> install <span class="at" style="color: #657422;
-background-color: null;
-font-style: inherit;">-e</span> .</span>
-<span id="cb1-2"><span class="ex" style="color: null;
-background-color: null;
-font-style: inherit;">run_app</span></span></code></pre></div></div>
-<p>Or try the <a href="https://huggingface.co/spaces/deven367/yt-video-annotator-hf/">Hugging Face Space</a>.</p>
-
-
-</section>
-
- ]]></description>
-  <category>python</category>
-  <category>whisper</category>
-  <category>streamlit</category>
-  <category>huggingface</category>
-  <guid>https://deven367.github.io/projects/yt-video-annotator.html</guid>
-  <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>GitHub Streak</title>
-  <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/github-streak.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-
-<p><a href="https://github.com/deven367/github-streak">GitHub</a> · <a href="https://stilltrying.io/github-streak/">Docs</a> · <a href="https://pypi.org/project/github-streak/">PyPI</a></p>
-<p><code>ghstreak</code> tracks your current, previous, and longest GitHub contribution streaks using the GitHub GraphQL API. Use it as a CLI, a full-screen terminal dashboard, or a Python library.</p>
-<section id="highlights" class="level2">
-<h2 class="anchored" data-anchor-id="highlights">Highlights</h2>
-<ul>
-<li>An inline Rich summary shows the time left until midnight, progress toward your best streak, and a weekday breakdown.</li>
-<li><code>--tui</code> opens Streak Studio, a full-screen Textual dashboard with insights and calendar tabs.</li>
-<li>Supports <code>--days N</code>, <code>--all-time</code>, <code>--json</code>, and <code>--plain</code> output.</li>
-<li>Python API: <code>fetch_contribution_history</code> and <code>calculate_insights</code>.</li>
-<li>Authenticates with <code>GITHUB_TOKEN</code>, <code>GH_TOKEN</code>, or <code>gh auth token</code>.</li>
-</ul>
-</section>
-<section id="quick-start" class="level2">
-<h2 class="anchored" data-anchor-id="quick-start">Quick Start</h2>
-<p>The PyPI package is <code>github-streak</code>; the command it installs is <code>ghstreak</code>.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><span class="ex" style="color: null;
-background-color: null;
-font-style: inherit;">pip</span> install github-streak</span>
-<span id="cb1-2"><span class="ex" style="color: null;
-background-color: null;
-font-style: inherit;">ghstreak</span> <span class="at" style="color: #657422;
-background-color: null;
-font-style: inherit;">--tui</span></span></code></pre></div></div>
-
-
-</section>
-
- ]]></description>
-  <category>python</category>
-  <category>github</category>
-  <category>cli</category>
-  <category>textual</category>
-  <guid>https://deven367.github.io/projects/github-streak.html</guid>
-  <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-</item>
+<lastBuildDate>Sun, 13 Dec 2026 00:00:00 GMT</lastBuildDate>
 <item>
   <title>unblunder</title>
   <dc:creator>Deven Mistry</dc:creator>
@@ -246,7 +66,141 @@ font-style: inherit;"># Lichess</span></span></code></pre></div></div>
   <category>cli</category>
   <category>agents</category>
   <guid>https://deven367.github.io/projects/unblunder.html</guid>
-  <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+  <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>borderless</title>
+  <dc:creator>Deven Mistry</dc:creator>
+  <link>https://deven367.github.io/projects/borderless.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+<p><a href="https://github.com/deven367/borderless">GitHub</a> · <a href="https://stilltrying.io/borderless/">Docs &amp; Report Viewer</a> · <a href="https://pypi.org/project/borderless/">PyPI</a></p>
+<p>borderless is a local-first CLI that scores the evidence in a profile against US talent visa criteria (EB-1A, EB-1B, EB2-NIW, O-1A). It also covers 18 talent and skilled-migration pathways across 15 other countries, including the UK, Canada, Germany, France, Australia, the UAE, Singapore, and Japan.</p>
+<p><strong>Ratings are directional evidence signals, not legal advice.</strong></p>
+<section id="highlights" class="level2">
+<h2 class="anchored" data-anchor-id="highlights">Highlights</h2>
+<ul>
+<li>Built for coding agents: <code>schema</code>, <code>validate --json</code>, <code>pathways --json</code>, a repeatable <code>--country</code> flag, and a bundled <code>SKILL.md</code>.</li>
+<li><code>--review</code> sends the results to an LLM for strategic feedback (OpenRouter by default, or Anthropic, OpenAI, or DeepSeek).</li>
+<li><code>borderless-report</code> writes Markdown reports.</li>
+<li>The static <a href="https://stilltrying.io/borderless/">report viewer</a> renders <code>report.json</code> in the browser with no backend.</li>
+</ul>
+</section>
+<section id="quick-start" class="level2">
+<h2 class="anchored" data-anchor-id="quick-start">Quick Start</h2>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">uvx</span> borderless <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-p</span> profile.yaml</span></code></pre></div></div>
+<p>Or install it with <code>pip install borderless</code>.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>python</category>
+  <category>cli</category>
+  <category>immigration</category>
+  <category>llms</category>
+  <category>agents</category>
+  <guid>https://deven367.github.io/projects/borderless.html</guid>
+  <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>unhoard</title>
+  <dc:creator>Deven Mistry</dc:creator>
+  <link>https://deven367.github.io/projects/unhoard.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+<p><a href="https://github.com/deven367/unhoard">GitHub</a> · <a href="https://stilltrying.io/unhoard/">Docs</a> · <a href="https://pypi.org/project/unhoard-cli/">PyPI</a></p>
+<p>unhoard turns a Notion database of exported Twitter/X bookmarks into a daily review deck, a weekend email digest, and a local MCP server that coding agents can search.</p>
+<section id="highlights" class="level2">
+<h2 class="anchored" data-anchor-id="highlights">Highlights</h2>
+<ul>
+<li>Syncs Notion incrementally into local SQLite with FTS5. It only writes back to the <code>Done Reading?</code> and <code>Tags</code> properties.</li>
+<li>A keyboard-driven dashboard serves 5 cards a day (2 Fresh, 2 Vault Gems, 1 Wildcard), plus a thread and quote-tweet reader, a Deep Read queue, and full-text search.</li>
+<li>Optional AI enrichment through the Codex or Claude CLI adds TL;DRs, signal scores, and tags, and unfurls arXiv, Hugging Face Papers, and GitHub links.</li>
+<li>Videos longer than 30 minutes are transcribed with <code>faster-whisper</code> or <code>yt-dlp</code> captions into timestamped chapters.</li>
+<li>Friday–Sunday HTML digests are sent over OpenMail.</li>
+</ul>
+</section>
+<section id="quick-start" class="level2">
+<h2 class="anchored" data-anchor-id="quick-start">Quick Start</h2>
+<p>The PyPI package is <code>unhoard-cli</code>.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">uv</span> tool install unhoard-cli</span>
+<span id="cb1-2"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">unhoard</span> init</span></code></pre></div></div>
+
+
+</section>
+
+ ]]></description>
+  <category>python</category>
+  <category>notion</category>
+  <category>mcp</category>
+  <category>llms</category>
+  <category>sqlite</category>
+  <guid>https://deven367.github.io/projects/unhoard.html</guid>
+  <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>article-to-kindle</title>
+  <dc:creator>Deven Mistry</dc:creator>
+  <link>https://deven367.github.io/projects/article-to-kindle.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+<p><a href="https://github.com/deven367/article-to-kindle">GitHub</a> · <a href="https://pypi.org/project/article-to-kindle/">PyPI</a></p>
+<p>article-to-kindle is a CLI that converts live web articles and <code>archive.today</code> snapshots into Kindle-ready EPUB 3 files with embedded images. It can also email the result straight to your Kindle.</p>
+<section id="highlights" class="level2">
+<h2 class="anchored" data-anchor-id="highlights">Highlights</h2>
+<ul>
+<li>Handles <code>archive.today</code> throttling with persistent cookies, gentle pacing, and challenge detection (exit code 2 when blocked). <code>--browser</code> opens a visible Chromium window when needed (requires the <code>[browser]</code> extra).</li>
+<li>Builds EPUB 3 packages with an NCX table of contents, a cover, normalized images, and a local stylesheet.</li>
+<li><code>--send</code> emails the EPUB to a Kindle address over standard-library SMTP, configured through <code>AK_*</code> environment variables.</li>
+</ul>
+</section>
+<section id="quick-start" class="level2">
+<h2 class="anchored" data-anchor-id="quick-start">Quick Start</h2>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">uv</span> tool install article-to-kindle</span>
+<span id="cb1-2"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">article-to-kindle</span> convert <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">&lt;</span>url<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">&gt;</span></span></code></pre></div></div>
+
+
+</section>
+
+ ]]></description>
+  <category>python</category>
+  <category>cli</category>
+  <category>kindle</category>
+  <category>epub</category>
+  <guid>https://deven367.github.io/projects/article-to-kindle.html</guid>
+  <pubDate>Fri, 14 Aug 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>watt-a-beat</title>
@@ -292,186 +246,7 @@ font-style: inherit;">--gui</span></span></code></pre></div></div>
   <category>cli</category>
   <category>tkinter</category>
   <guid>https://deven367.github.io/projects/watt-a-beat.html</guid>
-  <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>borderless</title>
-  <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/borderless.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-
-<p><a href="https://github.com/deven367/borderless">GitHub</a> · <a href="https://stilltrying.io/borderless/">Docs &amp; Report Viewer</a> · <a href="https://pypi.org/project/borderless/">PyPI</a></p>
-<p>borderless is a local-first CLI that scores the evidence in a profile against US talent visa criteria (EB-1A, EB-1B, EB2-NIW, O-1A). It also covers 18 talent and skilled-migration pathways across 15 other countries, including the UK, Canada, Germany, France, Australia, the UAE, Singapore, and Japan.</p>
-<p><strong>Ratings are directional evidence signals, not legal advice.</strong></p>
-<section id="highlights" class="level2">
-<h2 class="anchored" data-anchor-id="highlights">Highlights</h2>
-<ul>
-<li>Built for coding agents: <code>schema</code>, <code>validate --json</code>, <code>pathways --json</code>, a repeatable <code>--country</code> flag, and a bundled <code>SKILL.md</code>.</li>
-<li><code>--review</code> sends the results to an LLM for strategic feedback (OpenRouter by default, or Anthropic, OpenAI, or DeepSeek).</li>
-<li><code>borderless-report</code> writes Markdown reports.</li>
-<li>The static <a href="https://stilltrying.io/borderless/">report viewer</a> renders <code>report.json</code> in the browser with no backend.</li>
-</ul>
-</section>
-<section id="quick-start" class="level2">
-<h2 class="anchored" data-anchor-id="quick-start">Quick Start</h2>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><span class="ex" style="color: null;
-background-color: null;
-font-style: inherit;">uvx</span> borderless <span class="at" style="color: #657422;
-background-color: null;
-font-style: inherit;">-p</span> profile.yaml</span></code></pre></div></div>
-<p>Or install it with <code>pip install borderless</code>.</p>
-
-
-</section>
-
- ]]></description>
-  <category>python</category>
-  <category>cli</category>
-  <category>immigration</category>
-  <category>llms</category>
-  <category>agents</category>
-  <guid>https://deven367.github.io/projects/borderless.html</guid>
-  <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>unhoard</title>
-  <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/unhoard.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-
-<p><a href="https://github.com/deven367/unhoard">GitHub</a> · <a href="https://stilltrying.io/unhoard/">Docs</a> · <a href="https://pypi.org/project/unhoard-cli/">PyPI</a></p>
-<p>unhoard turns a Notion database of exported Twitter/X bookmarks into a daily review deck, a weekend email digest, and a local MCP server that coding agents can search.</p>
-<section id="highlights" class="level2">
-<h2 class="anchored" data-anchor-id="highlights">Highlights</h2>
-<ul>
-<li>Syncs Notion incrementally into local SQLite with FTS5. It only writes back to the <code>Done Reading?</code> and <code>Tags</code> properties.</li>
-<li>A keyboard-driven dashboard serves 5 cards a day (2 Fresh, 2 Vault Gems, 1 Wildcard), plus a thread and quote-tweet reader, a Deep Read queue, and full-text search.</li>
-<li>Optional AI enrichment through the Codex or Claude CLI adds TL;DRs, signal scores, and tags, and unfurls arXiv, Hugging Face Papers, and GitHub links.</li>
-<li>Videos longer than 30 minutes are transcribed with <code>faster-whisper</code> or <code>yt-dlp</code> captions into timestamped chapters.</li>
-<li>Friday–Sunday HTML digests are sent over OpenMail.</li>
-</ul>
-</section>
-<section id="quick-start" class="level2">
-<h2 class="anchored" data-anchor-id="quick-start">Quick Start</h2>
-<p>The PyPI package is <code>unhoard-cli</code>.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><span class="ex" style="color: null;
-background-color: null;
-font-style: inherit;">uv</span> tool install unhoard-cli</span>
-<span id="cb1-2"><span class="ex" style="color: null;
-background-color: null;
-font-style: inherit;">unhoard</span> init</span></code></pre></div></div>
-
-
-</section>
-
- ]]></description>
-  <category>python</category>
-  <category>notion</category>
-  <category>mcp</category>
-  <category>llms</category>
-  <category>sqlite</category>
-  <guid>https://deven367.github.io/projects/unhoard.html</guid>
-  <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>article-to-kindle</title>
-  <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/article-to-kindle.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-
-<p><a href="https://github.com/deven367/article-to-kindle">GitHub</a> · <a href="https://pypi.org/project/article-to-kindle/">PyPI</a></p>
-<p>article-to-kindle is a CLI that converts live web articles and <code>archive.today</code> snapshots into Kindle-ready EPUB 3 files with embedded images. It can also email the result straight to your Kindle.</p>
-<section id="highlights" class="level2">
-<h2 class="anchored" data-anchor-id="highlights">Highlights</h2>
-<ul>
-<li>Handles <code>archive.today</code> throttling with persistent cookies, gentle pacing, and challenge detection (exit code 2 when blocked). <code>--browser</code> opens a visible Chromium window when needed (requires the <code>[browser]</code> extra).</li>
-<li>Builds EPUB 3 packages with an NCX table of contents, a cover, normalized images, and a local stylesheet.</li>
-<li><code>--send</code> emails the EPUB to a Kindle address over standard-library SMTP, configured through <code>AK_*</code> environment variables.</li>
-</ul>
-</section>
-<section id="quick-start" class="level2">
-<h2 class="anchored" data-anchor-id="quick-start">Quick Start</h2>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><span class="ex" style="color: null;
-background-color: null;
-font-style: inherit;">uv</span> tool install article-to-kindle</span>
-<span id="cb1-2"><span class="ex" style="color: null;
-background-color: null;
-font-style: inherit;">article-to-kindle</span> convert <span class="op" style="color: #5E5E5E;
-background-color: null;
-font-style: inherit;">&lt;</span>url<span class="op" style="color: #5E5E5E;
-background-color: null;
-font-style: inherit;">&gt;</span></span></code></pre></div></div>
-
-
-</section>
-
- ]]></description>
-  <category>python</category>
-  <category>cli</category>
-  <category>kindle</category>
-  <category>epub</category>
-  <guid>https://deven367.github.io/projects/article-to-kindle.html</guid>
-  <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>writes-like-you</title>
-  <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/writes-like-you.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-
-<p><a href="https://github.com/deven367/writes-like-you">GitHub</a></p>
-<p>writes-like-you fine-tunes a language model to match your writing style, using your own Notion writing archive as training data.</p>
-<section id="highlights" class="level2">
-<h2 class="anchored" data-anchor-id="highlights">Highlights</h2>
-<ul>
-<li>The <code>wlu</code> CLI exports a Notion database to a CSV with one row per UTC date.</li>
-<li>The export handles nested and paginated blocks, makes sequential rate-limited requests, and reports Notion API errors explicitly.</li>
-<li>The fine-tuning notebook lives at <code>nbs/finetune.ipynb</code>.</li>
-<li>Uses <code>uv</code>, <code>make</code>, and Python 3.13.</li>
-</ul>
-</section>
-<section id="quick-start" class="level2">
-<h2 class="anchored" data-anchor-id="quick-start">Quick Start</h2>
-<p>From a clone of the repo, set <code>NOTION_TOKEN</code> and <code>NOTION_DATABASE_ID</code> in <code>.env</code>, then run:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><span class="fu" style="color: #4758AB;
-background-color: null;
-font-style: inherit;">make</span> sync <span class="kw" style="color: #003B4F;
-background-color: null;
-font-weight: bold;
-font-style: inherit;">&amp;&amp;</span> <span class="fu" style="color: #4758AB;
-background-color: null;
-font-style: inherit;">make</span> run</span></code></pre></div></div>
-
-
-</section>
-
- ]]></description>
-  <category>python</category>
-  <category>llms</category>
-  <category>fine-tuning</category>
-  <category>notion</category>
-  <guid>https://deven367.github.io/projects/writes-like-you.html</guid>
-  <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
+  <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>viz-interest</title>
@@ -495,7 +270,50 @@ font-style: inherit;">make</span> run</span></code></pre></div></div>
   <category>visualization</category>
   <category>finance</category>
   <guid>https://deven367.github.io/projects/viz-interest.html</guid>
-  <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
+  <pubDate>Mon, 06 Apr 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>ATS Resume Checker</title>
+  <dc:creator>Deven Mistry</dc:creator>
+  <link>https://deven367.github.io/projects/ats-resume-checker.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+<p><a href="https://github.com/deven367/ats-resume-checker">GitHub</a> · <a href="https://stilltrying.io/ats-resume-checker/">Web App</a></p>
+<p>ATS Resume Checker scores a PDF or DOCX resume for applicant tracking system (ATS) compatibility. By default it runs offline heuristic checks. It can also emit structured JSON for coding agents, or call an LLM to review and rewrite the resume.</p>
+<section id="highlights" class="level2">
+<h2 class="anchored" data-anchor-id="highlights">Highlights</h2>
+<ul>
+<li>Seven weighted checks add up to a score out of 100: contact info, standard sections, action verbs, quantified results, length, formatting, and skills.</li>
+<li>The web app runs entirely in the browser. Your resume never leaves your device unless you run the optional AI review with your own API key.</li>
+<li><code>--json --include-text</code> and a bundled <code>SKILL.md</code> let coding agents run a fix-and-rescore loop.</li>
+<li><code>--llm openai|anthropic|auto</code> adds an LLM review and rewrite on top of the heuristic score.</li>
+</ul>
+</section>
+<section id="quick-start" class="level2">
+<h2 class="anchored" data-anchor-id="quick-start">Quick Start</h2>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">uvx</span> <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">--from</span> git+https://github.com/deven367/ats-resume-checker ats-check resume.pdf</span></code></pre></div></div>
+<p>This project is not published on PyPI (the <code>ats-resume-checker</code> package there is unrelated); install it from GitHub as shown above, or use the <a href="https://stilltrying.io/ats-resume-checker/">web app</a>.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>python</category>
+  <category>resume</category>
+  <category>llms</category>
+  <category>web-app</category>
+  <category>agents</category>
+  <guid>https://deven367.github.io/projects/ats-resume-checker.html</guid>
+  <pubDate>Fri, 27 Feb 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Autograder</title>
@@ -545,6 +363,51 @@ font-style: inherit;">-d</span></span></code></pre></div></div>
   <pubDate>Tue, 10 Feb 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
+  <title>Splitter</title>
+  <dc:creator>Deven Mistry</dc:creator>
+  <link>https://deven367.github.io/projects/splitter.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+<p><a href="https://github.com/deven367/splitter">GitHub</a> · <a href="https://stilltrying.io/splitter/">Live App</a></p>
+<p>Splitter tracks shared expenses for a group and works out the simplest way to settle up. It is a React 18 + Vite app that runs entirely in the browser, with no backend.</p>
+<section id="highlights" class="level2">
+<h2 class="anchored" data-anchor-id="highlights">Highlights</h2>
+<ul>
+<li>Data stays in <code>localStorage</code>, or optionally syncs to your own private GitHub repo through a fine-grained token.</li>
+<li>A strict Content Security Policy only allows requests to <code>api.github.com</code>. Sync conflicts offer Keep Local, Use Remote, or Merge.</li>
+<li>Supports groups, members, and equal, percentage, or custom splits, with deterministic cent rounding.</li>
+<li>Suggests a simplified set of settlement payments, tracks payments as they happen, and exports to Excel (<code>.xlsx</code>).</li>
+</ul>
+</section>
+<section id="quick-start" class="level2">
+<h2 class="anchored" data-anchor-id="quick-start">Quick Start</h2>
+<p>Use the hosted app at <a href="https://stilltrying.io/splitter/">stilltrying.io/splitter</a>, or run it locally from a clone of the repo:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">npm</span> ci <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">&amp;&amp;</span> <span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">npm</span> run dev</span></code></pre></div></div>
+
+
+</section>
+
+ ]]></description>
+  <category>javascript</category>
+  <category>react</category>
+  <category>web-app</category>
+  <category>finance</category>
+  <guid>https://deven367.github.io/projects/splitter.html</guid>
+  <pubDate>Sun, 11 Jan 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
   <title>llama.cpp Conversation Viewer</title>
   <dc:creator>Deven Mistry</dc:creator>
   <link>https://deven367.github.io/projects/llamacpp-conversation-viewer.html</link>
@@ -567,6 +430,52 @@ font-style: inherit;">-d</span></span></code></pre></div></div>
   <category>huggingface</category>
   <guid>https://deven367.github.io/projects/llamacpp-conversation-viewer.html</guid>
   <pubDate>Sun, 09 Nov 2025 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>GitHub Streak</title>
+  <dc:creator>Deven Mistry</dc:creator>
+  <link>https://deven367.github.io/projects/github-streak.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+<p><a href="https://github.com/deven367/github-streak">GitHub</a> · <a href="https://stilltrying.io/github-streak/">Docs</a> · <a href="https://pypi.org/project/github-streak/">PyPI</a></p>
+<p><code>ghstreak</code> tracks your current, previous, and longest GitHub contribution streaks using the GitHub GraphQL API. Use it as a CLI, a full-screen terminal dashboard, or a Python library.</p>
+<section id="highlights" class="level2">
+<h2 class="anchored" data-anchor-id="highlights">Highlights</h2>
+<ul>
+<li>An inline Rich summary shows the time left until midnight, progress toward your best streak, and a weekday breakdown.</li>
+<li><code>--tui</code> opens Streak Studio, a full-screen Textual dashboard with insights and calendar tabs.</li>
+<li>Supports <code>--days N</code>, <code>--all-time</code>, <code>--json</code>, and <code>--plain</code> output.</li>
+<li>Python API: <code>fetch_contribution_history</code> and <code>calculate_insights</code>.</li>
+<li>Authenticates with <code>GITHUB_TOKEN</code>, <code>GH_TOKEN</code>, or <code>gh auth token</code>.</li>
+</ul>
+</section>
+<section id="quick-start" class="level2">
+<h2 class="anchored" data-anchor-id="quick-start">Quick Start</h2>
+<p>The PyPI package is <code>github-streak</code>; the command it installs is <code>ghstreak</code>.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">pip</span> install github-streak</span>
+<span id="cb1-2"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">ghstreak</span> <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">--tui</span></span></code></pre></div></div>
+
+
+</section>
+
+ ]]></description>
+  <category>python</category>
+  <category>github</category>
+  <category>cli</category>
+  <category>textual</category>
+  <guid>https://deven367.github.io/projects/github-streak.html</guid>
+  <pubDate>Fri, 25 Oct 2024 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>talk-to-a-file</title>
@@ -606,7 +515,7 @@ font-style: inherit;">talk-to-a-file</span> paper.pdf</span></code></pre></div><
   <category>llms</category>
   <category>cli</category>
   <guid>https://deven367.github.io/projects/talk-to-a-file.html</guid>
-  <pubDate>Fri, 10 Oct 2025 00:00:00 GMT</pubDate>
+  <pubDate>Thu, 30 May 2024 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>nbdev-oauth</title>
@@ -629,7 +538,98 @@ font-style: inherit;">talk-to-a-file</span> paper.pdf</span></code></pre></div><
   <category>nbdev</category>
   <category>oauth</category>
   <guid>https://deven367.github.io/projects/nbdev-oauth.html</guid>
-  <pubDate>Sun, 19 Mar 2023 00:00:00 GMT</pubDate>
+  <pubDate>Sat, 25 Feb 2023 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>YT Video Annotator</title>
+  <dc:creator>Deven Mistry</dc:creator>
+  <link>https://deven367.github.io/projects/yt-video-annotator.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+<p><a href="https://github.com/deven367/yt-video-annotator">GitHub</a> · <a href="https://huggingface.co/spaces/deven367/yt-video-annotator-hf/">Live Demo</a></p>
+<p>YT Video Annotator is a Streamlit app that transcribes a YouTube video (fetched with <code>yt-dlp</code>) or an uploaded audio file locally with Whisper (<code>pywhispercpp</code>). You can then search the timestamped transcript and jump straight to the part of the video you care about.</p>
+<section id="highlights" class="level2">
+<h2 class="anchored" data-anchor-id="highlights">Highlights</h2>
+<ul>
+<li>Clicking a search match or a timestamp seeks the player to that point.</li>
+<li>Download the edited transcript or an SRT subtitle file.</li>
+<li>Audio and transcript caches are bounded, and failed downloads or transcriptions can be retried.</li>
+<li>Requires FFmpeg.</li>
+</ul>
+</section>
+<section id="quick-start" class="level2">
+<h2 class="anchored" data-anchor-id="quick-start">Quick Start</h2>
+<p>From a clone of the repo:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">pip</span> install <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-e</span> .</span>
+<span id="cb1-2"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">run_app</span></span></code></pre></div></div>
+<p>Or try the <a href="https://huggingface.co/spaces/deven367/yt-video-annotator-hf/">Hugging Face Space</a>.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>python</category>
+  <category>whisper</category>
+  <category>streamlit</category>
+  <category>huggingface</category>
+  <guid>https://deven367.github.io/projects/yt-video-annotator.html</guid>
+  <pubDate>Sun, 22 Jan 2023 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>writes-like-you</title>
+  <dc:creator>Deven Mistry</dc:creator>
+  <link>https://deven367.github.io/projects/writes-like-you.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+<p><a href="https://github.com/deven367/writes-like-you">GitHub</a></p>
+<p>writes-like-you fine-tunes a language model to match your writing style, using your own Notion writing archive as training data.</p>
+<section id="highlights" class="level2">
+<h2 class="anchored" data-anchor-id="highlights">Highlights</h2>
+<ul>
+<li>The <code>wlu</code> CLI exports a Notion database to a CSV with one row per UTC date.</li>
+<li>The export handles nested and paginated blocks, makes sequential rate-limited requests, and reports Notion API errors explicitly.</li>
+<li>The fine-tuning notebook lives at <code>nbs/finetune.ipynb</code>.</li>
+<li>Uses <code>uv</code>, <code>make</code>, and Python 3.13.</li>
+</ul>
+</section>
+<section id="quick-start" class="level2">
+<h2 class="anchored" data-anchor-id="quick-start">Quick Start</h2>
+<p>From a clone of the repo, set <code>NOTION_TOKEN</code> and <code>NOTION_DATABASE_ID</code> in <code>.env</code>, then run:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">make</span> sync <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">&amp;&amp;</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">make</span> run</span></code></pre></div></div>
+
+
+</section>
+
+ ]]></description>
+  <category>python</category>
+  <category>llms</category>
+  <category>fine-tuning</category>
+  <category>notion</category>
+  <guid>https://deven367.github.io/projects/writes-like-you.html</guid>
+  <pubDate>Mon, 07 Mar 2022 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>clean-plot</title>
@@ -668,7 +668,7 @@ font-style: inherit;">pip</span> install clean-plot</span></code></pre></div></d
   <category>visualization</category>
   <category>nbdev</category>
   <guid>https://deven367.github.io/projects/clean-plot.html</guid>
-  <pubDate>Fri, 26 Aug 2022 00:00:00 GMT</pubDate>
+  <pubDate>Fri, 11 Jun 2021 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Master’s Thesis</title>
@@ -691,7 +691,7 @@ font-style: inherit;">pip</span> install clean-plot</span></code></pre></div></d
   <category>nlp</category>
   <category>research</category>
   <guid>https://deven367.github.io/projects/masters-thesis.html</guid>
-  <pubDate>Sun, 21 Aug 2022 00:00:00 GMT</pubDate>
+  <pubDate>Sun, 20 Dec 2020 00:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

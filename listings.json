@@ -28,21 +28,21 @@
   {
     "listing": "/projects.html",
     "items": [
-      "/projects/ats-resume-checker.html",
-      "/projects/splitter.html",
-      "/projects/yt-video-annotator.html",
-      "/projects/github-streak.html",
       "/projects/unblunder.html",
-      "/projects/watt-a-beat.html",
       "/projects/borderless.html",
       "/projects/unhoard.html",
       "/projects/article-to-kindle.html",
-      "/projects/writes-like-you.html",
+      "/projects/watt-a-beat.html",
       "/projects/viz-interest.html",
+      "/projects/ats-resume-checker.html",
       "/projects/autograder.html",
+      "/projects/splitter.html",
       "/projects/llamacpp-conversation-viewer.html",
+      "/projects/github-streak.html",
       "/projects/talk-to-a-file.html",
       "/projects/nbdev-oauth.html",
+      "/projects/yt-video-annotator.html",
+      "/projects/writes-like-you.html",
       "/projects/clean-plot.html",
       "/projects/masters-thesis.html"
     ]
