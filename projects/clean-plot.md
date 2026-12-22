@@ -2,7 +2,7 @@
 title: "clean-plot"
 description: "An nbdev library for cleaning text into sentences for sentence encoders and visualizing the resulting embeddings."
 author: "Deven Mistry"
-date: "2022-08-26"
+date: "2021-06-11"
 categories: [python, nlp, embeddings, visualization, nbdev]
 ---
 

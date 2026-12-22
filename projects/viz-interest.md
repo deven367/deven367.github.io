@@ -2,7 +2,7 @@
 title: "viz-interest"
 description: "A small interactive chart of how compound interest grows over time."
 author: "Deven Mistry"
-date: "2026-10-07"
+date: "2026-04-06"
 categories: [javascript, canvas, visualization, finance]
 ---
 

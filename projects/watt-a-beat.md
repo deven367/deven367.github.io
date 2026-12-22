@@ -2,7 +2,7 @@
 title: "watt-a-beat"
 description: "Turn live GPU utilization into a procedural drone and beat, with a Winamp-style floating widget."
 author: "Deven Mistry"
-date: "2026-12-12"
+date: "2026-07-26"
 categories: [python, audio, gpu, cli, tkinter]
 ---
 

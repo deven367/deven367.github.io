@@ -2,7 +2,7 @@
 title: "talk-to-a-file"
 description: "A minimal CLI for asking Claude questions about a PDF from your terminal."
 author: "Deven Mistry"
-date: "2025-10-10"
+date: "2024-05-30"
 categories: [python, anthropic, llms, cli]
 aliases: [talk-to-a-paper.html]
 ---

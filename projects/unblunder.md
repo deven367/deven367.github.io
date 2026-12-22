@@ -2,7 +2,7 @@
 title: "unblunder"
 description: "Analyze your Chess.com or Lichess games locally with Stockfish and find the recurring mistakes that cost you the most."
 author: "Deven Mistry"
-date: "2026-12-15"
+date: "2026-12-13"
 categories: [python, chess, stockfish, cli, agents]
 ---
 

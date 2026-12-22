@@ -2,7 +2,7 @@
 title: "GitHub Streak"
 description: "Track your current, previous, and longest GitHub contribution streaks from the terminal or Python."
 author: "Deven Mistry"
-date: "2026-12-16"
+date: "2024-10-25"
 categories: [python, github, cli, textual]
 ---
 

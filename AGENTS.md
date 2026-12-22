@@ -17,7 +17,7 @@ Deven Mistry's personal Quarto site, published at `stilltrying.io` / `deven367.g
 
 ## Project page format
 
-- Frontmatter: `title`, `description`, `author`, `date` (latest meaningful release or update date), lowercase `categories`.
+- Frontmatter: `title`, `description`, `author`, `date` (repo creation date), lowercase `categories`.
 - No `# H1` in the body; the title banner renders `title`.
 - A links line under the frontmatter, then a short intro, `## Highlights`, and `## Quick Start` where relevant.
 - Plain, factual prose. No marketing language.

@@ -2,7 +2,7 @@
 title: "writes-like-you"
 description: "Fine-tune a language model on your own Notion writing archive so it writes in your style."
 author: "Deven Mistry"
-date: "2026-10-15"
+date: "2022-03-07"
 categories: [python, llms, fine-tuning, notion]
 ---
 

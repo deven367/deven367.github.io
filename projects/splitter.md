@@ -2,7 +2,7 @@
 title: "Splitter"
 description: "A browser-only app for tracking shared group expenses and settling up with a simplified list of payments."
 author: "Deven Mistry"
-date: "2026-12-20"
+date: "2026-01-11"
 categories: [javascript, react, web-app, finance]
 ---
 
