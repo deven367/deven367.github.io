@@ -45,7 +45,7 @@
 #listing-portfolio .project-index section:first-of-type article { flex: auto; padding: 1.3rem 0; }
 #listing-portfolio .project-index section:first-of-type h3 { font-size: 1.5rem; }
 #listing-portfolio .project-index section:first-of-type p { font-size: .97rem; margin: .4rem 0 .7rem; }
-#listing-portfolio .project-index section:first-of-type code { padding: 0; background: transparent; font-size: .81rem; color: var(--accent); }
+#listing-portfolio .project-index section:first-of-type code { padding: 0; background: transparent; font-size: .81rem; color: var(--accent); white-space: pre-wrap; overflow-wrap: anywhere; }
 #listing-portfolio .project-index section:first-of-type code::before { content: "$ "; font-weight: bold; }
 
 /* Narrow screens: one column, with jump links to each section */

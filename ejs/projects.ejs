@@ -1,6 +1,7 @@
 ```{=html}
 <%
-const slug = kind => kind.toLowerCase().replace(/[^a-z]+/g, "-");
+const esc = text => String(text).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+const slug = kind => kind.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "-");
 const selected = "Selected tools";
 const groups = new Map([[selected, []]]);
 for (const item of items) {
@@ -12,18 +13,18 @@ for (const item of items) {
 <div class="project-index" style="--groups: <%= groups.size %>">
   <nav aria-label="Project sections">
     <% for (const kind of groups.keys()) { %>
-    <a href="#<%= slug(kind) %>"><%= kind %></a>
+    <a href="#<%= slug(kind) %>"><%= esc(kind) %></a>
     <% } %>
   </nav>
   <% for (const [kind, projects] of groups) { %>
   <section id="<%= slug(kind) %>">
-    <h2><% if (kind === selected) { %><i class="bi bi-terminal"></i><% } %><%= kind %> <small><%= projects.length %></small></h2>
+    <h2><% if (kind === selected) { %><i class="bi bi-terminal"></i><% } %><%= esc(kind) %> <small><%= projects.length %></small></h2>
     <% for (const item of projects) { %>
     <article>
-      <h3><a href="<%- item.path %>"><%= item.title %></a><time><%= item.date %></time></h3>
-      <p><%= item.description %></p>
+      <h3><a href="<%- item.path %>"><%= esc(item.title) %></a> <time><%= item.date %></time></h3>
+      <p><%= esc(item.description) %></p>
       <% if (item.example) { %>
-      <code><%= item.example.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;") %></code>
+      <code><%= esc(item.example) %></code>
       <% } %>
     </article>
     <% } %>
