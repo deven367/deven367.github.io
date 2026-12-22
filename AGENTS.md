@@ -1,0 +1,27 @@
+# AGENTS.md
+
+Deven Mistry's personal Quarto site, published at `stilltrying.io` / `deven367.github.io`. This is a **public** site.
+
+## Content ownership
+
+- **Human-written only:** `about.qmd`, `posts/`, and `TIL/`. Agents must not author or edit them unless the user explicitly asks for draft revisions or edits to a specific file.
+- **Agent-maintainable:** `projects/` and `projects.qmd`, plus technical site/build fixes when requested.
+- Leave everything else (`index.qmd`, `blog.qmd`, `til.qmd`, `publications/`, `publications.qmd`, `ejs/`, `_quarto.yml`) alone unless asked.
+
+## Public-only and verification rules
+
+- Only include repos that are verified public (`gh repo view <repo> --json visibility`).
+- Never mention private repos or personal details.
+- Verify PyPI ownership before linking: several names collide with unrelated packages (e.g., `unhoard` → use `unhoard-cli`; `ghstreak` → use `github-streak`; the PyPI names `splitter` and `ats-resume-checker` belong to unrelated packages, so never link them).
+- Verify every live URL before linking. Use `https://stilltrying.io/<repo>/` for hosted docs/apps (HTTPS, not `deven367.github.io/<repo>/`).
+
+## Project page format
+
+- Frontmatter: `title`, `description`, `author`, `date` (latest meaningful release or update date), lowercase `categories`.
+- No `# H1` in the body; the title banner renders `title`.
+- A links line under the frontmatter, then a short intro, `## Highlights`, and `## Quick Start` where relevant.
+- Plain, factual prose. No marketing language.
+
+## Build check
+
+Run `quarto render` and confirm it exits cleanly with no broken links before committing. `_site/` is gitignored; do not commit it.
