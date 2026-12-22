@@ -6,7 +6,7 @@ Deven Mistry's personal Quarto site, published at `stilltrying.io` / `deven367.g
 
 - **Human-written only:** `about.qmd`, `posts/`, and `TIL/`. Agents must not author or edit them unless the user explicitly asks for draft revisions or edits to a specific file.
 - **Agent-maintainable:** `projects/`, `projects.qmd`, and the Projects page layout (`ejs/projects.ejs` and the Projects block in `styles.css`), plus technical site/build fixes when requested.
-- Leave everything else (`index.qmd`, `blog.qmd`, `til.qmd`, `publications/`, `publications.qmd`, `ejs/article*.ejs`, `_quarto.yml`) alone unless asked.
+- Leave everything else (`index.qmd`, `blog.qmd`, `til.qmd`, `publications/`, `publications.qmd`, `ejs/publications.ejs`, `ejs/article-card.ejs`, `_quarto.yml`) alone unless asked.
 
 ## Public-only and verification rules
 
@@ -23,6 +23,12 @@ Deven Mistry's personal Quarto site, published at `stilltrying.io` / `deven367.g
 - No `# H1` in the body; the title banner renders `title`.
 - A links line under the frontmatter, then a short intro, `## Highlights`, and `## Quick Start` where relevant.
 - Plain, factual prose. No marketing language.
+
+## Publication page format
+
+- One file per paper in `publications/articles/`; keep existing filenames when a preprint is published, so links keep working.
+- Frontmatter: `title`, `kind` (`Conference papers`, `Journal articles`, `Preprints` or `Thesis`), `venue` (short tag shown beside the entry), `publication`, `year`, `author` (a list, full names), lowercase `categories`; links as `paper`, `preprint`, `doi` (bare, without `https://doi.org/`), `materials`.
+- Check authors and venue against arXiv or the publisher. Name-based indexes mix in other authors with similar names.
 
 ## Build check
 

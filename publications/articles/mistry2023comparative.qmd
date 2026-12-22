@@ -1,11 +1,15 @@
 ---
 title: "A Comparative Study of Sentence Embedding Models for Assessing Semantic Variation"
 type: "article"
-author: "Mistry, Deven Mahesh and Minai, Ali A"
-year: "2023"
-publication: "International Conference on Artificial Neural Networks"
+kind: "Conference papers"
+author:
+  - Deven Mahesh Mistry
+  - Ali A. Minai
+year: 2023
+publication: "ICANN 2023"
+venue: "ICANN"
 preprint: "https://arxiv.org/abs/2308.04625"
-doi: "https://doi.org/10.48550/arXiv.2308.04625"
+doi: "10.1007/978-3-031-44204-9_1"
 toc: false
 categories:
   - sentence embeddings
@@ -15,7 +19,7 @@ categories:
 
 ## Citation (APA 7)
 
-> Mistry, Deven Mahesh and Minai, Ali A (2023). A Comparative Study of Sentence Embedding Models for Assessing Semantic Variation. International Conference on Artificial Neural Networks. pg 1-12.
+> Mistry, D. M., & Minai, A. A. (2023). A Comparative Study of Sentence Embedding Models for Assessing Semantic Variation. In *Artificial Neural Networks and Machine Learning – ICANN 2023* (Lecture Notes in Computer Science, pp. 1–12). Springer. https://doi.org/10.1007/978-3-031-44204-9_1
 
 ## Abstract
 
