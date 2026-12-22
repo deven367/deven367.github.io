@@ -16,13 +16,15 @@ const esc = text => String(text).replaceAll("&", "&amp;").replaceAll("<", "&lt;"
   %>
   <article class="paper">
     <div class="rail">
+      <% if (item.venue) { %>
       <span class="venue<%= outline ? " outline" : "" %>"><%= esc(item.venue) %></span>
+      <% } %>
       <time><%= item.year %></time>
     </div>
     <div>
       <h3><a href="<%- item.path %>"><%= esc(item.title) %></a></h3>
       <p><%= authors %></p>
-      <% if (["Journal articles", "Thesis"].includes(item.kind)) { %>
+      <% if (item.publication && ["Journal articles", "Thesis"].includes(item.kind)) { %>
       <p><em><%= esc(item.publication) %></em></p>
       <% } %>
       <% if (links.length) { %>
