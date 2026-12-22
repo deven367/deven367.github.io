@@ -1,14 +1,19 @@
 ---
 title: "Projects"
 listing:
+  id: portfolio
   contents: projects
   sort: "date desc"
-  type: default
-  categories: true
-  sort-ui: [date, title]
-  filter-ui: true
+  date-format: "YYYY"
+  template: ejs/projects.ejs
+  sort-ui: false
+  filter-ui: false
   feed: true
 
 page-layout: full
+anchor-sections: false
 title-block-banner: true
 ---
+
+::: {#portfolio}
+:::

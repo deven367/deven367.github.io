@@ -3,6 +3,7 @@ title: "GitHub Streak"
 description: "Track your current, previous, and longest GitHub contribution streaks from the terminal or Python."
 author: "Deven Mistry"
 date: "2024-10-25"
+example: ghstreak --tui
 categories: [python, github, cli, textual]
 ---
 

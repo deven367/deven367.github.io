@@ -3,6 +3,7 @@ title: "unhoard"
 description: "Turn a Notion database of Twitter/X bookmarks into a daily review deck, a weekend digest, and a local MCP server."
 author: "Deven Mistry"
 date: "2026-12-01"
+example: unhoard init
 categories: [python, notion, mcp, llms, sqlite]
 ---
 

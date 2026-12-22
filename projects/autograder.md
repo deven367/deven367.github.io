@@ -3,6 +3,7 @@ title: "Autograder"
 description: "Self-hosted, Dockerized GitHub Actions runners for grading coursework on GitHub Enterprise Server."
 author: "Deven Mistry"
 date: "2026-02-10"
+kind: Research & experiments
 categories: [docker, github-actions, teaching, devops]
 ---
 

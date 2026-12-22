@@ -1,1 +1,57 @@
 /* css styles */
+
+/* Projects page (ejs/projects.ejs): a selected-tools panel beside a grouped index */
+#listing-portfolio .project-index {
+  --accent: color-mix(in srgb, var(--bs-link-color) 45%, var(--bs-body-color));
+  display: grid;
+  grid-template-columns: 45% 1fr;
+  gap: 1.6rem 4%;
+}
+#listing-portfolio .project-index nav { display: none; }
+#listing-portfolio .project-index section { grid-column: 2; }
+#listing-portfolio .project-index h2,
+#listing-portfolio .project-index h3 { display: flex; align-items: center; gap: .6rem; margin: 0; padding: 0; border: none; }
+#listing-portfolio .project-index h2 { font-size: 1.35rem; padding-bottom: .7rem; }
+#listing-portfolio .project-index small,
+#listing-portfolio .project-index time { font: .82rem var(--bs-font-monospace); color: var(--bs-secondary-color); }
+#listing-portfolio .project-index small { background: color-mix(in srgb, currentColor 9%, transparent); padding: .2rem .45rem; border-radius: 1rem; }
+#listing-portfolio .project-index time { margin-left: auto; }
+#listing-portfolio .project-index article { border-top: 1px solid color-mix(in srgb, currentColor 15%, transparent); padding: .7rem 0; }
+#listing-portfolio .project-index h3 { font-size: 1.08rem; }
+#listing-portfolio .project-index a { color: var(--accent); font-weight: 700; text-decoration: none; }
+#listing-portfolio .project-index a::after { content: "\00a0→"; font-weight: 400; }
+#listing-portfolio .project-index a:hover,
+#listing-portfolio .project-index a:focus-visible { text-decoration: underline; text-underline-offset: .18em; }
+#listing-portfolio .project-index p { font-size: .92rem; line-height: 1.4; margin: .25rem 0 0; }
+
+/* Selected tools: the first section fills the left column */
+#listing-portfolio .project-index section:first-of-type {
+  grid-area: 1 / 1 / var(--groups);
+  display: flex;
+  flex-direction: column;
+  margin-top: -1.5rem;
+  padding: 1.5rem 1.8rem 0;
+  background: var(--bs-primary); /* fallback where color-mix() is unsupported */
+  background: color-mix(in srgb, var(--bs-primary) 56%, var(--bs-gray-900));
+  --accent: color-mix(in srgb, var(--bs-teal) 60%, var(--bs-white));
+  color: var(--bs-white);
+  border-radius: .6rem;
+}
+#listing-portfolio .project-index section:first-of-type h2,
+#listing-portfolio .project-index section:first-of-type h3,
+#listing-portfolio .project-index section:first-of-type small,
+#listing-portfolio .project-index section:first-of-type time { color: inherit; }
+#listing-portfolio .project-index section:first-of-type time { opacity: .72; }
+#listing-portfolio .project-index section:first-of-type article { flex: auto; padding: 1.3rem 0; }
+#listing-portfolio .project-index section:first-of-type h3 { font-size: 1.5rem; }
+#listing-portfolio .project-index section:first-of-type p { font-size: .97rem; margin: .4rem 0 .7rem; }
+#listing-portfolio .project-index section:first-of-type code { padding: 0; background: transparent; font-size: .81rem; color: var(--accent); }
+#listing-portfolio .project-index section:first-of-type code::before { content: "$ "; font-weight: bold; }
+
+/* Narrow screens: one column, with jump links to each section */
+@media (max-width: 850px) {
+  #listing-portfolio .project-index { display: flex; flex-direction: column; }
+  #listing-portfolio .project-index nav { display: grid; grid-template-columns: auto auto; gap: .6rem; font-size: .85rem; margin-top: -1.5rem; }
+  #listing-portfolio .project-index nav a::after { content: "\00a0↓"; }
+  #listing-portfolio .project-index section:first-of-type { padding: 1rem 1rem 0; margin: 0; }
+}
