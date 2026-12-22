@@ -252,25 +252,46 @@
     "text": "The ability to view images in a terminal is a very handy skill. I recently ran into this issue when I was working on a project which had over a million images on a network drive.\nThe problem became a complex one to solve as even running a mere ls command was not an option on the network drive.\nFiring up a jupyter notebook server everytime to view an image was not a feasible option. And there had to be a better way.\nUpon some searching I found some popular options\n\nfeh\nTerminalImageViewer (tiv)\nViu\n\nIn my use case, the best one which worked the best in my use case was viu because of its support for jpgs."
   },
   {
-    "objectID": "publications/articles/mistry2025emergence.html",
-    "href": "publications/articles/mistry2025emergence.html",
-    "title": "Emergence of Episodic Memory in Transformers - Characterizing Changes in Temporal Structure of Attention Scores During Training",
+    "objectID": "publications/articles/bajaj2026temporal.html",
+    "href": "publications/articles/bajaj2026temporal.html",
+    "title": "Temporal Dependencies in In-Context Learning: The Role of Induction Heads",
     "section": "",
-    "text": "Mistry, D. M., Bajaj, A., Aggarwal, Y., Maini, S. S., & Tiganj, Z. (2025). Emergence of Episodic Memory in Transformers: Characterizing Changes in Temporal Structure of Attention Scores During Training. arXiv preprint arXiv:2502.06902."
+    "text": "Bajaj, A., Mistry, D. M., Maini, S. S., Aggarwal, Y., Dickson, B., & Tiganj, Z. (2026). Temporal Dependencies in In-Context Learning: The Role of Induction Heads. arXiv preprint arXiv:2604.01094."
   },
   {
-    "objectID": "publications/articles/mistry2025emergence.html#citation-apa-7",
-    "href": "publications/articles/mistry2025emergence.html#citation-apa-7",
-    "title": "Emergence of Episodic Memory in Transformers - Characterizing Changes in Temporal Structure of Attention Scores During Training",
+    "objectID": "publications/articles/bajaj2026temporal.html#citation-apa-7",
+    "href": "publications/articles/bajaj2026temporal.html#citation-apa-7",
+    "title": "Temporal Dependencies in In-Context Learning: The Role of Induction Heads",
     "section": "",
-    "text": "Mistry, D. M., Bajaj, A., Aggarwal, Y., Maini, S. S., & Tiganj, Z. (2025). Emergence of Episodic Memory in Transformers: Characterizing Changes in Temporal Structure of Attention Scores During Training. arXiv preprint arXiv:2502.06902."
+    "text": "Bajaj, A., Mistry, D. M., Maini, S. S., Aggarwal, Y., Dickson, B., & Tiganj, Z. (2026). Temporal Dependencies in In-Context Learning: The Role of Induction Heads. arXiv preprint arXiv:2604.01094."
   },
   {
-    "objectID": "publications/articles/mistry2025emergence.html#abstract",
-    "href": "publications/articles/mistry2025emergence.html#abstract",
-    "title": "Emergence of Episodic Memory in Transformers - Characterizing Changes in Temporal Structure of Attention Scores During Training",
+    "objectID": "publications/articles/bajaj2026temporal.html#abstract",
+    "href": "publications/articles/bajaj2026temporal.html#abstract",
+    "title": "Temporal Dependencies in In-Context Learning: The Role of Induction Heads",
     "section": "Abstract",
-    "text": "Abstract\nWe investigate in-context temporal biases in attention heads and transformer outputs. Using cognitive science methodologies, we analyze attention scores and outputs of the GPT-2 models of varying sizes. Across attention heads, we observe effects characteristic of human episodic memory, including temporal contiguity, primacy and recency. Transformer outputs demonstrate a tendency toward in-context serial recall. Importantly, this effect is eliminated after the ablation of the induction heads, which are the driving force behind the contiguity effect. Our findings offer insights into how transformers organize information temporally during in-context learning, shedding light on their similarities and differences with human memory and learning."
+    "text": "Abstract\nLarge language models (LLMs) exhibit strong in-context learning capabilities, but how they track and retrieve information from context remains underexplored. Drawing on the free recall paradigm in cognitive science (where participants recall list items in any order), we show that several open-source LLMs consistently display a serial-recall-like pattern, assigning peak probability to tokens that immediately follow a repeated token in the input sequence. Through systematic ablation experiments, we show that induction heads, specialized attention heads that attend to the token following a previous occurrence of the current token, play an important role in this phenomenon. Removing heads with a high induction score substantially reduces the +1 lag bias, whereas ablating random heads does not reproduce the same reduction. We also show that removing heads with high induction scores impairs the performance of models prompted to do serial recall using few-shot learning to a larger extent than removing random heads. Our findings highlight a mechanistically specific connection between induction heads and temporal context processing in transformers, suggesting that these heads are especially important for ordered retrieval and serial-recall-like behavior during in-context learning."
+  },
+  {
+    "objectID": "publications/articles/bajaj2025beyond.html",
+    "href": "publications/articles/bajaj2025beyond.html",
+    "title": "Beyond Semantics: How Temporal Biases Shape Retrieval in Transformer and State-Space Models",
+    "section": "",
+    "text": "Bajaj, A., Mistry, D. M., Maini, S. S., Aggarwal, Y., & Tiganj, Z. (2026). Beyond Semantics: How Temporal Biases Shape Retrieval in Transformer and State-Space Models. In Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers) (pp. 7562–7581). Association for Computational Linguistics. https://doi.org/10.18653/v1/2026.eacl-long.355"
+  },
+  {
+    "objectID": "publications/articles/bajaj2025beyond.html#citation-apa-7",
+    "href": "publications/articles/bajaj2025beyond.html#citation-apa-7",
+    "title": "Beyond Semantics: How Temporal Biases Shape Retrieval in Transformer and State-Space Models",
+    "section": "",
+    "text": "Bajaj, A., Mistry, D. M., Maini, S. S., Aggarwal, Y., & Tiganj, Z. (2026). Beyond Semantics: How Temporal Biases Shape Retrieval in Transformer and State-Space Models. In Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers) (pp. 7562–7581). Association for Computational Linguistics. https://doi.org/10.18653/v1/2026.eacl-long.355"
+  },
+  {
+    "objectID": "publications/articles/bajaj2025beyond.html#abstract",
+    "href": "publications/articles/bajaj2025beyond.html#abstract",
+    "title": "Beyond Semantics: How Temporal Biases Shape Retrieval in Transformer and State-Space Models",
+    "section": "Abstract",
+    "text": "Abstract\nIn-context learning depends not only on what appears in the prompt but also on when it appears. To isolate this temporal component from semantic confounds, we construct prompts with repeated anchor tokens and average the model’s predictions over hundreds of random permutations of the intervening context. This approach ensures that any observed position-dependent effects are driven purely by temporal structure rather than token identity or local semantics. Across four transformer LLMs and three state-space/recurrent models, we observe a robust serial recall signature: models allocate disproportionate probability mass to the tokens that previously followed the anchor, but the strength of this signal is modulated by serial position, yielding model-specific primacy/recency profiles. We then introduce an overlapping-episode probe in which only a short cue from one episode is re-presented; retrieval is reliably weakest for episodes embedded in the middle of the prompt, consistent with “lost-in-the-middle” behavior. Mechanistically, ablating high-induction-score attention heads in transformers reduces serial recall and episodic separation. For state-space models, ablating a small fraction of high-attribution channels produces analogous degradations, suggesting a sparse subspace supporting induction-style copying. Together, these results clarify how temporal biases shape retrieval across architectures and provide controlled probes for studying long-context behavior."
   },
   {
     "objectID": "publications/articles/mistry2021systematic.html",
@@ -305,14 +326,14 @@
     "href": "publications/articles/mistry2023comparative.html",
     "title": "A Comparative Study of Sentence Embedding Models for Assessing Semantic Variation",
     "section": "",
-    "text": "Mistry, Deven Mahesh and Minai, Ali A (2023). A Comparative Study of Sentence Embedding Models for Assessing Semantic Variation. International Conference on Artificial Neural Networks. pg 1-12."
+    "text": "Mistry, D. M., & Minai, A. A. (2023). A Comparative Study of Sentence Embedding Models for Assessing Semantic Variation. In Artificial Neural Networks and Machine Learning – ICANN 2023 (Lecture Notes in Computer Science, pp. 1–12). Springer. https://doi.org/10.1007/978-3-031-44204-9_1"
   },
   {
     "objectID": "publications/articles/mistry2023comparative.html#citation-apa-7",
     "href": "publications/articles/mistry2023comparative.html#citation-apa-7",
     "title": "A Comparative Study of Sentence Embedding Models for Assessing Semantic Variation",
     "section": "",
-    "text": "Mistry, Deven Mahesh and Minai, Ali A (2023). A Comparative Study of Sentence Embedding Models for Assessing Semantic Variation. International Conference on Artificial Neural Networks. pg 1-12."
+    "text": "Mistry, D. M., & Minai, A. A. (2023). A Comparative Study of Sentence Embedding Models for Assessing Semantic Variation. In Artificial Neural Networks and Machine Learning – ICANN 2023 (Lecture Notes in Computer Science, pp. 1–12). Springer. https://doi.org/10.1007/978-3-031-44204-9_1"
   },
   {
     "objectID": "publications/articles/mistry2023comparative.html#abstract",
@@ -322,25 +343,46 @@
     "text": "Abstract\nAnalyzing the pattern of semantic variation in long real-world texts such as books or transcripts is interesting from the stylistic, cognitive, and linguistic perspectives. It is also useful for applications such as text segmentation, document summarization, and detection of semantic novelty. The recent emergence of several vector-space methods for sentence embedding has made such analysis feasible. However, this raises the issue of how consistent and meaningful the semantic representations produced by various methods are in themselves. In this paper, we compare several recent sentence embedding methods via time-series of semantic similarity between successive sentences and matrices of pairwise sentence similarity for multiple books of literature. In contrast to previous work using target tasks and curated datasets to compare sentence embedding methods, our approach provides an evaluation of the methods ‘in the wild’. We find that most of the sentence embedding methods considered do infer highly correlated patterns of semantic similarity in a given document, but show interesting differences."
   },
   {
-    "objectID": "publications/articles/bajaj2025beyond.html",
-    "href": "publications/articles/bajaj2025beyond.html",
-    "title": "Beyond Semantics - How Temporal Biases Shape Retrieval in Transformer and State-Space Models",
+    "objectID": "publications/articles/seng2026sewer.html",
+    "href": "publications/articles/seng2026sewer.html",
+    "title": "Deep Learning Sewer Defects Detection: Comparison of Multilabel Utility-Specific Classification Models Based on Convolutional Neural Networks",
     "section": "",
-    "text": "Bajaj, A., Mistry, D. M., Maini, S. S., Aggarwal, Y., & Tiganj, Z. (2025). Beyond Semantics: How Temporal Biases Shape Retrieval in Transformer and State-Space Models. arXiv preprint arXiv:2510.22752"
+    "text": "Seng, V., Lence, B. J., Kshirsagar, S., Mistry, D., & Saranguhewa, P. (2026). Deep Learning Sewer Defects Detection: Comparison of Multilabel Utility-Specific Classification Models Based on Convolutional Neural Networks. Journal of Infrastructure Systems, 32(3), 04026019. https://doi.org/10.1061/jitse4.iseng-2798"
   },
   {
-    "objectID": "publications/articles/bajaj2025beyond.html#citation-apa-7",
-    "href": "publications/articles/bajaj2025beyond.html#citation-apa-7",
-    "title": "Beyond Semantics - How Temporal Biases Shape Retrieval in Transformer and State-Space Models",
+    "objectID": "publications/articles/seng2026sewer.html#citation-apa-7",
+    "href": "publications/articles/seng2026sewer.html#citation-apa-7",
+    "title": "Deep Learning Sewer Defects Detection: Comparison of Multilabel Utility-Specific Classification Models Based on Convolutional Neural Networks",
     "section": "",
-    "text": "Bajaj, A., Mistry, D. M., Maini, S. S., Aggarwal, Y., & Tiganj, Z. (2025). Beyond Semantics: How Temporal Biases Shape Retrieval in Transformer and State-Space Models. arXiv preprint arXiv:2510.22752"
+    "text": "Seng, V., Lence, B. J., Kshirsagar, S., Mistry, D., & Saranguhewa, P. (2026). Deep Learning Sewer Defects Detection: Comparison of Multilabel Utility-Specific Classification Models Based on Convolutional Neural Networks. Journal of Infrastructure Systems, 32(3), 04026019. https://doi.org/10.1061/jitse4.iseng-2798"
   },
   {
-    "objectID": "publications/articles/bajaj2025beyond.html#abstract",
-    "href": "publications/articles/bajaj2025beyond.html#abstract",
-    "title": "Beyond Semantics - How Temporal Biases Shape Retrieval in Transformer and State-Space Models",
+    "objectID": "publications/articles/seng2026sewer.html#abstract",
+    "href": "publications/articles/seng2026sewer.html#abstract",
+    "title": "Deep Learning Sewer Defects Detection: Comparison of Multilabel Utility-Specific Classification Models Based on Convolutional Neural Networks",
     "section": "Abstract",
-    "text": "Abstract\nIn-context learning is governed by both temporal and semantic relationships, shaping how Large Language Models (LLMs) retrieve contextual information. Analogous to human episodic memory, where the retrieval of specific events is enabled by separating events that happened at different times, this work probes the ability of various pretrained LLMs, including transformer and state-space models, to differentiate and retrieve temporally separated events. Specifically, we prompted models with sequences containing multiple presentations of the same token, which reappears at the sequence end. By fixing the positions of these repeated tokens and permuting all others, we removed semantic confounds and isolated temporal effects on next-token prediction. Across diverse sequences, models consistently placed the highest probabilities on tokens following a repeated token, but with a notable bias for those nearest the beginning or end of the input. An ablation experiment linked this phenomenon in transformers to induction heads. Extending the analysis to unique semantic contexts with partial overlap further demonstrated that memories embedded in the middle of a prompt are retrieved less reliably. Despite architectural differences, state-space and transformer models showed comparable temporal biases. Our findings deepen the understanding of temporal biases in in-context learning and offer an illustration of how these biases can enable temporal separation and episodic retrieval."
+    "text": "Abstract\nClosed-circuit television (CCTV) is widely employed for identifying sewer defects. This comparative study develops utility-specific multilabel classification models for three communities in Western Canada (Utilities A-C), based on convolutional neural networks (CNNs), for identifying multiple sewer defects in CCTV video images. The models are trained, validated, and tested with frames extracted from CCTV videos. They are tailored for the different characteristics of the individual utilities and explored to evaluate the benefit of transfer learning. For each utility, we examine three existing CNN backbone architectures, previously trained on the ImageNet data set: MobileNet V3 Large, ResNet50, and ResNet101; two model configurations: one-stage for which all defects and nondefects are classified in one model, and two-stage for which nondefects and defects are sorted first, and then all detected defects are classified; and two testing procedures: using random frames from all videos and using all frames from a subset of the videos set aside for testing purposes and resulting in twelve models per utility. The former testing procedure may be used to evaluate whether the model can perform quality assurance and quality control assessment of previously inspected videos and the latter to identify defects in images from unexamined videos. Performance evaluation of the models reveals that two-stage models result in the highest performance. For models validated using random frames from all videos, the ResNet models outperform MobileNet V3 Large, for which model accuracies for Utilities A, B, and C, are 0.95, 0.70, and 0.98, respectively. Models validated using frames from a subset of videos do not classify different defects well but distinguish between nondefective and defective images with accuracies higher than 0.50, the best being 0.80. Transfer learning applications show that models trained for utilities with larger data sets may be further fine-tuned and tested on data for utilities with smaller data sets, and the resulting models improve on models that were solely fine-tuned and tested using data for the smaller utilities."
+  },
+  {
+    "objectID": "publications/articles/mistry2025emergence.html",
+    "href": "publications/articles/mistry2025emergence.html",
+    "title": "Emergence of Episodic Memory in Transformers: Characterizing Changes in Temporal Structure of Attention Scores During Training",
+    "section": "",
+    "text": "Mistry, D. M., Bajaj, A., Aggarwal, Y., Maini, S. S., & Tiganj, Z. (2025). Emergence of Episodic Memory in Transformers: Characterizing Changes in Temporal Structure of Attention Scores During Training. In Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers) (pp. 8893–8911). Association for Computational Linguistics. https://doi.org/10.18653/v1/2025.naacl-long.448"
+  },
+  {
+    "objectID": "publications/articles/mistry2025emergence.html#citation-apa-7",
+    "href": "publications/articles/mistry2025emergence.html#citation-apa-7",
+    "title": "Emergence of Episodic Memory in Transformers: Characterizing Changes in Temporal Structure of Attention Scores During Training",
+    "section": "",
+    "text": "Mistry, D. M., Bajaj, A., Aggarwal, Y., Maini, S. S., & Tiganj, Z. (2025). Emergence of Episodic Memory in Transformers: Characterizing Changes in Temporal Structure of Attention Scores During Training. In Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers) (pp. 8893–8911). Association for Computational Linguistics. https://doi.org/10.18653/v1/2025.naacl-long.448"
+  },
+  {
+    "objectID": "publications/articles/mistry2025emergence.html#abstract",
+    "href": "publications/articles/mistry2025emergence.html#abstract",
+    "title": "Emergence of Episodic Memory in Transformers: Characterizing Changes in Temporal Structure of Attention Scores During Training",
+    "section": "Abstract",
+    "text": "Abstract\nWe investigate in-context temporal biases in attention heads and transformer outputs. Using cognitive science methodologies, we analyze attention scores and outputs of the GPT-2 models of varying sizes. Across attention heads, we observe effects characteristic of human episodic memory, including temporal contiguity, primacy and recency. Transformer outputs demonstrate a tendency toward in-context serial recall. Importantly, this effect is eliminated after the ablation of the induction heads, which are the driving force behind the contiguity effect. Our findings offer insights into how transformers organize information temporally during in-context learning, shedding light on their similarities and differences with human memory and learning."
   },
   {
     "objectID": "about.html",
@@ -401,9 +443,9 @@
   {
     "objectID": "publications.html",
     "href": "publications.html",
-    "title": "Deven Mistry",
+    "title": "Publications",
     "section": "",
-    "text": "Home\n    Publications\n  \n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Author\n      \n      \n        Publication\n      \n      \n        Year\n      \n    \n  \n    \n      \n      \n    \n\n\n\n  \n    Beyond Semantics - How Temporal Biases Shape Retrieval in Transformer and State-Space Models\n    Bajaj, Anooshka; Mistry, Deven Mahesh; Maini, Sahaj Singh; Aggarwal, Yash; Tiganj, Zoran\n    arXiv Preprint\n    (2025)\n    \n      Details\n    \n    \n    \n      DOI\n    \n    \n    \n    \n       Preprint\n    \n    \n    \n  \n\n  \n    Emergence of Episodic Memory in Transformers - Characterizing Changes in Temporal Structure of Attention Scores During Training\n    Mistry, Deven Mahesh; Bajaj, Anooshka; Aggarwal, Yash; Maini, Sahaj Singh; Tiganj, Zoran\n    arXiv Preprint\n    (2025)\n    \n      Details\n    \n    \n    \n      DOI\n    \n    \n    \n    \n       Preprint\n    \n    \n    \n  \n\n  \n    A Comparative Study of Sentence Embedding Models for Assessing Semantic Variation\n    Mistry, Deven Mahesh and Minai, Ali A\n    International Conference on Artificial Neural Networks\n    (2023)\n    \n      Details\n    \n    \n    \n      DOI\n    \n    \n    \n    \n       Preprint\n    \n    \n    \n  \n\n  \n    A Systematic Comparative Study of Sentence Embedding Methods Using Real-World Text Corpora\n    Mistry, Deven Mahesh\n    University of Cincinnati\n    (2021)\n    \n      Details\n    \n    \n    \n    \n    \n       Materials\n    \n    \n  \n\n\n\nNo matching items"
+    "text": "EACL\n      \n      2026\n    \n    \n      Beyond Semantics: How Temporal Biases Shape Retrieval in Transformer and State-Space Models\n      Anooshka Bajaj, Deven Mahesh Mistry, Sahaj Singh Maini, Yash Aggarwal, Zoran Tiganj\n      \n      \n      \n        \n        Paper\n        \n        arXiv\n        \n        DOI\n        \n      \n      \n    \n  \n  \n  \n  \n    \n      \n      Journal\n      \n      2026\n    \n    \n      Deep Learning Sewer Defects Detection: Comparison of Multilabel Utility-Specific Classification Models Based on Convolutional Neural Networks\n      Vannary Seng, Barbara J. Lence, Sudhir Kshirsagar, Deven Mistry, Pavan Saranguhewa\n      \n      Journal of Infrastructure Systems\n      \n      \n      \n        \n        DOI\n        \n      \n      \n    \n  \n  \n  \n  \n    \n      \n      arXiv\n      \n      2026\n    \n    \n      Temporal Dependencies in In-Context Learning: The Role of Induction Heads\n      Anooshka Bajaj, Deven Mahesh Mistry, Sahaj Singh Maini, Yash Aggarwal, Billy Dickson, Zoran Tiganj\n      \n      \n      \n        \n        arXiv\n        \n      \n      \n    \n  \n  \n  \n  \n    \n      \n      NAACL\n      \n      2025\n    \n    \n      Emergence of Episodic Memory in Transformers: Characterizing Changes in Temporal Structure of Attention Scores During Training\n      Deven Mahesh Mistry, Anooshka Bajaj, Yash Aggarwal, Sahaj Singh Maini, Zoran Tiganj\n      \n      \n      \n        \n        Paper\n        \n        arXiv\n        \n        DOI\n        \n      \n      \n    \n  \n  \n  \n  \n    \n      \n      ICANN\n      \n      2023\n    \n    \n      A Comparative Study of Sentence Embedding Models for Assessing Semantic Variation\n      Deven Mahesh Mistry, Ali A. Minai\n      \n      \n      \n        \n        arXiv\n        \n        DOI\n        \n      \n      \n    \n  \n  \n  \n  \n    \n      \n      Thesis\n      \n      2021\n    \n    \n      A Systematic Comparative Study of Sentence Embedding Methods Using Real-World Text Corpora\n      Deven Mahesh Mistry\n      \n      Master's thesis, University of Cincinnati\n      \n      \n      \n        \n        Full text\n        \n      \n      \n    \n  \n  \n\nNo matching items"
   },
   {
     "objectID": "projects/watt-a-beat.html",
