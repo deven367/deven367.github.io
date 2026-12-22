@@ -16,7 +16,7 @@ Splitter is a free-for-life Splitwise alternative that tracks shared expenses fo
 - **No ads.** The app shows no ads and loads no ad scripts.
 - **No transaction limits.** Add as many expenses and payments a day as you need.
 - **No signup required.** Splitter has no accounts. Open the page and start adding expenses. Only the optional sync needs a GitHub account.
-- **Unlimited groups and unlimited expenses.** The app puts no cap on either. The only ceiling is storage space.
+- **No app-imposed limits.** Unlimited groups, expenses, and daily transactions (bounded only by browser or GitHub storage).
 - **No app install required.** Use it directly in the browser.
 - **No tracking.** The app loads no analytics or third-party scripts. Apart from its own files, the only server it talks to is `api.github.com`, and only if you turn on sync. A strict Content Security Policy (a browser security rule) blocks every other host.
 - **Browser storage or private sync.** Data stays in your browser's built-in storage (`localStorage`), or optionally syncs to your own private GitHub repository through an access token limited to that repository. If two devices edit at once, you choose Keep Local, Use Remote, or Merge.
@@ -31,15 +31,14 @@ Splitter is my attempt to solve each of those concerns while staying completely 
 
 ## Quick Start
 
-Open [stilltrying.io/splitter](https://stilltrying.io/splitter/), add the people in your group, and start adding expenses. There is nothing to set up, and everything is saved in the browser you are using.
+Open [stilltrying.io/splitter](https://stilltrying.io/splitter/), add your group members, and start logging expenses. Everything saves in your browser automatically—nothing to set up.
 
-To keep your own copy that syncs across devices, you need a free GitHub account and three steps:
+To sync across your devices, use a free GitHub account (no forking needed):
 
-1. Fork (copy) [the repository](https://github.com/deven367/splitter), run its deploy workflow, and turn on GitHub Pages to host your copy.
-2. Create a private repository (an online folder) to hold your data.
-3. Create a fine-grained access token for that repository and paste it into the settings of your copy.
+1. Create a private repository named `splitter-data` (checked with **Add a README** so it has a default branch).
+2. Create a fine-grained access token scoped only to `splitter-data` (**Contents: Read and write**), then open **⚙️** on [stilltrying.io/splitter](https://stilltrying.io/splitter/), paste the token, enter `<your-username>/splitter-data` (and its default branch), and click **Save & Connect**.
 
-The [step-by-step guide in the README](https://github.com/deven367/splitter#how-to-use-it) walks through each click.
+The [README](https://github.com/deven367/splitter#how-to-use-it) has direct links and an optional self-hosting path.
 
 For developers, to run the app locally from a clone of the repo:
 
