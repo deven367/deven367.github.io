@@ -1,0 +1,39 @@
+```{=html}
+<%
+const esc = text => String(text).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+%>
+<div>
+  <% for (const item of items) { %>
+  <%
+    const outline = ["Preprints", "Thesis"].includes(item.kind);
+    const authors = esc([].concat(item.author).join(", ")).replace(/Deven (Mahesh )?Mistry/, "<strong>$&</strong>");
+    const links = [
+      [item.paper, "Paper"],
+      [item.preprint, "arXiv"],
+      [item.doi && !item.doi.startsWith("10.48550") ? `https://doi.org/${item.doi}` : "", "DOI"],
+      [item.materials, "Full text"],
+    ].filter(([url]) => url);
+  %>
+  <article class="paper">
+    <div class="rail">
+      <span class="venue<%= outline ? " outline" : "" %>"><%= esc(item.venue) %></span>
+      <time><%= item.year %></time>
+    </div>
+    <div>
+      <h3><a href="<%- item.path %>"><%= esc(item.title) %></a></h3>
+      <p><%= authors %></p>
+      <% if (["Journal articles", "Thesis"].includes(item.kind)) { %>
+      <p><em><%= esc(item.publication) %></em></p>
+      <% } %>
+      <% if (links.length) { %>
+      <p class="links">
+        <% for (const [url, label] of links) { %>
+        <a href="<%- url %>" target="_blank" rel="noopener noreferrer"><%= label %></a>
+        <% } %>
+      </p>
+      <% } %>
+    </div>
+  </article>
+  <% } %>
+</div>
+```

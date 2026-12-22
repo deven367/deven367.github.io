@@ -1,9 +1,12 @@
 ---
 title: "A Systematic Comparative Study of Sentence Embedding Methods Using Real-World Text Corpora"
 type: "article"
-author: "Mistry, Deven Mahesh"
-year: "2021"
-publication: "University of Cincinnati"
+kind: "Thesis"
+author:
+  - Deven Mahesh Mistry
+year: 2021
+publication: "Master's thesis, University of Cincinnati"
+venue: "Thesis"
 materials: "https://etd.ohiolink.edu/acprod/odb_etd/etd/r/1501/10?clear=10&p10_accession_num=ucin1637311155942699"
 toc: false
 categories:

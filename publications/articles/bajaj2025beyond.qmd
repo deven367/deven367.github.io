@@ -1,11 +1,19 @@
 ---
-title: Beyond Semantics - How Temporal Biases Shape Retrieval in Transformer and State-Space Models
+title: "Beyond Semantics: How Temporal Biases Shape Retrieval in Transformer and State-Space Models"
 type: "article"
-publication: "arXiv Preprint"
-year: 2025
-author: Bajaj, Anooshka; Mistry, Deven Mahesh; Maini, Sahaj Singh; Aggarwal, Yash; Tiganj, Zoran
+kind: "Conference papers"
+publication: "EACL 2026"
+venue: "EACL"
+year: 2026
+author:
+  - Anooshka Bajaj
+  - Deven Mahesh Mistry
+  - Sahaj Singh Maini
+  - Yash Aggarwal
+  - Zoran Tiganj
+paper: "https://aclanthology.org/2026.eacl-long.355/"
 preprint: "https://arxiv.org/abs/2510.22752"
-doi: "https://doi.org/10.48550/arXiv.2510.22752"
+doi: "10.18653/v1/2026.eacl-long.355"
 toc: false
 categories:
   - language models
@@ -14,19 +22,8 @@ categories:
 ---
 ## Citation (APA 7)
 
-> Bajaj, A., Mistry, D. M., Maini, S. S., Aggarwal, Y., & Tiganj, Z. (2025). Beyond Semantics: How Temporal Biases Shape Retrieval in Transformer and State-Space Models. arXiv preprint arXiv:2510.22752
+> Bajaj, A., Mistry, D. M., Maini, S. S., Aggarwal, Y., & Tiganj, Z. (2026). Beyond Semantics: How Temporal Biases Shape Retrieval in Transformer and State-Space Models. In *Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)* (pp. 7562–7581). Association for Computational Linguistics. https://doi.org/10.18653/v1/2026.eacl-long.355
 
 ## Abstract
 
-In-context learning is governed by both temporal and semantic relationships, shaping how Large Language Models (LLMs) retrieve contextual information.
-Analogous to human episodic memory, where the retrieval of specific events is enabled by separating events that happened at different times, this work probes
-the ability of various pretrained LLMs, including transformer and state-space models, to differentiate and retrieve temporally separated events. Specifically,
-we prompted models with sequences containing multiple presentations of the same token, which reappears at the sequence end. By fixing the positions of these
-repeated tokens and permuting all others, we removed semantic confounds and isolated temporal effects on next-token prediction. Across diverse sequences,
-models consistently placed the highest probabilities on tokens following a repeated token, but with a notable bias for those nearest the beginning or end of
-the input. An ablation experiment linked this phenomenon in transformers to induction heads. Extending the analysis to unique semantic contexts with partial
-overlap further demonstrated that memories embedded in the middle of a prompt are retrieved less reliably. Despite architectural differences, state-space and
-transformer models showed comparable temporal biases. Our findings deepen the understanding of temporal biases in in-context learning and offer an
-illustration of how these biases can enable temporal separation and episodic retrieval.
-
-
+In-context learning depends not only on what appears in the prompt but also on when it appears. To isolate this temporal component from semantic confounds, we construct prompts with repeated anchor tokens and average the model’s predictions over hundreds of random permutations of the intervening context. This approach ensures that any observed position-dependent effects are driven purely by temporal structure rather than token identity or local semantics. Across four transformer LLMs and three state-space/recurrent models, we observe a robust serial recall signature: models allocate disproportionate probability mass to the tokens that previously followed the anchor, but the strength of this signal is modulated by serial position, yielding model-specific primacy/recency profiles. We then introduce an overlapping-episode probe in which only a short cue from one episode is re-presented; retrieval is reliably weakest for episodes embedded in the middle of the prompt, consistent with “lost-in-the-middle” behavior. Mechanistically, ablating high-induction-score attention heads in transformers reduces serial recall and episodic separation. For state-space models, ablating a small fraction of high-attribution channels produces analogous degradations, suggesting a sparse subspace supporting induction-style copying. Together, these results clarify how temporal biases shape retrieval across architectures and provide controlled probes for studying long-context behavior.

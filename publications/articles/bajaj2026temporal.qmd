@@ -1,0 +1,29 @@
+---
+title: "Temporal Dependencies in In-Context Learning: The Role of Induction Heads"
+type: "article"
+kind: "Preprints"
+publication: "arXiv preprint"
+venue: "arXiv"
+year: 2026
+author:
+  - Anooshka Bajaj
+  - Deven Mahesh Mistry
+  - Sahaj Singh Maini
+  - Yash Aggarwal
+  - Billy Dickson
+  - Zoran Tiganj
+preprint: "https://arxiv.org/abs/2604.01094"
+doi: "10.48550/arXiv.2604.01094"
+toc: false
+categories:
+  - language models
+  - induction heads
+  - serial recall
+---
+## Citation (APA 7)
+
+> Bajaj, A., Mistry, D. M., Maini, S. S., Aggarwal, Y., Dickson, B., & Tiganj, Z. (2026). Temporal Dependencies in In-Context Learning: The Role of Induction Heads. arXiv preprint arXiv:2604.01094.
+
+## Abstract
+
+Large language models (LLMs) exhibit strong in-context learning capabilities, but how they track and retrieve information from context remains underexplored. Drawing on the free recall paradigm in cognitive science (where participants recall list items in any order), we show that several open-source LLMs consistently display a serial-recall-like pattern, assigning peak probability to tokens that immediately follow a repeated token in the input sequence. Through systematic ablation experiments, we show that induction heads, specialized attention heads that attend to the token following a previous occurrence of the current token, play an important role in this phenomenon. Removing heads with a high induction score substantially reduces the +1 lag bias, whereas ablating random heads does not reproduce the same reduction. We also show that removing heads with high induction scores impairs the performance of models prompted to do serial recall using few-shot learning to a larger extent than removing random heads. Our findings highlight a mechanistically specific connection between induction heads and temporal context processing in transformers, suggesting that these heads are especially important for ordered retrieval and serial-recall-like behavior during in-context learning.

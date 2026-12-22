@@ -7,6 +7,10 @@ freeze: true
 # Enable banner style title blocks
 title-block-banner: true
 
+# Tags stay in the frontmatter but are not shown on the page:
+# the Publications page has no tag filter for them to link to
+title-block-categories: false
+
 # Table of content settings
 toc: false
 

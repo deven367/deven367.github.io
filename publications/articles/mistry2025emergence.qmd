@@ -1,11 +1,19 @@
 ---
-title: Emergence of Episodic Memory in Transformers - Characterizing Changes in Temporal Structure of Attention Scores During Training
+title: "Emergence of Episodic Memory in Transformers: Characterizing Changes in Temporal Structure of Attention Scores During Training"
 type: "article"
-publication: "arXiv Preprint"
+kind: "Conference papers"
+publication: "NAACL 2025"
+venue: "NAACL"
 year: 2025
-author: Mistry, Deven Mahesh; Bajaj, Anooshka; Aggarwal, Yash; Maini, Sahaj Singh; Tiganj, Zoran
+author:
+  - Deven Mahesh Mistry
+  - Anooshka Bajaj
+  - Yash Aggarwal
+  - Sahaj Singh Maini
+  - Zoran Tiganj
+paper: "https://aclanthology.org/2025.naacl-long.448/"
 preprint: "https://arxiv.org/abs/2502.06902"
-doi: "https://doi.org/10.48550/arXiv.2502.06902"
+doi: "10.18653/v1/2025.naacl-long.448"
 toc: false
 categories:
   - language models
@@ -14,7 +22,7 @@ categories:
 ---
 ## Citation (APA 7)
 
-> Mistry, D. M., Bajaj, A., Aggarwal, Y., Maini, S. S., & Tiganj, Z. (2025). Emergence of Episodic Memory in Transformers: Characterizing Changes in Temporal Structure of Attention Scores During Training. arXiv preprint arXiv:2502.06902.
+> Mistry, D. M., Bajaj, A., Aggarwal, Y., Maini, S. S., & Tiganj, Z. (2025). Emergence of Episodic Memory in Transformers: Characterizing Changes in Temporal Structure of Attention Scores During Training. In *Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)* (pp. 8893–8911). Association for Computational Linguistics. https://doi.org/10.18653/v1/2025.naacl-long.448
 
 ## Abstract
 
