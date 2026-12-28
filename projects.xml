@@ -69,6 +69,55 @@ font-style: inherit;"># Lichess</span></span></code></pre></div></div>
   <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
+  <title>Bayāz</title>
+  <dc:creator>Deven Mistry</dc:creator>
+  <link>https://deven367.github.io/projects/bayaz.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+<p><a href="https://github.com/deven367/bayaz">GitHub</a> · <a href="https://stilltrying.io/bayaz/">Website</a> · <a href="https://pypi.org/project/bayaz/">PyPI</a></p>
+<p>Bayāz (بیاض) is a notebook for Urdu and Persian ghazals, qawwali, and Bhakti verse. It keeps the full poem, the points where a singer changed or borrowed a line, and your own notes in one place. It runs as a local web app on your computer, backed by SQLite, with no account or API key.</p>
+<section id="highlights" class="level2">
+<h2 class="anchored" data-anchor-id="highlights">Highlights</h2>
+<ul>
+<li><strong>Several scripts side by side.</strong> Show Urdu alongside Devanagari, Roman transliteration, and English meanings. Select an underlined word to see its definition.</li>
+<li><strong>Performance order.</strong> For a <em>mehfil</em> (a musical gathering), switch between the order sung on stage and the order of the original poem.</li>
+<li><strong>Phonetic search.</strong> Searches like <code>der haram</code>, <code>दैर</code>, or <code>دیر و حرم</code> find the same verse, which helps when you remember the sound but not the spelling.</li>
+<li><strong>YouTube capture.</strong> With <code>yt-dlp</code> installed, it imports subtitles from a video, groups repeated lines in first-sung order, and keeps timestamps for saved lines.</li>
+<li><strong>Poet attribution.</strong> Compares a saved entry with sourced credits in your notebook and a public Ajab Shahar catalogue. An optional archive search sends one selected line to Rekhta and Sufinama, plus Hindwi for Hindi.</li>
+<li><strong>Local data and exports.</strong> The library lives in <code>~/.local/share/bayaz/bayaz.db</code>. Export a readable Markdown notebook or a JSONL archive you can restore. A <code>bayaz</code> CLI covers search, sync, stats, capture, and export, and a bundled <code>SKILL.md</code> lets coding agents install and start it.</li>
+</ul>
+</section>
+<section id="quick-start" class="level2">
+<h2 class="anchored" data-anchor-id="quick-start">Quick Start</h2>
+<p>With <a href="https://docs.astral.sh/uv/getting-started/installation/">uv</a> installed:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">uvx</span> <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">--python</span> 3.14 bayaz start</span></code></pre></div></div>
+<p>Or install it with <code>uv tool install --python 3.14 bayaz</code> or <code>pip install bayaz</code>.</p>
+<p>Then open <code>http://127.0.0.1:8742/</code> and keep the terminal running. The first launch creates a notebook with 37 sample verses. Use <code>serve</code> instead of <code>start</code> to begin with an empty notebook.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>python</category>
+  <category>fastapi</category>
+  <category>sqlite</category>
+  <category>poetry</category>
+  <category>urdu</category>
+  <category>web-app</category>
+  <category>agents</category>
+  <guid>https://deven367.github.io/projects/bayaz.html</guid>
+  <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
   <title>borderless</title>
   <dc:creator>Deven Mistry</dc:creator>
   <link>https://deven367.github.io/projects/borderless.html</link>
