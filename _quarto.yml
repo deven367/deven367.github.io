@@ -5,6 +5,8 @@ project:
   resources:
     - CNAME
     - favicon.png
+    - LICENSE
+    - robots.txt
 
 website:
   title: "Deven Mistry"
@@ -26,6 +28,8 @@ website:
       - icon: twitter
         href: https://twitter.com/deven367
   favicon: favicon.svg
+  page-footer:
+    center: "© 2026 Deven Mistry · Licensed under [MITNC-1.0](/LICENSE)"
 
 format:
   html:
