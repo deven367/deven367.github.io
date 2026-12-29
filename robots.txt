@@ -1,1 +1,18 @@
-Sitemap: https://deven367.github.io/sitemap.xml
+# Express opt-out for Anthropic / Claude crawlers (MITNC-1.0)
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: *
+Allow: /
