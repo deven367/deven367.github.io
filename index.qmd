@@ -1,14 +1,17 @@
 ---
 title: "Deven's blog"
 listing:
+  id: blog
   contents: posts
   sort: "date desc"
-  type: default
-  categories: true
+  date-format: "YYYY-MM-DD"
+  template: ejs/blog.ejs
   sort-ui: false
   filter-ui: false
-page-layout: full
+
+anchor-sections: false
 title-block-banner: true
 ---
 
-
+::: {#blog}
+:::

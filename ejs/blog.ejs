@@ -1,0 +1,111 @@
+```{=html}
+<%
+const esc = text => String(text ?? "").replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
+// titles arrive as raw markdown; descriptions arrive as rendered HTML
+const title = item => esc(item.title).replace(/`([^`]+)`/g, "<code>$1</code>");
+const plain = text => String(text ?? "").replace(/<[^>]*>|`/g, " ").replace(/\s+/g, " ").trim();
+const blurb = item => {
+  const desc = String(item.description ?? "");
+  // auto excerpts arrive as a placeholder comment that Quarto fills in (possibly with nothing) after rendering
+  if (desc.startsWith("<!-- desc(")) return desc;
+  const text = plain(desc);
+  return text && text.toLowerCase() !== plain(item.title).toLowerCase() ? esc(text) : "";
+};
+const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const parseDate = raw => {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(raw ?? "").trim());
+  if (!m) return null;
+  const mon = Number(m[2]), day = Number(m[3]);
+  if (mon < 1 || mon > 12 || day < 1 || day > 31) return null;
+  return { iso: m[0], year: m[1], label: `${months[mon - 1]} ${day}` };
+};
+const counts = new Map();
+for (const item of items) for (const cat of item.categories || []) counts.set(cat, (counts.get(cat) || 0) + 1);
+const topics = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+let lastYear;
+%>
+<div class="timeline">
+  <div class="bar">
+    <span class="status" aria-live="polite"><%= items.length %> post<%= items.length === 1 ? "" : "s" %></span>
+    <div class="bar-right">
+      <select aria-label="Filter posts by topic" hidden>
+        <option value="">All topics</option>
+        <% for (const [cat, n] of topics) { %>
+        <option value="<%= esc(cat) %>"><%= esc(cat) %> (<%= n %>)</option>
+        <% } %>
+      </select>
+      <a class="rss" href="blog.xml"><i class="bi bi-rss-fill" aria-hidden="true"></i> RSS</a>
+    </div>
+  </div>
+  <div class="spine">
+    <% for (const item of items) { %>
+    <% const dt = parseDate(item.date); const year = dt ? dt.year : ""; const desc = blurb(item); %>
+    <article class="node" data-year="<%= year %>" data-categories="<%= esc(JSON.stringify(item.categories || [])) %>">
+      <span class="yr"<%= !year || year === lastYear ? " hidden" : "" %>><%= year %></span>
+      <div class="node-card">
+        <div class="node-top">
+          <h3><a href="<%- item.path %>"><%= title(item) %></a></h3>
+          <% if (dt || item["reading-time"]) { %>
+          <time<% if (dt) { %> datetime="<%= dt.iso %>"<% } %>><%= dt ? dt.label : "" %><%= dt && item["reading-time"] ? " · " : "" %><%= item["reading-time"] ? esc(item["reading-time"]) : "" %></time>
+          <% } %>
+        </div>
+        <% if (desc) { %><p><%= desc %></p><% } %>
+        <% if (item.categories?.length) { %>
+        <div class="chips">
+          <% for (const cat of item.categories) { %>
+          <button type="button" data-cat="<%= esc(cat) %>" aria-pressed="false"><%= esc(cat) %></button>
+          <% } %>
+        </div>
+        <% } %>
+      </div>
+    </article>
+    <% if (year) lastYear = year; } %>
+  </div>
+  <script>
+  (() => {
+    const root = document.currentScript.closest(".timeline");
+    const nodes = [...root.querySelectorAll(".node")];
+    const select = root.querySelector("select");
+    const status = root.querySelector(".status");
+    const known = new Set([...select.options].map(o => o.value));
+    let current = "";
+    const apply = cat => {
+      current = cat;
+      let prev, shown = 0;
+      for (const node of nodes) {
+        node.hidden = cat !== "" && !JSON.parse(node.dataset.categories).includes(cat);
+        if (node.hidden) continue;
+        const yr = node.dataset.year;
+        node.querySelector(".yr").hidden = !yr || yr === prev;
+        if (yr) prev = yr;
+        shown++;
+      }
+      select.value = cat;
+      for (const b of root.querySelectorAll("button[data-cat]")) b.setAttribute("aria-pressed", b.dataset.cat === cat);
+      status.textContent = cat ? shown + " of " + nodes.length + " posts · " + cat : nodes.length + (nodes.length === 1 ? " post" : " posts");
+    };
+    const choose = cat => {
+      if (cat === current) return;
+      apply(cat);
+      history.pushState(null, "", cat ? "#category=" + encodeURIComponent(cat) : location.pathname + location.search);
+    };
+    const fromHash = () => {
+      try {
+        const cat = decodeURIComponent((location.hash.match(/^#category=([^&]*)/) || [])[1] || "");
+        return known.has(cat) ? cat : "";
+      } catch { return ""; }
+    };
+    select.hidden = false;
+    select.addEventListener("change", () => choose(select.value));
+    root.addEventListener("click", e => {
+      const b = e.target.closest("button[data-cat]");
+      if (b) choose(b.dataset.cat === current ? "" : b.dataset.cat);
+    });
+    const sync = () => apply(fromHash());
+    addEventListener("hashchange", sync);
+    addEventListener("popstate", sync);
+    sync();
+  })();
+  </script>
+</div>
+```

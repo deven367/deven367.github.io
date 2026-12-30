@@ -1,0 +1,109 @@
+```{=html}
+<%
+const esc = text => String(text ?? "").replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
+// titles arrive as raw markdown; descriptions arrive as rendered HTML
+const title = item => esc(item.title).replace(/`([^`]+)`/g, "<code>$1</code>");
+const plain = text => String(text ?? "").replace(/<[^>]*>|`/g, " ").replace(/\s+/g, " ").trim();
+const blurb = item => {
+  const desc = String(item.description ?? "");
+  // auto excerpts arrive as a placeholder comment that Quarto fills in (possibly with nothing) after rendering
+  if (desc.startsWith("<!-- desc(")) return desc;
+  const text = plain(desc);
+  return text && text.toLowerCase() !== plain(item.title).toLowerCase() ? esc(text) : "";
+};
+const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const parseDate = raw => {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(raw ?? "").trim());
+  if (!m) return null;
+  const mon = Number(m[2]), day = Number(m[3]);
+  if (mon < 1 || mon > 12 || day < 1 || day > 31) return null;
+  return { iso: m[0], year: m[1], label: `${months[mon - 1]} ${m[3]}` };
+};
+const counts = new Map();
+const years = new Map();
+for (const item of items) {
+  for (const cat of item.categories || []) counts.set(cat, (counts.get(cat) || 0) + 1);
+  const dt = parseDate(item.date);
+  const year = dt ? dt.year : "Undated";
+  if (!years.has(year)) years.set(year, []);
+  years.get(year).push({ item, dt });
+}
+const cats = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+%>
+<div class="archive">
+  <div class="bar">
+    <div class="pills" role="group" aria-label="Filter by category" hidden>
+      <button type="button" data-cat="" aria-pressed="true">All <span><%= items.length %></span></button>
+      <% for (const [cat, n] of cats) { %>
+      <button type="button" data-cat="<%= esc(cat) %>" aria-pressed="false"><%= esc(cat) %> <span><%= n %></span></button>
+      <% } %>
+    </div>
+    <a class="rss" href="til.xml"><i class="bi bi-rss-fill" aria-hidden="true"></i> RSS</a>
+  </div>
+  <% for (const [year, entries] of years) { %>
+  <section class="year">
+    <h2><%= year %> <small><%= entries.length %></small></h2>
+    <% for (const { item, dt } of entries) { %>
+    <% const desc = blurb(item); %>
+    <article data-categories="<%= esc(JSON.stringify(item.categories || [])) %>">
+      <% if (dt) { %>
+      <time datetime="<%= dt.iso %>"><%= dt.label %></time>
+      <% } else { %>
+      <span class="date-gap" aria-hidden="true"></span>
+      <% } %>
+      <div class="row-main">
+        <h3><a href="<%- item.path %>"><%= title(item) %></a></h3><% if (desc) { %><span class="desc"><%= desc %></span><% } %>
+      </div>
+      <div class="tags">
+        <% for (const cat of (item.categories || []).slice(0, 2)) { %>
+        <button type="button" data-cat="<%= esc(cat) %>" aria-pressed="false"><%= esc(cat) %></button>
+        <% } %>
+      </div>
+    </article>
+    <% } %>
+  </section>
+  <% } %>
+  <script>
+  (() => {
+    const root = document.currentScript.closest(".archive");
+    const pills = root.querySelector(".pills");
+    const groups = [...root.querySelectorAll(".year")];
+    const known = new Set([...pills.querySelectorAll("button")].map(b => b.dataset.cat));
+    let current = "";
+    const apply = cat => {
+      current = cat;
+      for (const group of groups) {
+        let shown = 0;
+        for (const row of group.querySelectorAll("article")) {
+          row.hidden = cat !== "" && !JSON.parse(row.dataset.categories).includes(cat);
+          if (!row.hidden) shown++;
+        }
+        group.hidden = !shown;
+        group.querySelector("small").textContent = shown;
+      }
+      for (const b of root.querySelectorAll("button[data-cat]")) b.setAttribute("aria-pressed", b.dataset.cat === cat);
+    };
+    const choose = cat => {
+      if (cat === current) return;
+      apply(cat);
+      history.pushState(null, "", cat ? "#category=" + encodeURIComponent(cat) : location.pathname + location.search);
+    };
+    const fromHash = () => {
+      try {
+        const cat = decodeURIComponent((location.hash.match(/^#category=([^&]*)/) || [])[1] || "");
+        return known.has(cat) ? cat : "";
+      } catch { return ""; }
+    };
+    pills.hidden = false;
+    root.addEventListener("click", e => {
+      const b = e.target.closest("button[data-cat]");
+      if (b) choose(b.dataset.cat === current ? "" : b.dataset.cat);
+    });
+    const sync = () => apply(fromHash());
+    addEventListener("hashchange", sync);
+    addEventListener("popstate", sync);
+    sync();
+  })();
+  </script>
+</div>
+```
