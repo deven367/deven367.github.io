@@ -6,15 +6,15 @@
       version="2.0">
 <channel>
 <title>Deven Mistry</title>
-<link>https://deven367.github.io/til.html</link>
-<atom:link href="https://deven367.github.io/til.xml" rel="self" type="application/rss+xml"/>
+<link>https://stilltrying.io/til.html</link>
+<atom:link href="https://stilltrying.io/til.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.11.10</generator>
 <lastBuildDate>Fri, 01 Nov 2024 00:00:00 GMT</lastBuildDate>
 <item>
   <title>Locked SQLite DB</title>
   <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/TIL/sqlite-locked-db.html</link>
+  <link>https://stilltrying.io/TIL/sqlite-locked-db.html</link>
   <description><![CDATA[ 
 
 
@@ -28,13 +28,13 @@
  ]]></description>
   <category>python</category>
   <category>sqlite</category>
-  <guid>https://deven367.github.io/TIL/sqlite-locked-db.html</guid>
+  <guid>https://stilltrying.io/TIL/sqlite-locked-db.html</guid>
   <pubDate>Fri, 01 Nov 2024 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Viewing images in the terminal</title>
   <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/TIL/viewing-images-in-terminal.html</link>
+  <link>https://stilltrying.io/TIL/viewing-images-in-terminal.html</link>
   <description><![CDATA[ 
 
 
@@ -60,13 +60,13 @@
   <category>cpp</category>
   <category>rust</category>
   <category>terminal</category>
-  <guid>https://deven367.github.io/TIL/viewing-images-in-terminal.html</guid>
+  <guid>https://stilltrying.io/TIL/viewing-images-in-terminal.html</guid>
   <pubDate>Thu, 24 Oct 2024 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>nohup and &amp;</title>
   <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/TIL/nohup.html</link>
+  <link>https://stilltrying.io/TIL/nohup.html</link>
   <description><![CDATA[ 
 
 
@@ -120,13 +120,13 @@ font-style: inherit;"># write (redirect) output to output.txt and run the script
 </section></div> ]]></description>
   <category>linux</category>
   <category>bash</category>
-  <guid>https://deven367.github.io/TIL/nohup.html</guid>
+  <guid>https://stilltrying.io/TIL/nohup.html</guid>
   <pubDate>Wed, 20 Mar 2024 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>isinstance vs type and == vs is</title>
   <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/TIL/isinstance-vs-type.html</link>
+  <link>https://stilltrying.io/TIL/isinstance-vs-type.html</link>
   <description><![CDATA[ 
 
 
@@ -309,13 +309,13 @@ font-style: inherit;"># prints nothing</span></span></code></pre></div></div>
 </ol>
 </section></div> ]]></description>
   <category>python</category>
-  <guid>https://deven367.github.io/TIL/isinstance-vs-type.html</guid>
+  <guid>https://stilltrying.io/TIL/isinstance-vs-type.html</guid>
   <pubDate>Fri, 18 Nov 2022 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Learning from pkl files</title>
   <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/TIL/learning-from-pkl-files.html</link>
+  <link>https://stilltrying.io/TIL/learning-from-pkl-files.html</link>
   <description><![CDATA[ 
 
 
@@ -599,7 +599,7 @@ Note
   <category>pkl</category>
   <category>pytorch</category>
   <category>fastai</category>
-  <guid>https://deven367.github.io/TIL/learning-from-pkl-files.html</guid>
+  <guid>https://stilltrying.io/TIL/learning-from-pkl-files.html</guid>
   <pubDate>Tue, 15 Nov 2022 00:00:00 GMT</pubDate>
 </item>
 </channel>

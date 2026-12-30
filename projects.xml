@@ -6,15 +6,15 @@
       version="2.0">
 <channel>
 <title>Deven Mistry</title>
-<link>https://deven367.github.io/projects.html</link>
-<atom:link href="https://deven367.github.io/projects.xml" rel="self" type="application/rss+xml"/>
+<link>https://stilltrying.io/projects.html</link>
+<atom:link href="https://stilltrying.io/projects.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.11.10</generator>
 <lastBuildDate>Sun, 13 Dec 2026 00:00:00 GMT</lastBuildDate>
 <item>
   <title>unblunder</title>
   <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/unblunder.html</link>
+  <link>https://stilltrying.io/projects/unblunder.html</link>
   <description><![CDATA[ 
 
 
@@ -65,13 +65,13 @@ font-style: inherit;"># Lichess</span></span></code></pre></div></div>
   <category>stockfish</category>
   <category>cli</category>
   <category>agents</category>
-  <guid>https://deven367.github.io/projects/unblunder.html</guid>
+  <guid>https://stilltrying.io/projects/unblunder.html</guid>
   <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Bayāz</title>
   <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/bayaz.html</link>
+  <link>https://stilltrying.io/projects/bayaz.html</link>
   <description><![CDATA[ 
 
 
@@ -114,13 +114,13 @@ font-style: inherit;">--python</span> 3.14 bayaz start</span></code></pre></div>
   <category>urdu</category>
   <category>web-app</category>
   <category>agents</category>
-  <guid>https://deven367.github.io/projects/bayaz.html</guid>
+  <guid>https://stilltrying.io/projects/bayaz.html</guid>
   <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>borderless</title>
   <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/borderless.html</link>
+  <link>https://stilltrying.io/projects/borderless.html</link>
   <description><![CDATA[ 
 
 
@@ -158,13 +158,13 @@ font-style: inherit;">-p</span> profile.yaml</span></code></pre></div></div>
   <category>immigration</category>
   <category>llms</category>
   <category>agents</category>
-  <guid>https://deven367.github.io/projects/borderless.html</guid>
+  <guid>https://stilltrying.io/projects/borderless.html</guid>
   <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>unhoard</title>
   <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/unhoard.html</link>
+  <link>https://stilltrying.io/projects/unhoard.html</link>
   <description><![CDATA[ 
 
 
@@ -203,13 +203,13 @@ font-style: inherit;">unhoard</span> init</span></code></pre></div></div>
   <category>mcp</category>
   <category>llms</category>
   <category>sqlite</category>
-  <guid>https://deven367.github.io/projects/unhoard.html</guid>
+  <guid>https://stilltrying.io/projects/unhoard.html</guid>
   <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>article-to-kindle</title>
   <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/article-to-kindle.html</link>
+  <link>https://stilltrying.io/projects/article-to-kindle.html</link>
   <description><![CDATA[ 
 
 
@@ -248,13 +248,13 @@ font-style: inherit;">&gt;</span></span></code></pre></div></div>
   <category>cli</category>
   <category>kindle</category>
   <category>epub</category>
-  <guid>https://deven367.github.io/projects/article-to-kindle.html</guid>
+  <guid>https://stilltrying.io/projects/article-to-kindle.html</guid>
   <pubDate>Fri, 14 Aug 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>watt-a-beat</title>
   <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/watt-a-beat.html</link>
+  <link>https://stilltrying.io/projects/watt-a-beat.html</link>
   <description><![CDATA[ 
 
 
@@ -294,13 +294,13 @@ font-style: inherit;">--gui</span></span></code></pre></div></div>
   <category>gpu</category>
   <category>cli</category>
   <category>tkinter</category>
-  <guid>https://deven367.github.io/projects/watt-a-beat.html</guid>
+  <guid>https://stilltrying.io/projects/watt-a-beat.html</guid>
   <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>viz-interest</title>
   <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/viz-interest.html</link>
+  <link>https://stilltrying.io/projects/viz-interest.html</link>
   <description><![CDATA[ 
 
 
@@ -318,13 +318,13 @@ font-style: inherit;">--gui</span></span></code></pre></div></div>
   <category>canvas</category>
   <category>visualization</category>
   <category>finance</category>
-  <guid>https://deven367.github.io/projects/viz-interest.html</guid>
+  <guid>https://stilltrying.io/projects/viz-interest.html</guid>
   <pubDate>Mon, 06 Apr 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>ATS Resume Checker</title>
   <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/ats-resume-checker.html</link>
+  <link>https://stilltrying.io/projects/ats-resume-checker.html</link>
   <description><![CDATA[ 
 
 
@@ -361,13 +361,13 @@ font-style: inherit;">--from</span> git+https://github.com/deven367/ats-resume-c
   <category>llms</category>
   <category>web-app</category>
   <category>agents</category>
-  <guid>https://deven367.github.io/projects/ats-resume-checker.html</guid>
+  <guid>https://stilltrying.io/projects/ats-resume-checker.html</guid>
   <pubDate>Fri, 27 Feb 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Autograder</title>
   <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/autograder.html</link>
+  <link>https://stilltrying.io/projects/autograder.html</link>
   <description><![CDATA[ 
 
 
@@ -408,13 +408,13 @@ font-style: inherit;">-d</span></span></code></pre></div></div>
   <category>github-actions</category>
   <category>teaching</category>
   <category>devops</category>
-  <guid>https://deven367.github.io/projects/autograder.html</guid>
+  <guid>https://stilltrying.io/projects/autograder.html</guid>
   <pubDate>Tue, 10 Feb 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Splitter</title>
   <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/splitter.html</link>
+  <link>https://stilltrying.io/projects/splitter.html</link>
   <description><![CDATA[ 
 
 
@@ -470,13 +470,13 @@ font-style: inherit;">npm</span> run dev</span></code></pre></div></div>
   <category>react</category>
   <category>web-app</category>
   <category>finance</category>
-  <guid>https://deven367.github.io/projects/splitter.html</guid>
+  <guid>https://stilltrying.io/projects/splitter.html</guid>
   <pubDate>Sun, 11 Jan 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>llama.cpp Conversation Viewer</title>
   <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/llamacpp-conversation-viewer.html</link>
+  <link>https://stilltrying.io/projects/llamacpp-conversation-viewer.html</link>
   <description><![CDATA[ 
 
 
@@ -494,13 +494,13 @@ font-style: inherit;">npm</span> run dev</span></code></pre></div></div>
   <category>streamlit</category>
   <category>llama-cpp</category>
   <category>huggingface</category>
-  <guid>https://deven367.github.io/projects/llamacpp-conversation-viewer.html</guid>
+  <guid>https://stilltrying.io/projects/llamacpp-conversation-viewer.html</guid>
   <pubDate>Sun, 09 Nov 2025 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>GitHub Streak</title>
   <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/github-streak.html</link>
+  <link>https://stilltrying.io/projects/github-streak.html</link>
   <description><![CDATA[ 
 
 
@@ -540,13 +540,13 @@ font-style: inherit;">--tui</span></span></code></pre></div></div>
   <category>github</category>
   <category>cli</category>
   <category>textual</category>
-  <guid>https://deven367.github.io/projects/github-streak.html</guid>
+  <guid>https://stilltrying.io/projects/github-streak.html</guid>
   <pubDate>Fri, 25 Oct 2024 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>talk-to-a-file</title>
   <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/talk-to-a-file.html</link>
+  <link>https://stilltrying.io/projects/talk-to-a-file.html</link>
   <description><![CDATA[ 
 
 
@@ -580,13 +580,13 @@ font-style: inherit;">talk-to-a-file</span> paper.pdf</span></code></pre></div><
   <category>anthropic</category>
   <category>llms</category>
   <category>cli</category>
-  <guid>https://deven367.github.io/projects/talk-to-a-file.html</guid>
+  <guid>https://stilltrying.io/projects/talk-to-a-file.html</guid>
   <pubDate>Thu, 30 May 2024 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>nbdev-oauth</title>
   <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/nbdev-oauth.html</link>
+  <link>https://stilltrying.io/projects/nbdev-oauth.html</link>
   <description><![CDATA[ 
 
 
@@ -603,13 +603,13 @@ font-style: inherit;">talk-to-a-file</span> paper.pdf</span></code></pre></div><
   <category>python</category>
   <category>nbdev</category>
   <category>oauth</category>
-  <guid>https://deven367.github.io/projects/nbdev-oauth.html</guid>
+  <guid>https://stilltrying.io/projects/nbdev-oauth.html</guid>
   <pubDate>Sat, 25 Feb 2023 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>YT Video Annotator</title>
   <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/yt-video-annotator.html</link>
+  <link>https://stilltrying.io/projects/yt-video-annotator.html</link>
   <description><![CDATA[ 
 
 
@@ -649,13 +649,13 @@ font-style: inherit;">run_app</span></span></code></pre></div></div>
   <category>whisper</category>
   <category>streamlit</category>
   <category>huggingface</category>
-  <guid>https://deven367.github.io/projects/yt-video-annotator.html</guid>
+  <guid>https://stilltrying.io/projects/yt-video-annotator.html</guid>
   <pubDate>Sun, 22 Jan 2023 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>writes-like-you</title>
   <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/writes-like-you.html</link>
+  <link>https://stilltrying.io/projects/writes-like-you.html</link>
   <description><![CDATA[ 
 
 
@@ -694,13 +694,13 @@ font-style: inherit;">make</span> run</span></code></pre></div></div>
   <category>llms</category>
   <category>fine-tuning</category>
   <category>notion</category>
-  <guid>https://deven367.github.io/projects/writes-like-you.html</guid>
+  <guid>https://stilltrying.io/projects/writes-like-you.html</guid>
   <pubDate>Mon, 07 Mar 2022 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>clean-plot</title>
   <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/clean-plot.html</link>
+  <link>https://stilltrying.io/projects/clean-plot.html</link>
   <description><![CDATA[ 
 
 
@@ -733,13 +733,13 @@ font-style: inherit;">pip</span> install clean-plot</span></code></pre></div></d
   <category>embeddings</category>
   <category>visualization</category>
   <category>nbdev</category>
-  <guid>https://deven367.github.io/projects/clean-plot.html</guid>
+  <guid>https://stilltrying.io/projects/clean-plot.html</guid>
   <pubDate>Fri, 11 Jun 2021 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Master’s Thesis</title>
   <dc:creator>Deven Mistry</dc:creator>
-  <link>https://deven367.github.io/projects/masters-thesis.html</link>
+  <link>https://stilltrying.io/projects/masters-thesis.html</link>
   <description><![CDATA[ 
 
 
@@ -756,7 +756,7 @@ font-style: inherit;">pip</span> install clean-plot</span></code></pre></div></d
   <category>python</category>
   <category>nlp</category>
   <category>research</category>
-  <guid>https://deven367.github.io/projects/masters-thesis.html</guid>
+  <guid>https://stilltrying.io/projects/masters-thesis.html</guid>
   <pubDate>Sun, 20 Dec 2020 00:00:00 GMT</pubDate>
 </item>
 </channel>
