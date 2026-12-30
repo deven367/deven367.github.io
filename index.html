@@ -44,16 +44,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-76fa0636f8f0471db87466b1bb44c0ae.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-7a726c303a7a995a857dd19aab727cb8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-67de81e92973872f83744183e72ec281.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-7a726c303a7a995a857dd19aab727cb8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-78713c9f152948e34570b9578a7b4be1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-9e64b39255f63df88307ea218a11abe6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-78713c9f152948e34570b9578a7b4be1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -84,20 +83,20 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    const listingTargetEl = window.document.querySelector('#listing-blog .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title','listing-author','listing-image','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-project','listing-website','listing-format','listing-engines','listing-language','listing-freeze','listing-theme','listing-title-block-banner','listing-comments','listing-categories','listing-date','listing-description','listing-layout','listing-toc','listing-title','listing-path','listing-outputHref','listing-date-modified','listing-author','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-aliases',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description","listing-categories"],
+      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-freeze","listing-theme","listing-title-block-banner","listing-comments","listing-categories","listing-date","listing-description","listing-layout","listing-toc","listing-title","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-aliases"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+    window['quarto-listings']['listing-blog'] = new List('listing-blog', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -147,7 +146,7 @@ window.Quarto = {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -375,13 +374,13 @@ window.Quarto = {
 <!-- content -->
 <header id="title-block-header" class="quarto-title-block default page-columns page-full">
   <div class="quarto-title-banner page-columns page-full">
-    <div class="quarto-title column-page-left">
+    <div class="quarto-title column-body">
       <h1 class="title">Deven’s blog</h1>
                       </div>
   </div>
     
   
-  <div class="quarto-title-meta column-page-left">
+  <div class="quarto-title-meta">
 
       
     
@@ -389,133 +388,185 @@ window.Quarto = {
     </div>
     
   
-  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(3)</span></div><div class="category" data-category="YXV0b2dyYWRlcg==">autograder <span class="quarto-category-count">(1)</span></div><div class="category" data-category="ZGRw">ddp <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Z2l0aHViLWFjdGlvbnM=">github-actions <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bGVtbWF0aXphdGlvbg==">lemmatization <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bmx0aw==">nltk <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cHl0b3JjaA==">pytorch <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cmVnZXg=">regex <span class="quarto-category-count">(1)</span></div><div class="category" data-category="dGVhY2hpbmc=">teaching <span class="quarto-category-count">(1)</span></div><div class="category" data-category="dGV4dCUyMHByZXByb2Nlc3Npbmc=">text preprocessing <span class="quarto-category-count">(1)</span></div><div class="category" data-category="dG9rZW5pemF0aW9u">tokenization <span class="quarto-category-count">(1)</span></div></div></div>
+    
 <!-- main -->
-<main class="content quarto-banner-title-block column-page-left" id="quarto-document-content" tabindex="-1">
+<main class="content quarto-banner-title-block" id="quarto-document-content" tabindex="-1">
 
 
 
 
 
 
+<div id="listing-blog" class="quarto-listing quarto-listing-container-custom">
 
-
-
-
-<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
-<div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="dGVhY2hpbmclMkNnaXRodWItYWN0aW9ucyUyQ2F1dG9ncmFkZXI=" data-listing-date-sort="1759276800000" data-listing-file-modified-sort="1798593333744" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="154">
-<div class="thumbnail"><a href="./posts/autograder.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/autograder.html" class="no-external-icon">Autograder</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('dGVhY2hpbmc='); return false;">teaching</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Z2l0aHViLWFjdGlvbnM='); return false;">github-actions</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('YXV0b2dyYWRlcg=='); return false;">autograder</div>
-
-</div>
-<div class="listing-description">
-<a href="./posts/autograder.html" class="no-external-icon">
-<p>Autograder</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/autograder.html" class="no-external-icon">
-<div class="listing-date">
-Oct 1, 2025
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="1" data-categories="cHl0b3JjaCUyQ2RkcA==" data-listing-date-sort="1712707200000" data-listing-file-modified-sort="1798593333744" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1">
-<div class="thumbnail"><a href="./posts/experience-with-distributed-training/index.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/experience-with-distributed-training/index.html" class="no-external-icon">Experience with Distributed Training</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHl0b3JjaA=='); return false;">pytorch</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZGRw'); return false;">ddp</div>
-
-</div>
-<div class="listing-description">
-<a href="./posts/experience-with-distributed-training/index.html" class="no-external-icon">
-
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/experience-with-distributed-training/index.html" class="no-external-icon">
-<div class="listing-date">
-Apr 10, 2024
-</div>
-<div class="listing-author">
-Deven Mistry
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="2" data-categories="dGV4dCUyMHByZXByb2Nlc3NpbmclMkN0b2tlbml6YXRpb24lMkNsZW1tYXRpemF0aW9uJTJDcmVnZXglMkNubHRr" data-listing-date-sort="1623715200000" data-listing-file-modified-sort="1798593333744" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="109">
-<div class="thumbnail"><a href="./posts/2021-06-15-Cleaning text for NLP tasks.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/2021-06-15-Cleaning text for NLP tasks.html" class="no-external-icon">Cleaning text for NLP tasks</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('dGV4dCUyMHByZXByb2Nlc3Npbmc='); return false;">text preprocessing</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('dG9rZW5pemF0aW9u'); return false;">tokenization</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('bGVtbWF0aXphdGlvbg=='); return false;">lemmatization</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('cmVnZXg='); return false;">regex</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('bmx0aw=='); return false;">nltk</div>
-
-</div>
-<div class="listing-description">
-<a href="./posts/2021-06-15-Cleaning text for NLP tasks.html" class="no-external-icon">
-<p>A simple guide for cleaning text</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/2021-06-15-Cleaning text for NLP tasks.html" class="no-external-icon">
-<div class="listing-date">
-Jun 15, 2021
-</div>
-</a>
-</div>
-</div>
+<div class="timeline">
+  <div class="bar">
+    <span class="status" aria-live="polite">3 posts</span>
+    <div class="bar-right">
+      <select aria-label="Filter posts by topic" hidden="">
+        <option value="">All topics</option>
+        
+        <option value="autograder">autograder (1)</option>
+        
+        <option value="ddp">ddp (1)</option>
+        
+        <option value="github-actions">github-actions (1)</option>
+        
+        <option value="lemmatization">lemmatization (1)</option>
+        
+        <option value="nltk">nltk (1)</option>
+        
+        <option value="pytorch">pytorch (1)</option>
+        
+        <option value="regex">regex (1)</option>
+        
+        <option value="teaching">teaching (1)</option>
+        
+        <option value="text preprocessing">text preprocessing (1)</option>
+        
+        <option value="tokenization">tokenization (1)</option>
+        
+      </select>
+      <a class="rss" href="blog.xml"><i class="bi bi-rss-fill" aria-hidden="true"></i> RSS</a>
+    </div>
+  </div>
+  <div class="spine">
+    
+    
+    <article class="node" data-year="2025" data-categories="[&quot;teaching&quot;,&quot;github-actions&quot;,&quot;autograder&quot;]">
+      <span class="yr">2025</span>
+      <div class="node-card">
+        <div class="node-top">
+          <h3><a href="./posts/autograder.html">Autograder</a></h3>
+          
+          <time datetime="2025-10-01">Oct 1 · 1 min</time>
+          
+        </div>
+        
+        
+        <div class="chips">
+          
+          <button type="button" data-cat="teaching" aria-pressed="false">teaching</button>
+          
+          <button type="button" data-cat="github-actions" aria-pressed="false">github-actions</button>
+          
+          <button type="button" data-cat="autograder" aria-pressed="false">autograder</button>
+          
+        </div>
+        
+      </div>
+    </article>
+    
+    
+    <article class="node" data-year="2024" data-categories="[&quot;pytorch&quot;,&quot;ddp&quot;]">
+      <span class="yr">2024</span>
+      <div class="node-card">
+        <div class="node-top">
+          <h3><a href="./posts/experience-with-distributed-training/index.html">Experience with Distributed Training</a></h3>
+          
+          <time datetime="2024-04-10">Apr 10 · 1 min</time>
+          
+        </div>
+        <p></p>
+        
+        <div class="chips">
+          
+          <button type="button" data-cat="pytorch" aria-pressed="false">pytorch</button>
+          
+          <button type="button" data-cat="ddp" aria-pressed="false">ddp</button>
+          
+        </div>
+        
+      </div>
+    </article>
+    
+    
+    <article class="node" data-year="2021" data-categories="[&quot;text preprocessing&quot;,&quot;tokenization&quot;,&quot;lemmatization&quot;,&quot;regex&quot;,&quot;nltk&quot;]">
+      <span class="yr">2021</span>
+      <div class="node-card">
+        <div class="node-top">
+          <h3><a href="./posts/2021-06-15-Cleaning text for NLP tasks.html">Cleaning text for NLP tasks</a></h3>
+          
+          <time datetime="2021-06-15">Jun 15 · 1 min</time>
+          
+        </div>
+        <p>A simple guide for cleaning text</p>
+        
+        <div class="chips">
+          
+          <button type="button" data-cat="text preprocessing" aria-pressed="false">text preprocessing</button>
+          
+          <button type="button" data-cat="tokenization" aria-pressed="false">tokenization</button>
+          
+          <button type="button" data-cat="lemmatization" aria-pressed="false">lemmatization</button>
+          
+          <button type="button" data-cat="regex" aria-pressed="false">regex</button>
+          
+          <button type="button" data-cat="nltk" aria-pressed="false">nltk</button>
+          
+        </div>
+        
+      </div>
+    </article>
+    
+  </div>
+  <script>
+  (() => {
+    const root = document.currentScript.closest(".timeline");
+    const nodes = [...root.querySelectorAll(".node")];
+    const select = root.querySelector("select");
+    const status = root.querySelector(".status");
+    const known = new Set([...select.options].map(o => o.value));
+    let current = "";
+    const apply = cat => {
+      current = cat;
+      let prev, shown = 0;
+      for (const node of nodes) {
+        node.hidden = cat !== "" && !JSON.parse(node.dataset.categories).includes(cat);
+        if (node.hidden) continue;
+        const yr = node.dataset.year;
+        node.querySelector(".yr").hidden = !yr || yr === prev;
+        if (yr) prev = yr;
+        shown++;
+      }
+      select.value = cat;
+      for (const b of root.querySelectorAll("button[data-cat]")) b.setAttribute("aria-pressed", b.dataset.cat === cat);
+      status.textContent = cat ? shown + " of " + nodes.length + " posts · " + cat : nodes.length + (nodes.length === 1 ? " post" : " posts");
+    };
+    const choose = cat => {
+      if (cat === current) return;
+      apply(cat);
+      history.pushState(null, "", cat ? "#category=" + encodeURIComponent(cat) : location.pathname + location.search);
+    };
+    const fromHash = () => {
+      try {
+        const cat = decodeURIComponent((location.hash.match(/^#category=([^&]*)/) || [])[1] || "");
+        return known.has(cat) ? cat : "";
+      } catch { return ""; }
+    };
+    select.hidden = false;
+    select.addEventListener("change", () => choose(select.value));
+    root.addEventListener("click", e => {
+      const b = e.target.closest("button[data-cat]");
+      if (b) choose(b.dataset.cat === current ? "" : b.dataset.cat);
+    });
+    const sync = () => apply(fromHash());
+    addEventListener("hashchange", sync);
+    addEventListener("popstate", sync);
+    sync();
+  })();
+  </script>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
-</div></main> <!-- /main -->
+</div>
+
+
+
+
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
@@ -566,13 +617,6 @@ Jun 15, 2021
       window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
