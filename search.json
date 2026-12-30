@@ -1,94 +1,157 @@
 [
   {
-    "objectID": "projects/github-streak.html",
-    "href": "projects/github-streak.html",
-    "title": "GitHub Streak",
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
     "section": "",
-    "text": "GitHub · Docs · PyPI\nghstreak tracks your current, previous, and longest GitHub contribution streaks using the GitHub GraphQL API. Use it as a CLI, a full-screen terminal dashboard, or a Python library."
+    "text": "EACL\n      \n      2026\n    \n    \n      Beyond Semantics: How Temporal Biases Shape Retrieval in Transformer and State-Space Models\n      Anooshka Bajaj*, Deven Mahesh Mistry*, Sahaj Singh Maini, Yash Aggarwal, Zoran Tiganj\n      \n      \n      \n        \n        Paper\n        \n        arXiv\n        \n        DOI\n        \n      \n      \n    \n  \n  \n  \n  \n    \n      \n      Journal\n      \n      2026\n    \n    \n      Deep Learning Sewer Defects Detection: Comparison of Multilabel Utility-Specific Classification Models Based on Convolutional Neural Networks\n      Vannary Seng, Barbara J. Lence, Sudhir Kshirsagar, Deven Mistry, Pavan Saranguhewa\n      \n      Journal of Infrastructure Systems\n      \n      \n      \n        \n        DOI\n        \n      \n      \n    \n  \n  \n  \n  \n    \n      \n      arXiv\n      \n      2026\n    \n    \n      Temporal Dependencies in In-Context Learning: The Role of Induction Heads\n      Anooshka Bajaj*, Deven Mahesh Mistry*, Sahaj Singh Maini*, Yash Aggarwal, Billy Dickson, Zoran Tiganj\n      \n      \n      \n        \n        arXiv\n        \n      \n      \n    \n  \n  \n  \n  \n    \n      \n      NAACL\n      \n      2025\n    \n    \n      Emergence of Episodic Memory in Transformers: Characterizing Changes in Temporal Structure of Attention Scores During Training\n      Deven Mahesh Mistry, Anooshka Bajaj, Yash Aggarwal, Sahaj Singh Maini, Zoran Tiganj\n      \n      \n      \n        \n        Paper\n        \n        arXiv\n        \n        DOI\n        \n      \n      \n    \n  \n  \n  \n  \n    \n      \n      ICANN\n      \n      2023\n    \n    \n      A Comparative Study of Sentence Embedding Models for Assessing Semantic Variation\n      Deven Mahesh Mistry, Ali A. Minai\n      \n      \n      \n        \n        arXiv\n        \n        DOI\n        \n      \n      \n    \n  \n  \n  \n  \n    \n      \n      Thesis\n      \n      2021\n    \n    \n      A Systematic Comparative Study of Sentence Embedding Methods Using Real-World Text Corpora\n      Deven Mahesh Mistry\n      \n      Master's thesis, University of Cincinnati\n      \n      \n      \n        \n        Full text\n        \n      \n      \n    \n  \n  \n  \n  * Equal contribution\n  \n\nNo matching items"
   },
   {
-    "objectID": "projects/github-streak.html#highlights",
-    "href": "projects/github-streak.html#highlights",
-    "title": "GitHub Streak",
+    "objectID": "publications/articles/seng2026sewer.html",
+    "href": "publications/articles/seng2026sewer.html",
+    "title": "Deep Learning Sewer Defects Detection: Comparison of Multilabel Utility-Specific Classification Models Based on Convolutional Neural Networks",
+    "section": "",
+    "text": "Seng, V., Lence, B. J., Kshirsagar, S., Mistry, D., & Saranguhewa, P. (2026). Deep Learning Sewer Defects Detection: Comparison of Multilabel Utility-Specific Classification Models Based on Convolutional Neural Networks. Journal of Infrastructure Systems, 32(3), 04026019. https://doi.org/10.1061/jitse4.iseng-2798"
+  },
+  {
+    "objectID": "publications/articles/seng2026sewer.html#citation-apa-7",
+    "href": "publications/articles/seng2026sewer.html#citation-apa-7",
+    "title": "Deep Learning Sewer Defects Detection: Comparison of Multilabel Utility-Specific Classification Models Based on Convolutional Neural Networks",
+    "section": "",
+    "text": "Seng, V., Lence, B. J., Kshirsagar, S., Mistry, D., & Saranguhewa, P. (2026). Deep Learning Sewer Defects Detection: Comparison of Multilabel Utility-Specific Classification Models Based on Convolutional Neural Networks. Journal of Infrastructure Systems, 32(3), 04026019. https://doi.org/10.1061/jitse4.iseng-2798"
+  },
+  {
+    "objectID": "publications/articles/seng2026sewer.html#abstract",
+    "href": "publications/articles/seng2026sewer.html#abstract",
+    "title": "Deep Learning Sewer Defects Detection: Comparison of Multilabel Utility-Specific Classification Models Based on Convolutional Neural Networks",
+    "section": "Abstract",
+    "text": "Abstract\nClosed-circuit television (CCTV) is widely employed for identifying sewer defects. This comparative study develops utility-specific multilabel classification models for three communities in Western Canada (Utilities A-C), based on convolutional neural networks (CNNs), for identifying multiple sewer defects in CCTV video images. The models are trained, validated, and tested with frames extracted from CCTV videos. They are tailored for the different characteristics of the individual utilities and explored to evaluate the benefit of transfer learning. For each utility, we examine three existing CNN backbone architectures, previously trained on the ImageNet data set: MobileNet V3 Large, ResNet50, and ResNet101; two model configurations: one-stage for which all defects and nondefects are classified in one model, and two-stage for which nondefects and defects are sorted first, and then all detected defects are classified; and two testing procedures: using random frames from all videos and using all frames from a subset of the videos set aside for testing purposes and resulting in twelve models per utility. The former testing procedure may be used to evaluate whether the model can perform quality assurance and quality control assessment of previously inspected videos and the latter to identify defects in images from unexamined videos. Performance evaluation of the models reveals that two-stage models result in the highest performance. For models validated using random frames from all videos, the ResNet models outperform MobileNet V3 Large, for which model accuracies for Utilities A, B, and C, are 0.95, 0.70, and 0.98, respectively. Models validated using frames from a subset of videos do not classify different defects well but distinguish between nondefective and defective images with accuracies higher than 0.50, the best being 0.80. Transfer learning applications show that models trained for utilities with larger data sets may be further fine-tuned and tested on data for utilities with smaller data sets, and the resulting models improve on models that were solely fine-tuned and tested using data for the smaller utilities."
+  },
+  {
+    "objectID": "publications/articles/bajaj2026temporal.html",
+    "href": "publications/articles/bajaj2026temporal.html",
+    "title": "Temporal Dependencies in In-Context Learning: The Role of Induction Heads",
+    "section": "",
+    "text": "Bajaj, A., Mistry, D. M., Maini, S. S., Aggarwal, Y., Dickson, B., & Tiganj, Z. (2026). Temporal Dependencies in In-Context Learning: The Role of Induction Heads. arXiv preprint arXiv:2604.01094.\n\nAnooshka Bajaj, Deven Mahesh Mistry and Sahaj Singh Maini contributed equally to this work."
+  },
+  {
+    "objectID": "publications/articles/bajaj2026temporal.html#citation-apa-7",
+    "href": "publications/articles/bajaj2026temporal.html#citation-apa-7",
+    "title": "Temporal Dependencies in In-Context Learning: The Role of Induction Heads",
+    "section": "",
+    "text": "Bajaj, A., Mistry, D. M., Maini, S. S., Aggarwal, Y., Dickson, B., & Tiganj, Z. (2026). Temporal Dependencies in In-Context Learning: The Role of Induction Heads. arXiv preprint arXiv:2604.01094.\n\nAnooshka Bajaj, Deven Mahesh Mistry and Sahaj Singh Maini contributed equally to this work."
+  },
+  {
+    "objectID": "publications/articles/bajaj2026temporal.html#abstract",
+    "href": "publications/articles/bajaj2026temporal.html#abstract",
+    "title": "Temporal Dependencies in In-Context Learning: The Role of Induction Heads",
+    "section": "Abstract",
+    "text": "Abstract\nLarge language models (LLMs) exhibit strong in-context learning capabilities, but how they track and retrieve information from context remains underexplored. Drawing on the free recall paradigm in cognitive science (where participants recall list items in any order), we show that several open-source LLMs consistently display a serial-recall-like pattern, assigning peak probability to tokens that immediately follow a repeated token in the input sequence. Through systematic ablation experiments, we show that induction heads, specialized attention heads that attend to the token following a previous occurrence of the current token, play an important role in this phenomenon. Removing heads with a high induction score substantially reduces the +1 lag bias, whereas ablating random heads does not reproduce the same reduction. We also show that removing heads with high induction scores impairs the performance of models prompted to do serial recall using few-shot learning to a larger extent than removing random heads. Our findings highlight a mechanistically specific connection between induction heads and temporal context processing in transformers, suggesting that these heads are especially important for ordered retrieval and serial-recall-like behavior during in-context learning."
+  },
+  {
+    "objectID": "publications/articles/mistry2023comparative.html",
+    "href": "publications/articles/mistry2023comparative.html",
+    "title": "A Comparative Study of Sentence Embedding Models for Assessing Semantic Variation",
+    "section": "",
+    "text": "Mistry, D. M., & Minai, A. A. (2023). A Comparative Study of Sentence Embedding Models for Assessing Semantic Variation. In Artificial Neural Networks and Machine Learning – ICANN 2023 (Lecture Notes in Computer Science, pp. 1–12). Springer. https://doi.org/10.1007/978-3-031-44204-9_1"
+  },
+  {
+    "objectID": "publications/articles/mistry2023comparative.html#citation-apa-7",
+    "href": "publications/articles/mistry2023comparative.html#citation-apa-7",
+    "title": "A Comparative Study of Sentence Embedding Models for Assessing Semantic Variation",
+    "section": "",
+    "text": "Mistry, D. M., & Minai, A. A. (2023). A Comparative Study of Sentence Embedding Models for Assessing Semantic Variation. In Artificial Neural Networks and Machine Learning – ICANN 2023 (Lecture Notes in Computer Science, pp. 1–12). Springer. https://doi.org/10.1007/978-3-031-44204-9_1"
+  },
+  {
+    "objectID": "publications/articles/mistry2023comparative.html#abstract",
+    "href": "publications/articles/mistry2023comparative.html#abstract",
+    "title": "A Comparative Study of Sentence Embedding Models for Assessing Semantic Variation",
+    "section": "Abstract",
+    "text": "Abstract\nAnalyzing the pattern of semantic variation in long real-world texts such as books or transcripts is interesting from the stylistic, cognitive, and linguistic perspectives. It is also useful for applications such as text segmentation, document summarization, and detection of semantic novelty. The recent emergence of several vector-space methods for sentence embedding has made such analysis feasible. However, this raises the issue of how consistent and meaningful the semantic representations produced by various methods are in themselves. In this paper, we compare several recent sentence embedding methods via time-series of semantic similarity between successive sentences and matrices of pairwise sentence similarity for multiple books of literature. In contrast to previous work using target tasks and curated datasets to compare sentence embedding methods, our approach provides an evaluation of the methods ‘in the wild’. We find that most of the sentence embedding methods considered do infer highly correlated patterns of semantic similarity in a given document, but show interesting differences."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Deven’s blog",
+    "section": "",
+    "text": "3 posts\n    \n      \n        All topics\n        \n        autograder (1)\n        \n        ddp (1)\n        \n        github-actions (1)\n        \n        lemmatization (1)\n        \n        nltk (1)\n        \n        pytorch (1)\n        \n        regex (1)\n        \n        teaching (1)\n        \n        text preprocessing (1)\n        \n        tokenization (1)\n        \n      \n       RSS\n    \n  \n  \n    \n    \n    \n      2025\n      \n        \n          Autograder\n          \n          Oct 1 · 1 min\n          \n        \n        \n        \n        \n          \n          teaching\n          \n          github-actions\n          \n          autograder\n          \n        \n        \n      \n    \n    \n    \n    \n      2024\n      \n        \n          Experience with Distributed Training\n          \n          Apr 10 · 1 min\n          \n        \n        \n        \n        \n          \n          pytorch\n          \n          ddp\n          \n        \n        \n      \n    \n    \n    \n    \n      2021\n      \n        \n          Cleaning text for NLP tasks\n          \n          Jun 15 · 1 min\n          \n        \n        A simple guide for cleaning text\n        \n        \n          \n          text preprocessing\n          \n          tokenization\n          \n          lemmatization\n          \n          regex\n          \n          nltk\n          \n        \n        \n      \n    \n    \n  \n  \n\nNo matching items"
+  },
+  {
+    "objectID": "posts/autograder.html",
+    "href": "posts/autograder.html",
+    "title": "Autograder",
+    "section": "",
+    "text": "Being a PhD student in the States usually implies that besides research, teaching (being a teaching assistant) and grading will also be a major part of your PhD workload.\nAs of Oct 2025, I am 3rd year PhD student where I’ve had to grade homeworks for various classes all the way from data structures, data analysis and even applied algorithms.\nAssignments can range from theoretical questions all the way to implementing them in code. In such scenarios, grading around 10-15 submissions is not an issue, but as the class size grows it significantly starts cutting into your research time and time that could be used to used to do actual research.\nHence, this blog was born out of a necessity to me trying to get back some time for myself.\n\n\n\n\n\n\nImportant\n\n\n\nThe autograder mentioned here is for grading code submissions! Questions which have hand written solutions (proofs, and other theory based questions) still need to graded manually."
+  },
+  {
+    "objectID": "posts/autograder.html#background",
+    "href": "posts/autograder.html#background",
+    "title": "Autograder",
+    "section": "",
+    "text": "Being a PhD student in the States usually implies that besides research, teaching (being a teaching assistant) and grading will also be a major part of your PhD workload.\nAs of Oct 2025, I am 3rd year PhD student where I’ve had to grade homeworks for various classes all the way from data structures, data analysis and even applied algorithms.\nAssignments can range from theoretical questions all the way to implementing them in code. In such scenarios, grading around 10-15 submissions is not an issue, but as the class size grows it significantly starts cutting into your research time and time that could be used to used to do actual research.\nHence, this blog was born out of a necessity to me trying to get back some time for myself.\n\n\n\n\n\n\nImportant\n\n\n\nThe autograder mentioned here is for grading code submissions! Questions which have hand written solutions (proofs, and other theory based questions) still need to graded manually."
+  },
+  {
+    "objectID": "posts/autograder.html#prerequisites",
+    "href": "posts/autograder.html#prerequisites",
+    "title": "Autograder",
+    "section": "Prerequisites",
+    "text": "Prerequisites"
+  },
+  {
+    "objectID": "posts/autograder.html#setup",
+    "href": "posts/autograder.html#setup",
+    "title": "Autograder",
+    "section": "Setup",
+    "text": "Setup"
+  },
+  {
+    "objectID": "projects/nbdev-oauth.html",
+    "href": "projects/nbdev-oauth.html",
+    "title": "nbdev-oauth",
+    "section": "",
+    "text": "GitHub\nAn experiment in hosting nbdev-generated documentation behind GitHub OAuth authentication, using oauth2-proxy on Render."
+  },
+  {
+    "objectID": "projects/autograder.html",
+    "href": "projects/autograder.html",
+    "title": "Autograder",
+    "section": "",
+    "text": "GitHub · Blog Post\nAutograder runs self-hosted GitHub Actions runners in Docker so coursework can be graded automatically on a GitHub Enterprise Server organization. The blog post covers the setup in more detail."
+  },
+  {
+    "objectID": "projects/autograder.html#highlights",
+    "href": "projects/autograder.html#highlights",
+    "title": "Autograder",
     "section": "Highlights",
-    "text": "Highlights\n\nAn inline Rich summary shows the time left until midnight, progress toward your best streak, and a weekday breakdown.\n--tui opens Streak Studio, a full-screen Textual dashboard with insights and calendar tabs.\nSupports --days N, --all-time, --json, and --plain output.\nPython API: fetch_contribution_history and calculate_insights.\nAuthenticates with GITHUB_TOKEN, GH_TOKEN, or gh auth token."
+    "text": "Highlights\n\nUbuntu 22.04 container with GitHub Actions runner 2.321.0.\nDocker Compose orchestrates multiple concurrent runners.\nentrypoint.sh handles runner registration and lifecycle.\nConfigured through a .env file (ORG_A, ORG_A_PAT, AUTH_TOKEN); runner names and the GHE host are set in docker-compose.yaml."
   },
   {
-    "objectID": "projects/github-streak.html#quick-start",
-    "href": "projects/github-streak.html#quick-start",
-    "title": "GitHub Streak",
+    "objectID": "projects/autograder.html#quick-start",
+    "href": "projects/autograder.html#quick-start",
+    "title": "Autograder",
     "section": "Quick Start",
-    "text": "Quick Start\nThe PyPI package is github-streak; the command it installs is ghstreak.\npip install github-streak\nghstreak --tui"
+    "text": "Quick Start\nFrom a clone of the repo, configure .env and docker-compose.yaml, then run:\ndocker compose build && docker compose up -d"
   },
   {
-    "objectID": "projects/ats-resume-checker.html",
-    "href": "projects/ats-resume-checker.html",
-    "title": "ATS Resume Checker",
+    "objectID": "projects/clean-plot.html",
+    "href": "projects/clean-plot.html",
+    "title": "clean-plot",
     "section": "",
-    "text": "GitHub · Web App\nATS Resume Checker scores a PDF or DOCX resume for applicant tracking system (ATS) compatibility. By default it runs offline heuristic checks. It can also emit structured JSON for coding agents, or call an LLM to review and rewrite the resume."
+    "text": "GitHub · Docs · PyPI\nclean-plot is an nbdev library that cleans, tokenizes, and lemmatizes text into sentences for sentence encoders, then visualizes the embeddings and the text’s lexical structure. Related post: Cleaning text for NLP tasks."
   },
   {
-    "objectID": "projects/ats-resume-checker.html#highlights",
-    "href": "projects/ats-resume-checker.html#highlights",
-    "title": "ATS Resume Checker",
+    "objectID": "projects/clean-plot.html#highlights",
+    "href": "projects/clean-plot.html#highlights",
+    "title": "clean-plot",
     "section": "Highlights",
-    "text": "Highlights\n\nSeven weighted checks add up to a score out of 100: contact info, standard sections, action verbs, quantified results, length, formatting, and skills.\nThe web app runs entirely in the browser. Your resume never leaves your device unless you run the optional AI review with your own API key.\n--json --include-text and a bundled SKILL.md let coding agents run a fix-and-rescore loop.\n--llm openai|anthropic|auto adds an LLM review and rewrite on top of the heuristic score."
+    "text": "Highlights\n\nheatmaps and heatmaps_pkl plot self-similarity heatmaps.\nhistograms and lex_ts plot histograms and lexical time series.\nmake_pkl generates pickle files."
   },
   {
-    "objectID": "projects/ats-resume-checker.html#quick-start",
-    "href": "projects/ats-resume-checker.html#quick-start",
-    "title": "ATS Resume Checker",
+    "objectID": "projects/clean-plot.html#quick-start",
+    "href": "projects/clean-plot.html#quick-start",
+    "title": "clean-plot",
     "section": "Quick Start",
-    "text": "Quick Start\nuvx --from git+https://github.com/deven367/ats-resume-checker ats-check resume.pdf\nThis project is not published on PyPI (the ats-resume-checker package there is unrelated); install it from GitHub as shown above, or use the web app."
-  },
-  {
-    "objectID": "projects/unhoard.html",
-    "href": "projects/unhoard.html",
-    "title": "unhoard",
-    "section": "",
-    "text": "GitHub · Docs · PyPI\nunhoard turns a Notion database of exported Twitter/X bookmarks into a daily review deck, a weekend email digest, and a local MCP server that coding agents can search."
-  },
-  {
-    "objectID": "projects/unhoard.html#highlights",
-    "href": "projects/unhoard.html#highlights",
-    "title": "unhoard",
-    "section": "Highlights",
-    "text": "Highlights\n\nSyncs Notion incrementally into local SQLite with FTS5. It only writes back to the Done Reading? and Tags properties.\nA keyboard-driven dashboard serves 5 cards a day (2 Fresh, 2 Vault Gems, 1 Wildcard), plus a thread and quote-tweet reader, a Deep Read queue, and full-text search.\nOptional AI enrichment through the Codex or Claude CLI adds TL;DRs, signal scores, and tags, and unfurls arXiv, Hugging Face Papers, and GitHub links.\nVideos longer than 30 minutes are transcribed with faster-whisper or yt-dlp captions into timestamped chapters.\nFriday–Sunday HTML digests are sent over OpenMail."
-  },
-  {
-    "objectID": "projects/unhoard.html#quick-start",
-    "href": "projects/unhoard.html#quick-start",
-    "title": "unhoard",
-    "section": "Quick Start",
-    "text": "Quick Start\nThe PyPI package is unhoard-cli.\nuv tool install unhoard-cli\nunhoard init"
-  },
-  {
-    "objectID": "projects/viz-interest.html",
-    "href": "projects/viz-interest.html",
-    "title": "viz-interest",
-    "section": "",
-    "text": "GitHub · Live Demo\nA single-page chart in plain JavaScript and Canvas for exploring how compound interest grows. Adjust the principal, one or more annual rates, the number of years, and the compounding frequency to compare the curves."
-  },
-  {
-    "objectID": "projects/borderless.html",
-    "href": "projects/borderless.html",
-    "title": "borderless",
-    "section": "",
-    "text": "GitHub · Docs & Report Viewer · PyPI\nborderless is a local-first CLI that scores the evidence in a profile against US talent visa criteria (EB-1A, EB-1B, EB2-NIW, O-1A). It also covers 18 talent and skilled-migration pathways across 15 other countries, including the UK, Canada, Germany, France, Australia, the UAE, Singapore, and Japan.\nRatings are directional evidence signals, not legal advice."
-  },
-  {
-    "objectID": "projects/borderless.html#highlights",
-    "href": "projects/borderless.html#highlights",
-    "title": "borderless",
-    "section": "Highlights",
-    "text": "Highlights\n\nBuilt for coding agents: schema, validate --json, pathways --json, a repeatable --country flag, and a bundled SKILL.md.\n--review sends the results to an LLM for strategic feedback (OpenRouter by default, or Anthropic, OpenAI, or DeepSeek).\nborderless-report writes Markdown reports.\nThe static report viewer renders report.json in the browser with no backend."
-  },
-  {
-    "objectID": "projects/borderless.html#quick-start",
-    "href": "projects/borderless.html#quick-start",
-    "title": "borderless",
-    "section": "Quick Start",
-    "text": "Quick Start\nuvx borderless -p profile.yaml\nOr install it with pip install borderless."
+    "text": "Quick Start\npip install clean-plot"
   },
   {
     "objectID": "projects/unblunder.html",
@@ -112,20 +175,6 @@
     "text": "Quick Start\nuvx unblunder start &lt;username&gt;                 # Chess.com\nuvx unblunder start &lt;username&gt; --site lichess  # Lichess\nOr install it with pip install unblunder."
   },
   {
-    "objectID": "projects/masters-thesis.html",
-    "href": "projects/masters-thesis.html",
-    "title": "Master’s Thesis",
-    "section": "",
-    "text": "Thesis · Code\nFor my master’s thesis at the University of Cincinnati, done in Dr. Ali Minai’s Complex Adaptive Systems Laboratory, I studied semantic dynamics and how sentence encoders capture meaning in text. The repository holds the analysis notebooks, scripts, dataset references, and plots from the project."
-  },
-  {
-    "objectID": "projects/llamacpp-conversation-viewer.html",
-    "href": "projects/llamacpp-conversation-viewer.html",
-    "title": "llama.cpp Conversation Viewer",
-    "section": "",
-    "text": "GitHub · Live Space\nA Streamlit app for uploading exported llama.cpp JSON conversations and reading them in a clean chat layout, with sidebar search and filtering. It is deployed as a Docker Hugging Face Space."
-  },
-  {
     "objectID": "projects/watt-a-beat.html",
     "href": "projects/watt-a-beat.html",
     "title": "watt-a-beat",
@@ -147,18 +196,95 @@
     "text": "Quick Start\nuv tool install watt-a-beat   # or: pip install watt-a-beat\nwatt-a-beat --gui"
   },
   {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Publications",
+    "objectID": "projects/github-streak.html",
+    "href": "projects/github-streak.html",
+    "title": "GitHub Streak",
     "section": "",
-    "text": "EACL\n      \n      2026\n    \n    \n      Beyond Semantics: How Temporal Biases Shape Retrieval in Transformer and State-Space Models\n      Anooshka Bajaj*, Deven Mahesh Mistry*, Sahaj Singh Maini, Yash Aggarwal, Zoran Tiganj\n      \n      \n      \n        \n        Paper\n        \n        arXiv\n        \n        DOI\n        \n      \n      \n    \n  \n  \n  \n  \n    \n      \n      Journal\n      \n      2026\n    \n    \n      Deep Learning Sewer Defects Detection: Comparison of Multilabel Utility-Specific Classification Models Based on Convolutional Neural Networks\n      Vannary Seng, Barbara J. Lence, Sudhir Kshirsagar, Deven Mistry, Pavan Saranguhewa\n      \n      Journal of Infrastructure Systems\n      \n      \n      \n        \n        DOI\n        \n      \n      \n    \n  \n  \n  \n  \n    \n      \n      arXiv\n      \n      2026\n    \n    \n      Temporal Dependencies in In-Context Learning: The Role of Induction Heads\n      Anooshka Bajaj*, Deven Mahesh Mistry*, Sahaj Singh Maini*, Yash Aggarwal, Billy Dickson, Zoran Tiganj\n      \n      \n      \n        \n        arXiv\n        \n      \n      \n    \n  \n  \n  \n  \n    \n      \n      NAACL\n      \n      2025\n    \n    \n      Emergence of Episodic Memory in Transformers: Characterizing Changes in Temporal Structure of Attention Scores During Training\n      Deven Mahesh Mistry, Anooshka Bajaj, Yash Aggarwal, Sahaj Singh Maini, Zoran Tiganj\n      \n      \n      \n        \n        Paper\n        \n        arXiv\n        \n        DOI\n        \n      \n      \n    \n  \n  \n  \n  \n    \n      \n      ICANN\n      \n      2023\n    \n    \n      A Comparative Study of Sentence Embedding Models for Assessing Semantic Variation\n      Deven Mahesh Mistry, Ali A. Minai\n      \n      \n      \n        \n        arXiv\n        \n        DOI\n        \n      \n      \n    \n  \n  \n  \n  \n    \n      \n      Thesis\n      \n      2021\n    \n    \n      A Systematic Comparative Study of Sentence Embedding Methods Using Real-World Text Corpora\n      Deven Mahesh Mistry\n      \n      Master's thesis, University of Cincinnati\n      \n      \n      \n        \n        Full text\n        \n      \n      \n    \n  \n  \n  \n  * Equal contribution\n  \n\nNo matching items"
+    "text": "GitHub · Docs · PyPI\nghstreak tracks your current, previous, and longest GitHub contribution streaks using the GitHub GraphQL API. Use it as a CLI, a full-screen terminal dashboard, or a Python library."
   },
   {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
+    "objectID": "projects/github-streak.html#highlights",
+    "href": "projects/github-streak.html#highlights",
+    "title": "GitHub Streak",
+    "section": "Highlights",
+    "text": "Highlights\n\nAn inline Rich summary shows the time left until midnight, progress toward your best streak, and a weekday breakdown.\n--tui opens Streak Studio, a full-screen Textual dashboard with insights and calendar tabs.\nSupports --days N, --all-time, --json, and --plain output.\nPython API: fetch_contribution_history and calculate_insights.\nAuthenticates with GITHUB_TOKEN, GH_TOKEN, or gh auth token."
+  },
+  {
+    "objectID": "projects/github-streak.html#quick-start",
+    "href": "projects/github-streak.html#quick-start",
+    "title": "GitHub Streak",
+    "section": "Quick Start",
+    "text": "Quick Start\nThe PyPI package is github-streak; the command it installs is ghstreak.\npip install github-streak\nghstreak --tui"
+  },
+  {
+    "objectID": "projects/unhoard.html",
+    "href": "projects/unhoard.html",
+    "title": "unhoard",
     "section": "",
-    "text": "Selected tools\n    \n    Web apps\n    \n    Research & experiments\n    \n    Tools & libraries\n    \n  \n  \n  \n    Selected tools 6\n    \n    \n      unblunder 2026\n      Analyze your Chess.com or Lichess games locally with Stockfish and find the recurring mistakes that cost you the most.\n      \n      uvx unblunder start &lt;username&gt;\n      \n    \n    \n    \n      borderless 2026\n      A local-first CLI that scores profile evidence against US talent visa criteria and 18 pathways in 15 other countries.\n      \n      uvx borderless -p profile.yaml\n      \n    \n    \n    \n      unhoard 2026\n      Turn a Notion database of Twitter/X bookmarks into a daily review deck, a weekend digest, and a local MCP server.\n      \n      unhoard init\n      \n    \n    \n    \n      article-to-kindle 2026\n      Convert web articles and archive.today snapshots into Kindle-ready EPUB 3 files with embedded images.\n      \n      article-to-kindle convert &lt;url&gt;\n      \n    \n    \n    \n      watt-a-beat 2026\n      Turn live GPU utilization into a procedural drone and beat, with a Winamp-style floating widget.\n      \n      watt-a-beat --gui\n      \n    \n    \n    \n      GitHub Streak 2024\n      Track your current, previous, and longest GitHub contribution streaks from the terminal or Python.\n      \n      ghstreak --tui\n      \n    \n    \n  \n  \n  \n    Web apps 6\n    \n    \n      Bayāz 2026\n      A local poetry and listening notebook for Urdu and Persian ghazals, qawwali, and Bhakti verse.\n      \n    \n    \n    \n      viz-interest 2026\n      A small interactive chart of how compound interest grows over time.\n      \n    \n    \n    \n      ATS Resume Checker 2026\n      Score PDF and DOCX resumes for ATS compatibility with offline checks, agent-friendly JSON, or an optional LLM review.\n      \n    \n    \n    \n      Splitter 2026\n      A free-for-life Splitwise alternative in your browser: no ads, no signup, and no transaction limits.\n      \n    \n    \n    \n      llama.cpp Conversation Viewer 2025\n      Upload and read exported llama.cpp JSON conversations in a clean chat layout.\n      \n    \n    \n    \n      YT Video Annotator 2023\n      Transcribe YouTube videos or audio locally with Whisper, then search and jump through the timestamped transcript.\n      \n    \n    \n  \n  \n  \n    Research & experiments 4\n    \n    \n      Autograder 2026\n      Self-hosted, Dockerized GitHub Actions runners for grading coursework on GitHub Enterprise Server.\n      \n    \n    \n    \n      nbdev-oauth 2023\n      An experiment in hosting nbdev documentation behind GitHub OAuth.\n      \n    \n    \n    \n      writes-like-you 2022\n      Fine-tune a language model on your own Notion writing archive so it writes in your style.\n      \n    \n    \n    \n      Master's Thesis 2020\n      My master's thesis at the University of Cincinnati on semantic dynamics and how sentence encoders capture meaning in text.\n      \n    \n    \n  \n  \n  \n    Tools & libraries 2\n    \n    \n      talk-to-a-file 2024\n      A minimal CLI for asking Claude questions about a PDF from your terminal.\n      \n    \n    \n    \n      clean-plot 2021\n      An nbdev library for cleaning text into sentences for sentence encoders and visualizing the resulting embeddings.\n      \n    \n    \n  \n  \n\nNo matching items"
+    "text": "GitHub · Docs · PyPI\nunhoard turns a Notion database of exported Twitter/X bookmarks into a daily review deck, a weekend email digest, and a local MCP server that coding agents can search."
+  },
+  {
+    "objectID": "projects/unhoard.html#highlights",
+    "href": "projects/unhoard.html#highlights",
+    "title": "unhoard",
+    "section": "Highlights",
+    "text": "Highlights\n\nSyncs Notion incrementally into local SQLite with FTS5. It only writes back to the Done Reading? and Tags properties.\nA keyboard-driven dashboard serves 5 cards a day (2 Fresh, 2 Vault Gems, 1 Wildcard), plus a thread and quote-tweet reader, a Deep Read queue, and full-text search.\nOptional AI enrichment through the Codex or Claude CLI adds TL;DRs, signal scores, and tags, and unfurls arXiv, Hugging Face Papers, and GitHub links.\nVideos longer than 30 minutes are transcribed with faster-whisper or yt-dlp captions into timestamped chapters.\nFriday–Sunday HTML digests are sent over OpenMail."
+  },
+  {
+    "objectID": "projects/unhoard.html#quick-start",
+    "href": "projects/unhoard.html#quick-start",
+    "title": "unhoard",
+    "section": "Quick Start",
+    "text": "Quick Start\nThe PyPI package is unhoard-cli.\nuv tool install unhoard-cli\nunhoard init"
+  },
+  {
+    "objectID": "projects/yt-video-annotator.html",
+    "href": "projects/yt-video-annotator.html",
+    "title": "YT Video Annotator",
+    "section": "",
+    "text": "GitHub · Live Demo\nYT Video Annotator is a Streamlit app that transcribes a YouTube video (fetched with yt-dlp) or an uploaded audio file locally with Whisper (pywhispercpp). You can then search the timestamped transcript and jump straight to the part of the video you care about."
+  },
+  {
+    "objectID": "projects/yt-video-annotator.html#highlights",
+    "href": "projects/yt-video-annotator.html#highlights",
+    "title": "YT Video Annotator",
+    "section": "Highlights",
+    "text": "Highlights\n\nClicking a search match or a timestamp seeks the player to that point.\nDownload the edited transcript or an SRT subtitle file.\nAudio and transcript caches are bounded, and failed downloads or transcriptions can be retried.\nRequires FFmpeg."
+  },
+  {
+    "objectID": "projects/yt-video-annotator.html#quick-start",
+    "href": "projects/yt-video-annotator.html#quick-start",
+    "title": "YT Video Annotator",
+    "section": "Quick Start",
+    "text": "Quick Start\nFrom a clone of the repo:\npip install -e .\nrun_app\nOr try the Hugging Face Space."
+  },
+  {
+    "objectID": "projects/borderless.html",
+    "href": "projects/borderless.html",
+    "title": "borderless",
+    "section": "",
+    "text": "GitHub · Docs & Report Viewer · PyPI\nborderless is a local-first CLI that scores the evidence in a profile against US talent visa criteria (EB-1A, EB-1B, EB2-NIW, O-1A). It also covers 18 talent and skilled-migration pathways across 15 other countries, including the UK, Canada, Germany, France, Australia, the UAE, Singapore, and Japan.\nRatings are directional evidence signals, not legal advice."
+  },
+  {
+    "objectID": "projects/borderless.html#highlights",
+    "href": "projects/borderless.html#highlights",
+    "title": "borderless",
+    "section": "Highlights",
+    "text": "Highlights\n\nBuilt for coding agents: schema, validate --json, pathways --json, a repeatable --country flag, and a bundled SKILL.md.\n--review sends the results to an LLM for strategic feedback (OpenRouter by default, or Anthropic, OpenAI, or DeepSeek).\nborderless-report writes Markdown reports.\nThe static report viewer renders report.json in the browser with no backend."
+  },
+  {
+    "objectID": "projects/borderless.html#quick-start",
+    "href": "projects/borderless.html#quick-start",
+    "title": "borderless",
+    "section": "Quick Start",
+    "text": "Quick Start\nuvx borderless -p profile.yaml\nOr install it with pip install borderless."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "About this blog\nHello everyone, I am Deven. I am currently a PhD student at Indiana University Bloomington. I am a part of Dr. Zoran Tiganj’s Lab.\nBefore this, I was a Full Stack ML Developer at GQC, where I worked on a lot of interesting projects ranging from flood detection, flood segmentation, LLM finetuning and much more.\nDuring my Masters, I was at the University of Cincinnati, where I was a part of Dr. Ali Minai’s Complex Adaptive Systems Laboratory. My masters thesis can be found here"
   },
   {
     "objectID": "blog.html",
@@ -203,153 +329,6 @@
     "text": "When we train a model using fastai and export it using learn.export, you need to re-declare the functions that you had used to train the model.\nLet me show you what I mean by that,\nfrom fastai.vision.all import *\nset_seed(99, True)\npath = untar_data(URLs.PETS)/'images'\n\ndef label_func(x): return x[0].isupper()\n\ndls = ImageDataLoaders.from_name_func(\n    path, get_image_files(path), valid_pct=0.2,\n    label_func=label_func, item_tfms=Resize(224))\n\nlearn = vision_learner(dls, resnet34, metrics=error_rate)\nlearn.fine_tune(1)\nlearn.export('saved-model.pkl')\nHere, we are training a simple model for image classification and then exporting the saved model.\nNow, if you were to use this model in a different jupyter notebook or a py file using the load_learner function.\nfrom fastai.vision.all import *\nlearn = load_learner('saved-model.pkl')\nYou would get an error something like this…\n---------------------------------------------------------------------------\nAttributeError                            Traceback (most recent call last)\n&lt;ipython-input-3-c010bc50794d&gt; in &lt;module&gt;\n----&gt; 1 learn = load_learner('saved-model.pkl')\n\n3 frames\n/usr/local/lib/python3.7/dist-packages/torch/serialization.py in find_class(self, mod_name, name)\n   1040                     pass\n   1041             mod_name = load_module_mapping.get(mod_name, mod_name)\n-&gt; 1042             return super().find_class(mod_name, name)\n   1043\n   1044     # Load the data (which may in turn use `persistent_load` to load tensors)\n\nAttributeError: Custom classes or functions exported with your `Learner` not available in namespace.\\Re-declare/import before loading:\n    Can't get attribute 'label_func' on &lt;module '__main__'&gt;\nThis error is essentially saying that, before you load your model, the script (py file) or the notebook is looking for the function label_func.\nPreviously, I would just copy that whole function again from the previous file and paste it in my new file, something like this.\nfrom fastai.vision.all import *\ndef label_func(x): return x[0].isupper()\n\nlearn = load_learner('saved-model.pkl')\nBut, as it turns out, the load_learner is just looking for a reference to the label_func and not it’s entire definition. So, in theory, you could have your code look something like…\nfrom fastai.vision.all import *\n\n## notice the empty function declaration\ndef label_func(x): pass\n\nlearn = load_learner('saved-model.pkl')\nWith this declaration, your inference would work just fine and you won’t get any problems.\n\n\n\n\n\n\nNote\n\n\n\nUse this method only, when you wish to do inference with your model.  If you wish to re-train the model, you would need a new dataloader, label_func and the whole nine-yards.\n\n\nI hope this was helpful. Happy Learning. Cheers!"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About Me",
-    "section": "",
-    "text": "About this blog\nHello everyone, I am Deven. I am currently a PhD student at Indiana University Bloomington. I am a part of Dr. Zoran Tiganj’s Lab.\nBefore this, I was a Full Stack ML Developer at GQC, where I worked on a lot of interesting projects ranging from flood detection, flood segmentation, LLM finetuning and much more.\nDuring my Masters, I was at the University of Cincinnati, where I was a part of Dr. Ali Minai’s Complex Adaptive Systems Laboratory. My masters thesis can be found here"
-  },
-  {
-    "objectID": "publications/articles/mistry2025emergence.html",
-    "href": "publications/articles/mistry2025emergence.html",
-    "title": "Emergence of Episodic Memory in Transformers: Characterizing Changes in Temporal Structure of Attention Scores During Training",
-    "section": "",
-    "text": "Mistry, D. M., Bajaj, A., Aggarwal, Y., Maini, S. S., & Tiganj, Z. (2025). Emergence of Episodic Memory in Transformers: Characterizing Changes in Temporal Structure of Attention Scores During Training. In Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers) (pp. 8893–8911). Association for Computational Linguistics. https://doi.org/10.18653/v1/2025.naacl-long.448"
-  },
-  {
-    "objectID": "publications/articles/mistry2025emergence.html#citation-apa-7",
-    "href": "publications/articles/mistry2025emergence.html#citation-apa-7",
-    "title": "Emergence of Episodic Memory in Transformers: Characterizing Changes in Temporal Structure of Attention Scores During Training",
-    "section": "",
-    "text": "Mistry, D. M., Bajaj, A., Aggarwal, Y., Maini, S. S., & Tiganj, Z. (2025). Emergence of Episodic Memory in Transformers: Characterizing Changes in Temporal Structure of Attention Scores During Training. In Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers) (pp. 8893–8911). Association for Computational Linguistics. https://doi.org/10.18653/v1/2025.naacl-long.448"
-  },
-  {
-    "objectID": "publications/articles/mistry2025emergence.html#abstract",
-    "href": "publications/articles/mistry2025emergence.html#abstract",
-    "title": "Emergence of Episodic Memory in Transformers: Characterizing Changes in Temporal Structure of Attention Scores During Training",
-    "section": "Abstract",
-    "text": "Abstract\nWe investigate in-context temporal biases in attention heads and transformer outputs. Using cognitive science methodologies, we analyze attention scores and outputs of the GPT-2 models of varying sizes. Across attention heads, we observe effects characteristic of human episodic memory, including temporal contiguity, primacy and recency. Transformer outputs demonstrate a tendency toward in-context serial recall. Importantly, this effect is eliminated after the ablation of the induction heads, which are the driving force behind the contiguity effect. Our findings offer insights into how transformers organize information temporally during in-context learning, shedding light on their similarities and differences with human memory and learning."
-  },
-  {
-    "objectID": "publications/articles/seng2026sewer.html",
-    "href": "publications/articles/seng2026sewer.html",
-    "title": "Deep Learning Sewer Defects Detection: Comparison of Multilabel Utility-Specific Classification Models Based on Convolutional Neural Networks",
-    "section": "",
-    "text": "Seng, V., Lence, B. J., Kshirsagar, S., Mistry, D., & Saranguhewa, P. (2026). Deep Learning Sewer Defects Detection: Comparison of Multilabel Utility-Specific Classification Models Based on Convolutional Neural Networks. Journal of Infrastructure Systems, 32(3), 04026019. https://doi.org/10.1061/jitse4.iseng-2798"
-  },
-  {
-    "objectID": "publications/articles/seng2026sewer.html#citation-apa-7",
-    "href": "publications/articles/seng2026sewer.html#citation-apa-7",
-    "title": "Deep Learning Sewer Defects Detection: Comparison of Multilabel Utility-Specific Classification Models Based on Convolutional Neural Networks",
-    "section": "",
-    "text": "Seng, V., Lence, B. J., Kshirsagar, S., Mistry, D., & Saranguhewa, P. (2026). Deep Learning Sewer Defects Detection: Comparison of Multilabel Utility-Specific Classification Models Based on Convolutional Neural Networks. Journal of Infrastructure Systems, 32(3), 04026019. https://doi.org/10.1061/jitse4.iseng-2798"
-  },
-  {
-    "objectID": "publications/articles/seng2026sewer.html#abstract",
-    "href": "publications/articles/seng2026sewer.html#abstract",
-    "title": "Deep Learning Sewer Defects Detection: Comparison of Multilabel Utility-Specific Classification Models Based on Convolutional Neural Networks",
-    "section": "Abstract",
-    "text": "Abstract\nClosed-circuit television (CCTV) is widely employed for identifying sewer defects. This comparative study develops utility-specific multilabel classification models for three communities in Western Canada (Utilities A-C), based on convolutional neural networks (CNNs), for identifying multiple sewer defects in CCTV video images. The models are trained, validated, and tested with frames extracted from CCTV videos. They are tailored for the different characteristics of the individual utilities and explored to evaluate the benefit of transfer learning. For each utility, we examine three existing CNN backbone architectures, previously trained on the ImageNet data set: MobileNet V3 Large, ResNet50, and ResNet101; two model configurations: one-stage for which all defects and nondefects are classified in one model, and two-stage for which nondefects and defects are sorted first, and then all detected defects are classified; and two testing procedures: using random frames from all videos and using all frames from a subset of the videos set aside for testing purposes and resulting in twelve models per utility. The former testing procedure may be used to evaluate whether the model can perform quality assurance and quality control assessment of previously inspected videos and the latter to identify defects in images from unexamined videos. Performance evaluation of the models reveals that two-stage models result in the highest performance. For models validated using random frames from all videos, the ResNet models outperform MobileNet V3 Large, for which model accuracies for Utilities A, B, and C, are 0.95, 0.70, and 0.98, respectively. Models validated using frames from a subset of videos do not classify different defects well but distinguish between nondefective and defective images with accuracies higher than 0.50, the best being 0.80. Transfer learning applications show that models trained for utilities with larger data sets may be further fine-tuned and tested on data for utilities with smaller data sets, and the resulting models improve on models that were solely fine-tuned and tested using data for the smaller utilities."
-  },
-  {
-    "objectID": "publications/articles/mistry2023comparative.html",
-    "href": "publications/articles/mistry2023comparative.html",
-    "title": "A Comparative Study of Sentence Embedding Models for Assessing Semantic Variation",
-    "section": "",
-    "text": "Mistry, D. M., & Minai, A. A. (2023). A Comparative Study of Sentence Embedding Models for Assessing Semantic Variation. In Artificial Neural Networks and Machine Learning – ICANN 2023 (Lecture Notes in Computer Science, pp. 1–12). Springer. https://doi.org/10.1007/978-3-031-44204-9_1"
-  },
-  {
-    "objectID": "publications/articles/mistry2023comparative.html#citation-apa-7",
-    "href": "publications/articles/mistry2023comparative.html#citation-apa-7",
-    "title": "A Comparative Study of Sentence Embedding Models for Assessing Semantic Variation",
-    "section": "",
-    "text": "Mistry, D. M., & Minai, A. A. (2023). A Comparative Study of Sentence Embedding Models for Assessing Semantic Variation. In Artificial Neural Networks and Machine Learning – ICANN 2023 (Lecture Notes in Computer Science, pp. 1–12). Springer. https://doi.org/10.1007/978-3-031-44204-9_1"
-  },
-  {
-    "objectID": "publications/articles/mistry2023comparative.html#abstract",
-    "href": "publications/articles/mistry2023comparative.html#abstract",
-    "title": "A Comparative Study of Sentence Embedding Models for Assessing Semantic Variation",
-    "section": "Abstract",
-    "text": "Abstract\nAnalyzing the pattern of semantic variation in long real-world texts such as books or transcripts is interesting from the stylistic, cognitive, and linguistic perspectives. It is also useful for applications such as text segmentation, document summarization, and detection of semantic novelty. The recent emergence of several vector-space methods for sentence embedding has made such analysis feasible. However, this raises the issue of how consistent and meaningful the semantic representations produced by various methods are in themselves. In this paper, we compare several recent sentence embedding methods via time-series of semantic similarity between successive sentences and matrices of pairwise sentence similarity for multiple books of literature. In contrast to previous work using target tasks and curated datasets to compare sentence embedding methods, our approach provides an evaluation of the methods ‘in the wild’. We find that most of the sentence embedding methods considered do infer highly correlated patterns of semantic similarity in a given document, but show interesting differences."
-  },
-  {
-    "objectID": "til.html",
-    "href": "til.html",
-    "title": "Today I Learned (TIL)",
-    "section": "",
-    "text": "All 5\n      \n      python 2\n      \n      bash 1\n      \n      c 1\n      \n      cpp 1\n      \n      fastai 1\n      \n      linux 1\n      \n      pkl 1\n      \n      pytorch 1\n      \n      rust 1\n      \n      sqlite 1\n      \n      terminal 1\n      \n    \n     RSS\n  \n  \n  \n    2024 3\n    \n    \n    \n      \n      Nov 01\n      \n      \n        Locked SQLite DB\n      \n      \n        \n        python\n        \n        sqlite\n        \n      \n    \n    \n    \n    \n      \n      Oct 24\n      \n      \n        Viewing images in the terminal\n      \n      \n        \n        c\n        \n        cpp\n        \n      \n    \n    \n    \n    \n      \n      Mar 20\n      \n      \n        nohup and &\n      \n      \n        \n        linux\n        \n        bash\n        \n      \n    \n    \n  \n  \n  \n    2022 2\n    \n    \n    \n      \n      Nov 18\n      \n      \n        isinstance vs type and == vs is\n      \n      \n        \n        python\n        \n      \n    \n    \n    \n    \n      \n      Nov 15\n      \n      \n        Learning from pkl files\n      \n      \n        \n        pkl\n        \n        pytorch\n        \n      \n    \n    \n  \n  \n  \n\nNo matching items"
-  },
-  {
-    "objectID": "publications/articles/mistry2021systematic.html",
-    "href": "publications/articles/mistry2021systematic.html",
-    "title": "A Systematic Comparative Study of Sentence Embedding Methods Using Real-World Text Corpora",
-    "section": "",
-    "text": "Mistry, Deven Mahesh (2021). A Systematic Comparative Study of Sentence Embedding Methods Using Real-World Text Corpora. University of Cincinnati."
-  },
-  {
-    "objectID": "publications/articles/mistry2021systematic.html#citation-apa-7",
-    "href": "publications/articles/mistry2021systematic.html#citation-apa-7",
-    "title": "A Systematic Comparative Study of Sentence Embedding Methods Using Real-World Text Corpora",
-    "section": "",
-    "text": "Mistry, Deven Mahesh (2021). A Systematic Comparative Study of Sentence Embedding Methods Using Real-World Text Corpora. University of Cincinnati."
-  },
-  {
-    "objectID": "publications/articles/mistry2021systematic.html#abstract",
-    "href": "publications/articles/mistry2021systematic.html#abstract",
-    "title": "A Systematic Comparative Study of Sentence Embedding Methods Using Real-World Text Corpora",
-    "section": "Abstract",
-    "text": "Abstract\nMany natural language processing (NLP) tasks require the conversion of textual data to numeric representations. Vector-space representations are the most popular way to do this. Initial vector-space models were used to represent individual words, but several very complex language models have been developed recently that can generate vector-space representations of sentences, paragraphs, and even entire documents. These models use various deep learning architectures including simple RNNs, stacked LSTMs, and Transformers [54]. Typically, the models are evaluated on synthetic or carefully curated benchmark datasets such as GLUE [56], SQuAD [45], COCO [55], etc. and tasks such as sentiment analysis and text classification. However, it is often unclear whether performance on these controlled benchmarks can transfer to non-curated, real-world datasets with uncontrolled semantic noise and complex structure. The goals of this thesis are: 1) To develop a methodology for systematically comparing a representative set of sentence encoder models on real-world texts; and 2) To apply this methodology using several sizeable real-world texts to arrive at a definitive ranking of the methods. The methodology uses the pattern of semantic similarity between sentence pairs to obtain a representation of semantic structure for each document using each encoding method. These structures are then compared statistically, through visualization, and through manual scoring to assess the relative quality of the representations produced by each encoding method. An innovative aspect of this research is the use of multiple English language translations of the same text as a further cross-validation mechanism."
-  },
-  {
-    "objectID": "publications/articles/bajaj2025beyond.html",
-    "href": "publications/articles/bajaj2025beyond.html",
-    "title": "Beyond Semantics: How Temporal Biases Shape Retrieval in Transformer and State-Space Models",
-    "section": "",
-    "text": "Bajaj, A., Mistry, D. M., Maini, S. S., Aggarwal, Y., & Tiganj, Z. (2026). Beyond Semantics: How Temporal Biases Shape Retrieval in Transformer and State-Space Models. In Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers) (pp. 7562–7581). Association for Computational Linguistics. https://doi.org/10.18653/v1/2026.eacl-long.355\n\nAnooshka Bajaj and Deven Mahesh Mistry contributed equally to this work."
-  },
-  {
-    "objectID": "publications/articles/bajaj2025beyond.html#citation-apa-7",
-    "href": "publications/articles/bajaj2025beyond.html#citation-apa-7",
-    "title": "Beyond Semantics: How Temporal Biases Shape Retrieval in Transformer and State-Space Models",
-    "section": "",
-    "text": "Bajaj, A., Mistry, D. M., Maini, S. S., Aggarwal, Y., & Tiganj, Z. (2026). Beyond Semantics: How Temporal Biases Shape Retrieval in Transformer and State-Space Models. In Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers) (pp. 7562–7581). Association for Computational Linguistics. https://doi.org/10.18653/v1/2026.eacl-long.355\n\nAnooshka Bajaj and Deven Mahesh Mistry contributed equally to this work."
-  },
-  {
-    "objectID": "publications/articles/bajaj2025beyond.html#abstract",
-    "href": "publications/articles/bajaj2025beyond.html#abstract",
-    "title": "Beyond Semantics: How Temporal Biases Shape Retrieval in Transformer and State-Space Models",
-    "section": "Abstract",
-    "text": "Abstract\nIn-context learning depends not only on what appears in the prompt but also on when it appears. To isolate this temporal component from semantic confounds, we construct prompts with repeated anchor tokens and average the model’s predictions over hundreds of random permutations of the intervening context. This approach ensures that any observed position-dependent effects are driven purely by temporal structure rather than token identity or local semantics. Across four transformer LLMs and three state-space/recurrent models, we observe a robust serial recall signature: models allocate disproportionate probability mass to the tokens that previously followed the anchor, but the strength of this signal is modulated by serial position, yielding model-specific primacy/recency profiles. We then introduce an overlapping-episode probe in which only a short cue from one episode is re-presented; retrieval is reliably weakest for episodes embedded in the middle of the prompt, consistent with “lost-in-the-middle” behavior. Mechanistically, ablating high-induction-score attention heads in transformers reduces serial recall and episodic separation. For state-space models, ablating a small fraction of high-attribution channels produces analogous degradations, suggesting a sparse subspace supporting induction-style copying. Together, these results clarify how temporal biases shape retrieval across architectures and provide controlled probes for studying long-context behavior."
-  },
-  {
-    "objectID": "publications/articles/bajaj2026temporal.html",
-    "href": "publications/articles/bajaj2026temporal.html",
-    "title": "Temporal Dependencies in In-Context Learning: The Role of Induction Heads",
-    "section": "",
-    "text": "Bajaj, A., Mistry, D. M., Maini, S. S., Aggarwal, Y., Dickson, B., & Tiganj, Z. (2026). Temporal Dependencies in In-Context Learning: The Role of Induction Heads. arXiv preprint arXiv:2604.01094.\n\nAnooshka Bajaj, Deven Mahesh Mistry and Sahaj Singh Maini contributed equally to this work."
-  },
-  {
-    "objectID": "publications/articles/bajaj2026temporal.html#citation-apa-7",
-    "href": "publications/articles/bajaj2026temporal.html#citation-apa-7",
-    "title": "Temporal Dependencies in In-Context Learning: The Role of Induction Heads",
-    "section": "",
-    "text": "Bajaj, A., Mistry, D. M., Maini, S. S., Aggarwal, Y., Dickson, B., & Tiganj, Z. (2026). Temporal Dependencies in In-Context Learning: The Role of Induction Heads. arXiv preprint arXiv:2604.01094.\n\nAnooshka Bajaj, Deven Mahesh Mistry and Sahaj Singh Maini contributed equally to this work."
-  },
-  {
-    "objectID": "publications/articles/bajaj2026temporal.html#abstract",
-    "href": "publications/articles/bajaj2026temporal.html#abstract",
-    "title": "Temporal Dependencies in In-Context Learning: The Role of Induction Heads",
-    "section": "Abstract",
-    "text": "Abstract\nLarge language models (LLMs) exhibit strong in-context learning capabilities, but how they track and retrieve information from context remains underexplored. Drawing on the free recall paradigm in cognitive science (where participants recall list items in any order), we show that several open-source LLMs consistently display a serial-recall-like pattern, assigning peak probability to tokens that immediately follow a repeated token in the input sequence. Through systematic ablation experiments, we show that induction heads, specialized attention heads that attend to the token following a previous occurrence of the current token, play an important role in this phenomenon. Removing heads with a high induction score substantially reduces the +1 lag bias, whereas ablating random heads does not reproduce the same reduction. We also show that removing heads with high induction scores impairs the performance of models prompted to do serial recall using few-shot learning to a larger extent than removing random heads. Our findings highlight a mechanistically specific connection between induction heads and temporal context processing in transformers, suggesting that these heads are especially important for ordered retrieval and serial-recall-like behavior during in-context learning."
-  },
-  {
-    "objectID": "TIL/viewing-images-in-terminal.html",
-    "href": "TIL/viewing-images-in-terminal.html",
-    "title": "Viewing images in the terminal",
-    "section": "",
-    "text": "The ability to view images in a terminal is a very handy skill. I recently ran into this issue when I was working on a project which had over a million images on a network drive.\nThe problem became a complex one to solve as even running a mere ls command was not an option on the network drive.\nFiring up a jupyter notebook server everytime to view an image was not a feasible option. And there had to be a better way.\nUpon some searching I found some popular options\n\nfeh\nTerminalImageViewer (tiv)\nViu\n\nIn my use case, the best one which worked the best in my use case was viu because of its support for jpgs."
-  },
-  {
     "objectID": "TIL/nohup.html",
     "href": "TIL/nohup.html",
     "title": "nohup and &",
@@ -364,193 +343,18 @@
     "text": "Footnotes\n\n\nDigitalOcean↩︎\nStackOverFlow↩︎"
   },
   {
-    "objectID": "posts/autograder.html",
-    "href": "posts/autograder.html",
-    "title": "Autograder",
+    "objectID": "TIL/viewing-images-in-terminal.html",
+    "href": "TIL/viewing-images-in-terminal.html",
+    "title": "Viewing images in the terminal",
     "section": "",
-    "text": "Being a PhD student in the States usually implies that besides research, teaching (being a teaching assistant) and grading will also be a major part of your PhD workload.\nAs of Oct 2025, I am 3rd year PhD student where I’ve had to grade homeworks for various classes all the way from data structures, data analysis and even applied algorithms.\nAssignments can range from theoretical questions all the way to implementing them in code. In such scenarios, grading around 10-15 submissions is not an issue, but as the class size grows it significantly starts cutting into your research time and time that could be used to used to do actual research.\nHence, this blog was born out of a necessity to me trying to get back some time for myself.\n\n\n\n\n\n\nImportant\n\n\n\nThe autograder mentioned here is for grading code submissions! Questions which have hand written solutions (proofs, and other theory based questions) still need to graded manually."
+    "text": "The ability to view images in a terminal is a very handy skill. I recently ran into this issue when I was working on a project which had over a million images on a network drive.\nThe problem became a complex one to solve as even running a mere ls command was not an option on the network drive.\nFiring up a jupyter notebook server everytime to view an image was not a feasible option. And there had to be a better way.\nUpon some searching I found some popular options\n\nfeh\nTerminalImageViewer (tiv)\nViu\n\nIn my use case, the best one which worked the best in my use case was viu because of its support for jpgs."
   },
   {
-    "objectID": "posts/autograder.html#background",
-    "href": "posts/autograder.html#background",
-    "title": "Autograder",
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
     "section": "",
-    "text": "Being a PhD student in the States usually implies that besides research, teaching (being a teaching assistant) and grading will also be a major part of your PhD workload.\nAs of Oct 2025, I am 3rd year PhD student where I’ve had to grade homeworks for various classes all the way from data structures, data analysis and even applied algorithms.\nAssignments can range from theoretical questions all the way to implementing them in code. In such scenarios, grading around 10-15 submissions is not an issue, but as the class size grows it significantly starts cutting into your research time and time that could be used to used to do actual research.\nHence, this blog was born out of a necessity to me trying to get back some time for myself.\n\n\n\n\n\n\nImportant\n\n\n\nThe autograder mentioned here is for grading code submissions! Questions which have hand written solutions (proofs, and other theory based questions) still need to graded manually."
-  },
-  {
-    "objectID": "posts/autograder.html#prerequisites",
-    "href": "posts/autograder.html#prerequisites",
-    "title": "Autograder",
-    "section": "Prerequisites",
-    "text": "Prerequisites"
-  },
-  {
-    "objectID": "posts/autograder.html#setup",
-    "href": "posts/autograder.html#setup",
-    "title": "Autograder",
-    "section": "Setup",
-    "text": "Setup"
-  },
-  {
-    "objectID": "posts/2021-06-15-Cleaning text for NLP tasks.html",
-    "href": "posts/2021-06-15-Cleaning text for NLP tasks.html",
-    "title": "Cleaning text for NLP tasks",
-    "section": "",
-    "text": "I started working in the field of Natual Language Processing back in August 2020. I am no expert in this field but in the past few months that I have spent my time cleaning textual data from different sources, I did manage to learn a few things and I am here to share them. These tips/suggestions are coming from someone who has had no prior experience in NLP at all. I hope whoever is reading this gets to learn something out of it. With that being said, let’s get started!\n\n\n\nThere are a few simple parameters which people don’t often use while read txt files"
-  },
-  {
-    "objectID": "posts/2021-06-15-Cleaning text for NLP tasks.html#some-background",
-    "href": "posts/2021-06-15-Cleaning text for NLP tasks.html#some-background",
-    "title": "Cleaning text for NLP tasks",
-    "section": "",
-    "text": "I started working in the field of Natual Language Processing back in August 2020. I am no expert in this field but in the past few months that I have spent my time cleaning textual data from different sources, I did manage to learn a few things and I am here to share them. These tips/suggestions are coming from someone who has had no prior experience in NLP at all. I hope whoever is reading this gets to learn something out of it. With that being said, let’s get started!"
-  },
-  {
-    "objectID": "posts/2021-06-15-Cleaning text for NLP tasks.html#reading-txt-files",
-    "href": "posts/2021-06-15-Cleaning text for NLP tasks.html#reading-txt-files",
-    "title": "Cleaning text for NLP tasks",
-    "section": "",
-    "text": "There are a few simple parameters which people don’t often use while read txt files"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Deven’s blog",
-    "section": "",
-    "text": "3 posts\n    \n      \n        All topics\n        \n        autograder (1)\n        \n        ddp (1)\n        \n        github-actions (1)\n        \n        lemmatization (1)\n        \n        nltk (1)\n        \n        pytorch (1)\n        \n        regex (1)\n        \n        teaching (1)\n        \n        text preprocessing (1)\n        \n        tokenization (1)\n        \n      \n       RSS\n    \n  \n  \n    \n    \n    \n      2025\n      \n        \n          Autograder\n          \n          Oct 1 · 1 min\n          \n        \n        \n        \n        \n          \n          teaching\n          \n          github-actions\n          \n          autograder\n          \n        \n        \n      \n    \n    \n    \n    \n      2024\n      \n        \n          Experience with Distributed Training\n          \n          Apr 10 · 1 min\n          \n        \n        \n        \n        \n          \n          pytorch\n          \n          ddp\n          \n        \n        \n      \n    \n    \n    \n    \n      2021\n      \n        \n          Cleaning text for NLP tasks\n          \n          Jun 15 · 1 min\n          \n        \n        A simple guide for cleaning text\n        \n        \n          \n          text preprocessing\n          \n          tokenization\n          \n          lemmatization\n          \n          regex\n          \n          nltk\n          \n        \n        \n      \n    \n    \n  \n  \n\nNo matching items"
-  },
-  {
-    "objectID": "projects/clean-plot.html",
-    "href": "projects/clean-plot.html",
-    "title": "clean-plot",
-    "section": "",
-    "text": "GitHub · Docs · PyPI\nclean-plot is an nbdev library that cleans, tokenizes, and lemmatizes text into sentences for sentence encoders, then visualizes the embeddings and the text’s lexical structure. Related post: Cleaning text for NLP tasks."
-  },
-  {
-    "objectID": "projects/clean-plot.html#highlights",
-    "href": "projects/clean-plot.html#highlights",
-    "title": "clean-plot",
-    "section": "Highlights",
-    "text": "Highlights\n\nheatmaps and heatmaps_pkl plot self-similarity heatmaps.\nhistograms and lex_ts plot histograms and lexical time series.\nmake_pkl generates pickle files."
-  },
-  {
-    "objectID": "projects/clean-plot.html#quick-start",
-    "href": "projects/clean-plot.html#quick-start",
-    "title": "clean-plot",
-    "section": "Quick Start",
-    "text": "Quick Start\npip install clean-plot"
-  },
-  {
-    "objectID": "projects/article-to-kindle.html",
-    "href": "projects/article-to-kindle.html",
-    "title": "article-to-kindle",
-    "section": "",
-    "text": "GitHub · PyPI\narticle-to-kindle is a CLI that converts live web articles and archive.today snapshots into Kindle-ready EPUB 3 files with embedded images. It can also email the result straight to your Kindle."
-  },
-  {
-    "objectID": "projects/article-to-kindle.html#highlights",
-    "href": "projects/article-to-kindle.html#highlights",
-    "title": "article-to-kindle",
-    "section": "Highlights",
-    "text": "Highlights\n\nHandles archive.today throttling with persistent cookies, gentle pacing, and challenge detection (exit code 2 when blocked). --browser opens a visible Chromium window when needed (requires the [browser] extra).\nBuilds EPUB 3 packages with an NCX table of contents, a cover, normalized images, and a local stylesheet.\n--send emails the EPUB to a Kindle address over standard-library SMTP, configured through AK_* environment variables."
-  },
-  {
-    "objectID": "projects/article-to-kindle.html#quick-start",
-    "href": "projects/article-to-kindle.html#quick-start",
-    "title": "article-to-kindle",
-    "section": "Quick Start",
-    "text": "Quick Start\nuv tool install article-to-kindle\narticle-to-kindle convert &lt;url&gt;"
-  },
-  {
-    "objectID": "projects/autograder.html",
-    "href": "projects/autograder.html",
-    "title": "Autograder",
-    "section": "",
-    "text": "GitHub · Blog Post\nAutograder runs self-hosted GitHub Actions runners in Docker so coursework can be graded automatically on a GitHub Enterprise Server organization. The blog post covers the setup in more detail."
-  },
-  {
-    "objectID": "projects/autograder.html#highlights",
-    "href": "projects/autograder.html#highlights",
-    "title": "Autograder",
-    "section": "Highlights",
-    "text": "Highlights\n\nUbuntu 22.04 container with GitHub Actions runner 2.321.0.\nDocker Compose orchestrates multiple concurrent runners.\nentrypoint.sh handles runner registration and lifecycle.\nConfigured through a .env file (ORG_A, ORG_A_PAT, AUTH_TOKEN); runner names and the GHE host are set in docker-compose.yaml."
-  },
-  {
-    "objectID": "projects/autograder.html#quick-start",
-    "href": "projects/autograder.html#quick-start",
-    "title": "Autograder",
-    "section": "Quick Start",
-    "text": "Quick Start\nFrom a clone of the repo, configure .env and docker-compose.yaml, then run:\ndocker compose build && docker compose up -d"
-  },
-  {
-    "objectID": "projects/yt-video-annotator.html",
-    "href": "projects/yt-video-annotator.html",
-    "title": "YT Video Annotator",
-    "section": "",
-    "text": "GitHub · Live Demo\nYT Video Annotator is a Streamlit app that transcribes a YouTube video (fetched with yt-dlp) or an uploaded audio file locally with Whisper (pywhispercpp). You can then search the timestamped transcript and jump straight to the part of the video you care about."
-  },
-  {
-    "objectID": "projects/yt-video-annotator.html#highlights",
-    "href": "projects/yt-video-annotator.html#highlights",
-    "title": "YT Video Annotator",
-    "section": "Highlights",
-    "text": "Highlights\n\nClicking a search match or a timestamp seeks the player to that point.\nDownload the edited transcript or an SRT subtitle file.\nAudio and transcript caches are bounded, and failed downloads or transcriptions can be retried.\nRequires FFmpeg."
-  },
-  {
-    "objectID": "projects/yt-video-annotator.html#quick-start",
-    "href": "projects/yt-video-annotator.html#quick-start",
-    "title": "YT Video Annotator",
-    "section": "Quick Start",
-    "text": "Quick Start\nFrom a clone of the repo:\npip install -e .\nrun_app\nOr try the Hugging Face Space."
-  },
-  {
-    "objectID": "projects/writes-like-you.html",
-    "href": "projects/writes-like-you.html",
-    "title": "writes-like-you",
-    "section": "",
-    "text": "GitHub\nwrites-like-you fine-tunes a language model to match your writing style, using your own Notion writing archive as training data."
-  },
-  {
-    "objectID": "projects/writes-like-you.html#highlights",
-    "href": "projects/writes-like-you.html#highlights",
-    "title": "writes-like-you",
-    "section": "Highlights",
-    "text": "Highlights\n\nThe wlu CLI exports a Notion database to a CSV with one row per UTC date.\nThe export handles nested and paginated blocks, makes sequential rate-limited requests, and reports Notion API errors explicitly.\nThe fine-tuning notebook lives at nbs/finetune.ipynb.\nUses uv, make, and Python 3.13."
-  },
-  {
-    "objectID": "projects/writes-like-you.html#quick-start",
-    "href": "projects/writes-like-you.html#quick-start",
-    "title": "writes-like-you",
-    "section": "Quick Start",
-    "text": "Quick Start\nFrom a clone of the repo, set NOTION_TOKEN and NOTION_DATABASE_ID in .env, then run:\nmake sync && make run"
-  },
-  {
-    "objectID": "projects/bayaz.html",
-    "href": "projects/bayaz.html",
-    "title": "Bayāz",
-    "section": "",
-    "text": "GitHub · Website · PyPI\nBayāz (بیاض) is a notebook for Urdu and Persian ghazals, qawwali, and Bhakti verse. It keeps the full poem, the points where a singer changed or borrowed a line, and your own notes in one place. It runs as a local web app on your computer, backed by SQLite, with no account or API key."
-  },
-  {
-    "objectID": "projects/bayaz.html#highlights",
-    "href": "projects/bayaz.html#highlights",
-    "title": "Bayāz",
-    "section": "Highlights",
-    "text": "Highlights\n\nSeveral scripts side by side. Show Urdu alongside Devanagari, Roman transliteration, and English meanings. Select an underlined word to see its definition.\nPerformance order. For a mehfil (a musical gathering), switch between the order sung on stage and the order of the original poem.\nPhonetic search. Searches like der haram, दैर, or دیر و حرم find the same verse, which helps when you remember the sound but not the spelling.\nYouTube capture. With yt-dlp installed, it imports subtitles from a video, groups repeated lines in first-sung order, and keeps timestamps for saved lines.\nPoet attribution. Compares a saved entry with sourced credits in your notebook and a public Ajab Shahar catalogue. An optional archive search sends one selected line to Rekhta and Sufinama, plus Hindwi for Hindi.\nLocal data and exports. The library lives in ~/.local/share/bayaz/bayaz.db. Export a readable Markdown notebook or a JSONL archive you can restore. A bayaz CLI covers search, sync, stats, capture, and export, and a bundled SKILL.md lets coding agents install and start it."
-  },
-  {
-    "objectID": "projects/bayaz.html#quick-start",
-    "href": "projects/bayaz.html#quick-start",
-    "title": "Bayāz",
-    "section": "Quick Start",
-    "text": "Quick Start\nWith uv installed:\nuvx --python 3.14 bayaz start\nOr install it with uv tool install --python 3.14 bayaz or pip install bayaz.\nThen open http://127.0.0.1:8742/ and keep the terminal running. The first launch creates a notebook with 37 sample verses. Use serve instead of start to begin with an empty notebook."
-  },
-  {
-    "objectID": "projects/nbdev-oauth.html",
-    "href": "projects/nbdev-oauth.html",
-    "title": "nbdev-oauth",
-    "section": "",
-    "text": "GitHub\nAn experiment in hosting nbdev-generated documentation behind GitHub OAuth authentication, using oauth2-proxy on Render."
+    "text": "Selected tools\n    \n    Web apps\n    \n    Research & experiments\n    \n    Tools & libraries\n    \n  \n  \n  \n    Selected tools 6\n    \n    \n      unblunder 2026\n      Analyze your Chess.com or Lichess games locally with Stockfish and find the recurring mistakes that cost you the most.\n      \n      uvx unblunder start &lt;username&gt;\n      \n    \n    \n    \n      borderless 2026\n      A local-first CLI that scores profile evidence against US talent visa criteria and 18 pathways in 15 other countries.\n      \n      uvx borderless -p profile.yaml\n      \n    \n    \n    \n      unhoard 2026\n      Turn a Notion database of Twitter/X bookmarks into a daily review deck, a weekend digest, and a local MCP server.\n      \n      unhoard init\n      \n    \n    \n    \n      article-to-kindle 2026\n      Convert web articles and archive.today snapshots into Kindle-ready EPUB 3 files with embedded images.\n      \n      article-to-kindle convert &lt;url&gt;\n      \n    \n    \n    \n      watt-a-beat 2026\n      Turn live GPU utilization into a procedural drone and beat, with a Winamp-style floating widget.\n      \n      watt-a-beat --gui\n      \n    \n    \n    \n      GitHub Streak 2024\n      Track your current, previous, and longest GitHub contribution streaks from the terminal or Python.\n      \n      ghstreak --tui\n      \n    \n    \n  \n  \n  \n    Web apps 6\n    \n    \n      Bayāz 2026\n      A local poetry and listening notebook for Urdu and Persian ghazals, qawwali, and Bhakti verse.\n      \n    \n    \n    \n      viz-interest 2026\n      A small interactive chart of how compound interest grows over time.\n      \n    \n    \n    \n      ATS Resume Checker 2026\n      Score PDF and DOCX resumes for ATS compatibility with offline checks, agent-friendly JSON, or an optional LLM review.\n      \n    \n    \n    \n      Splitter 2026\n      A free-for-life Splitwise alternative in your browser: no ads, no signup, and no transaction limits.\n      \n    \n    \n    \n      llama.cpp Conversation Viewer 2025\n      Upload and read exported llama.cpp JSON conversations in a clean chat layout.\n      \n    \n    \n    \n      YT Video Annotator 2023\n      Transcribe YouTube videos or audio locally with Whisper, then search and jump through the timestamped transcript.\n      \n    \n    \n  \n  \n  \n    Research & experiments 4\n    \n    \n      Autograder 2026\n      Self-hosted, Dockerized GitHub Actions runners for grading coursework on GitHub Enterprise Server.\n      \n    \n    \n    \n      nbdev-oauth 2023\n      An experiment in hosting nbdev documentation behind GitHub OAuth.\n      \n    \n    \n    \n      writes-like-you 2022\n      Fine-tune a language model on your own Notion writing archive so it writes in your style.\n      \n    \n    \n    \n      Master's Thesis 2020\n      My master's thesis at the University of Cincinnati on semantic dynamics and how sentence encoders capture meaning in text.\n      \n    \n    \n  \n  \n  \n    Tools & libraries 2\n    \n    \n      talk-to-a-file 2024\n      A minimal CLI for asking Claude questions about a PDF from your terminal.\n      \n    \n    \n    \n      clean-plot 2021\n      An nbdev library for cleaning text into sentences for sentence encoders and visualizing the resulting embeddings.\n      \n    \n    \n  \n  \n\nNo matching items"
   },
   {
     "objectID": "projects/talk-to-a-file.html",
@@ -565,6 +369,13 @@
     "title": "talk-to-a-file",
     "section": "Quick Start",
     "text": "Quick Start\npip install talk-to-a-file\nexport ANTHROPIC_API_KEY=...\ntalk-to-a-file paper.pdf"
+  },
+  {
+    "objectID": "projects/masters-thesis.html",
+    "href": "projects/masters-thesis.html",
+    "title": "Master’s Thesis",
+    "section": "",
+    "text": "Thesis · Code\nFor my master’s thesis at the University of Cincinnati, done in Dr. Ali Minai’s Complex Adaptive Systems Laboratory, I studied semantic dynamics and how sentence encoders capture meaning in text. The repository holds the analysis notebooks, scripts, dataset references, and plots from the project."
   },
   {
     "objectID": "projects/splitter.html",
@@ -593,5 +404,194 @@
     "title": "Splitter",
     "section": "Quick Start",
     "text": "Quick Start\nOpen stilltrying.io/splitter, add your group members, and start logging expenses. Everything saves in your browser automatically—nothing to set up.\nTo sync across your devices, use a free GitHub account (no forking needed):\n\nCreate a private repository named splitter-data (checked with Add a README so it has a default branch).\nCreate a fine-grained access token scoped only to splitter-data (Contents: Read and write), then open ⚙️ on stilltrying.io/splitter, paste the token, enter &lt;your-username&gt;/splitter-data (and its default branch), and click Save & Connect.\n\nThe README has direct links and an optional self-hosting path.\nFor developers, to run the app locally from a clone of the repo:\nnpm ci && npm run dev"
+  },
+  {
+    "objectID": "projects/writes-like-you.html",
+    "href": "projects/writes-like-you.html",
+    "title": "writes-like-you",
+    "section": "",
+    "text": "GitHub\nwrites-like-you fine-tunes a language model to match your writing style, using your own Notion writing archive as training data."
+  },
+  {
+    "objectID": "projects/writes-like-you.html#highlights",
+    "href": "projects/writes-like-you.html#highlights",
+    "title": "writes-like-you",
+    "section": "Highlights",
+    "text": "Highlights\n\nThe wlu CLI exports a Notion database to a CSV with one row per UTC date.\nThe export handles nested and paginated blocks, makes sequential rate-limited requests, and reports Notion API errors explicitly.\nThe fine-tuning notebook lives at nbs/finetune.ipynb.\nUses uv, make, and Python 3.13."
+  },
+  {
+    "objectID": "projects/writes-like-you.html#quick-start",
+    "href": "projects/writes-like-you.html#quick-start",
+    "title": "writes-like-you",
+    "section": "Quick Start",
+    "text": "Quick Start\nFrom a clone of the repo, set NOTION_TOKEN and NOTION_DATABASE_ID in .env, then run:\nmake sync && make run"
+  },
+  {
+    "objectID": "projects/viz-interest.html",
+    "href": "projects/viz-interest.html",
+    "title": "viz-interest",
+    "section": "",
+    "text": "GitHub · Live Demo\nA single-page chart in plain JavaScript and Canvas for exploring how compound interest grows. Adjust the principal, one or more annual rates, the number of years, and the compounding frequency to compare the curves."
+  },
+  {
+    "objectID": "projects/bayaz.html",
+    "href": "projects/bayaz.html",
+    "title": "Bayāz",
+    "section": "",
+    "text": "GitHub · Website · PyPI\nBayāz (بیاض) is a notebook for Urdu and Persian ghazals, qawwali, and Bhakti verse. It keeps the full poem, the points where a singer changed or borrowed a line, and your own notes in one place. It runs as a local web app on your computer, backed by SQLite, with no account or API key."
+  },
+  {
+    "objectID": "projects/bayaz.html#highlights",
+    "href": "projects/bayaz.html#highlights",
+    "title": "Bayāz",
+    "section": "Highlights",
+    "text": "Highlights\n\nSeveral scripts side by side. Show Urdu alongside Devanagari, Roman transliteration, and English meanings. Select an underlined word to see its definition.\nPerformance order. For a mehfil (a musical gathering), switch between the order sung on stage and the order of the original poem.\nPhonetic search. Searches like der haram, दैर, or دیر و حرم find the same verse, which helps when you remember the sound but not the spelling.\nYouTube capture. With yt-dlp installed, it imports subtitles from a video, groups repeated lines in first-sung order, and keeps timestamps for saved lines.\nPoet attribution. Compares a saved entry with sourced credits in your notebook and a public Ajab Shahar catalogue. An optional archive search sends one selected line to Rekhta and Sufinama, plus Hindwi for Hindi.\nLocal data and exports. The library lives in ~/.local/share/bayaz/bayaz.db. Export a readable Markdown notebook or a JSONL archive you can restore. A bayaz CLI covers search, sync, stats, capture, and export, and a bundled SKILL.md lets coding agents install and start it."
+  },
+  {
+    "objectID": "projects/bayaz.html#quick-start",
+    "href": "projects/bayaz.html#quick-start",
+    "title": "Bayāz",
+    "section": "Quick Start",
+    "text": "Quick Start\nWith uv installed:\nuvx --python 3.14 bayaz start\nOr install it with uv tool install --python 3.14 bayaz or pip install bayaz.\nThen open http://127.0.0.1:8742/ and keep the terminal running. The first launch creates a notebook with 37 sample verses. Use serve instead of start to begin with an empty notebook."
+  },
+  {
+    "objectID": "projects/llamacpp-conversation-viewer.html",
+    "href": "projects/llamacpp-conversation-viewer.html",
+    "title": "llama.cpp Conversation Viewer",
+    "section": "",
+    "text": "GitHub · Live Space\nA Streamlit app for uploading exported llama.cpp JSON conversations and reading them in a clean chat layout, with sidebar search and filtering. It is deployed as a Docker Hugging Face Space."
+  },
+  {
+    "objectID": "projects/article-to-kindle.html",
+    "href": "projects/article-to-kindle.html",
+    "title": "article-to-kindle",
+    "section": "",
+    "text": "GitHub · PyPI\narticle-to-kindle is a CLI that converts live web articles and archive.today snapshots into Kindle-ready EPUB 3 files with embedded images. It can also email the result straight to your Kindle."
+  },
+  {
+    "objectID": "projects/article-to-kindle.html#highlights",
+    "href": "projects/article-to-kindle.html#highlights",
+    "title": "article-to-kindle",
+    "section": "Highlights",
+    "text": "Highlights\n\nHandles archive.today throttling with persistent cookies, gentle pacing, and challenge detection (exit code 2 when blocked). --browser opens a visible Chromium window when needed (requires the [browser] extra).\nBuilds EPUB 3 packages with an NCX table of contents, a cover, normalized images, and a local stylesheet.\n--send emails the EPUB to a Kindle address over standard-library SMTP, configured through AK_* environment variables."
+  },
+  {
+    "objectID": "projects/article-to-kindle.html#quick-start",
+    "href": "projects/article-to-kindle.html#quick-start",
+    "title": "article-to-kindle",
+    "section": "Quick Start",
+    "text": "Quick Start\nuv tool install article-to-kindle\narticle-to-kindle convert &lt;url&gt;"
+  },
+  {
+    "objectID": "projects/ats-resume-checker.html",
+    "href": "projects/ats-resume-checker.html",
+    "title": "ATS Resume Checker",
+    "section": "",
+    "text": "GitHub · Web App\nATS Resume Checker scores a PDF or DOCX resume for applicant tracking system (ATS) compatibility. By default it runs offline heuristic checks. It can also emit structured JSON for coding agents, or call an LLM to review and rewrite the resume."
+  },
+  {
+    "objectID": "projects/ats-resume-checker.html#highlights",
+    "href": "projects/ats-resume-checker.html#highlights",
+    "title": "ATS Resume Checker",
+    "section": "Highlights",
+    "text": "Highlights\n\nSeven weighted checks add up to a score out of 100: contact info, standard sections, action verbs, quantified results, length, formatting, and skills.\nThe web app runs entirely in the browser. Your resume never leaves your device unless you run the optional AI review with your own API key.\n--json --include-text and a bundled SKILL.md let coding agents run a fix-and-rescore loop.\n--llm openai|anthropic|auto adds an LLM review and rewrite on top of the heuristic score."
+  },
+  {
+    "objectID": "projects/ats-resume-checker.html#quick-start",
+    "href": "projects/ats-resume-checker.html#quick-start",
+    "title": "ATS Resume Checker",
+    "section": "Quick Start",
+    "text": "Quick Start\nuvx --from git+https://github.com/deven367/ats-resume-checker ats-check resume.pdf\nThis project is not published on PyPI (the ats-resume-checker package there is unrelated); install it from GitHub as shown above, or use the web app."
+  },
+  {
+    "objectID": "posts/2021-06-15-Cleaning text for NLP tasks.html",
+    "href": "posts/2021-06-15-Cleaning text for NLP tasks.html",
+    "title": "Cleaning text for NLP tasks",
+    "section": "",
+    "text": "I started working in the field of Natual Language Processing back in August 2020. I am no expert in this field but in the past few months that I have spent my time cleaning textual data from different sources, I did manage to learn a few things and I am here to share them. These tips/suggestions are coming from someone who has had no prior experience in NLP at all. I hope whoever is reading this gets to learn something out of it. With that being said, let’s get started!\n\n\n\nThere are a few simple parameters which people don’t often use while read txt files"
+  },
+  {
+    "objectID": "posts/2021-06-15-Cleaning text for NLP tasks.html#some-background",
+    "href": "posts/2021-06-15-Cleaning text for NLP tasks.html#some-background",
+    "title": "Cleaning text for NLP tasks",
+    "section": "",
+    "text": "I started working in the field of Natual Language Processing back in August 2020. I am no expert in this field but in the past few months that I have spent my time cleaning textual data from different sources, I did manage to learn a few things and I am here to share them. These tips/suggestions are coming from someone who has had no prior experience in NLP at all. I hope whoever is reading this gets to learn something out of it. With that being said, let’s get started!"
+  },
+  {
+    "objectID": "posts/2021-06-15-Cleaning text for NLP tasks.html#reading-txt-files",
+    "href": "posts/2021-06-15-Cleaning text for NLP tasks.html#reading-txt-files",
+    "title": "Cleaning text for NLP tasks",
+    "section": "",
+    "text": "There are a few simple parameters which people don’t often use while read txt files"
+  },
+  {
+    "objectID": "publications/articles/mistry2021systematic.html",
+    "href": "publications/articles/mistry2021systematic.html",
+    "title": "A Systematic Comparative Study of Sentence Embedding Methods Using Real-World Text Corpora",
+    "section": "",
+    "text": "Mistry, Deven Mahesh (2021). A Systematic Comparative Study of Sentence Embedding Methods Using Real-World Text Corpora. University of Cincinnati."
+  },
+  {
+    "objectID": "publications/articles/mistry2021systematic.html#citation-apa-7",
+    "href": "publications/articles/mistry2021systematic.html#citation-apa-7",
+    "title": "A Systematic Comparative Study of Sentence Embedding Methods Using Real-World Text Corpora",
+    "section": "",
+    "text": "Mistry, Deven Mahesh (2021). A Systematic Comparative Study of Sentence Embedding Methods Using Real-World Text Corpora. University of Cincinnati."
+  },
+  {
+    "objectID": "publications/articles/mistry2021systematic.html#abstract",
+    "href": "publications/articles/mistry2021systematic.html#abstract",
+    "title": "A Systematic Comparative Study of Sentence Embedding Methods Using Real-World Text Corpora",
+    "section": "Abstract",
+    "text": "Abstract\nMany natural language processing (NLP) tasks require the conversion of textual data to numeric representations. Vector-space representations are the most popular way to do this. Initial vector-space models were used to represent individual words, but several very complex language models have been developed recently that can generate vector-space representations of sentences, paragraphs, and even entire documents. These models use various deep learning architectures including simple RNNs, stacked LSTMs, and Transformers [54]. Typically, the models are evaluated on synthetic or carefully curated benchmark datasets such as GLUE [56], SQuAD [45], COCO [55], etc. and tasks such as sentiment analysis and text classification. However, it is often unclear whether performance on these controlled benchmarks can transfer to non-curated, real-world datasets with uncontrolled semantic noise and complex structure. The goals of this thesis are: 1) To develop a methodology for systematically comparing a representative set of sentence encoder models on real-world texts; and 2) To apply this methodology using several sizeable real-world texts to arrive at a definitive ranking of the methods. The methodology uses the pattern of semantic similarity between sentence pairs to obtain a representation of semantic structure for each document using each encoding method. These structures are then compared statistically, through visualization, and through manual scoring to assess the relative quality of the representations produced by each encoding method. An innovative aspect of this research is the use of multiple English language translations of the same text as a further cross-validation mechanism."
+  },
+  {
+    "objectID": "publications/articles/mistry2025emergence.html",
+    "href": "publications/articles/mistry2025emergence.html",
+    "title": "Emergence of Episodic Memory in Transformers: Characterizing Changes in Temporal Structure of Attention Scores During Training",
+    "section": "",
+    "text": "Mistry, D. M., Bajaj, A., Aggarwal, Y., Maini, S. S., & Tiganj, Z. (2025). Emergence of Episodic Memory in Transformers: Characterizing Changes in Temporal Structure of Attention Scores During Training. In Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers) (pp. 8893–8911). Association for Computational Linguistics. https://doi.org/10.18653/v1/2025.naacl-long.448"
+  },
+  {
+    "objectID": "publications/articles/mistry2025emergence.html#citation-apa-7",
+    "href": "publications/articles/mistry2025emergence.html#citation-apa-7",
+    "title": "Emergence of Episodic Memory in Transformers: Characterizing Changes in Temporal Structure of Attention Scores During Training",
+    "section": "",
+    "text": "Mistry, D. M., Bajaj, A., Aggarwal, Y., Maini, S. S., & Tiganj, Z. (2025). Emergence of Episodic Memory in Transformers: Characterizing Changes in Temporal Structure of Attention Scores During Training. In Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers) (pp. 8893–8911). Association for Computational Linguistics. https://doi.org/10.18653/v1/2025.naacl-long.448"
+  },
+  {
+    "objectID": "publications/articles/mistry2025emergence.html#abstract",
+    "href": "publications/articles/mistry2025emergence.html#abstract",
+    "title": "Emergence of Episodic Memory in Transformers: Characterizing Changes in Temporal Structure of Attention Scores During Training",
+    "section": "Abstract",
+    "text": "Abstract\nWe investigate in-context temporal biases in attention heads and transformer outputs. Using cognitive science methodologies, we analyze attention scores and outputs of the GPT-2 models of varying sizes. Across attention heads, we observe effects characteristic of human episodic memory, including temporal contiguity, primacy and recency. Transformer outputs demonstrate a tendency toward in-context serial recall. Importantly, this effect is eliminated after the ablation of the induction heads, which are the driving force behind the contiguity effect. Our findings offer insights into how transformers organize information temporally during in-context learning, shedding light on their similarities and differences with human memory and learning."
+  },
+  {
+    "objectID": "publications/articles/bajaj2025beyond.html",
+    "href": "publications/articles/bajaj2025beyond.html",
+    "title": "Beyond Semantics: How Temporal Biases Shape Retrieval in Transformer and State-Space Models",
+    "section": "",
+    "text": "Bajaj, A., Mistry, D. M., Maini, S. S., Aggarwal, Y., & Tiganj, Z. (2026). Beyond Semantics: How Temporal Biases Shape Retrieval in Transformer and State-Space Models. In Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers) (pp. 7562–7581). Association for Computational Linguistics. https://doi.org/10.18653/v1/2026.eacl-long.355\n\nAnooshka Bajaj and Deven Mahesh Mistry contributed equally to this work."
+  },
+  {
+    "objectID": "publications/articles/bajaj2025beyond.html#citation-apa-7",
+    "href": "publications/articles/bajaj2025beyond.html#citation-apa-7",
+    "title": "Beyond Semantics: How Temporal Biases Shape Retrieval in Transformer and State-Space Models",
+    "section": "",
+    "text": "Bajaj, A., Mistry, D. M., Maini, S. S., Aggarwal, Y., & Tiganj, Z. (2026). Beyond Semantics: How Temporal Biases Shape Retrieval in Transformer and State-Space Models. In Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers) (pp. 7562–7581). Association for Computational Linguistics. https://doi.org/10.18653/v1/2026.eacl-long.355\n\nAnooshka Bajaj and Deven Mahesh Mistry contributed equally to this work."
+  },
+  {
+    "objectID": "publications/articles/bajaj2025beyond.html#abstract",
+    "href": "publications/articles/bajaj2025beyond.html#abstract",
+    "title": "Beyond Semantics: How Temporal Biases Shape Retrieval in Transformer and State-Space Models",
+    "section": "Abstract",
+    "text": "Abstract\nIn-context learning depends not only on what appears in the prompt but also on when it appears. To isolate this temporal component from semantic confounds, we construct prompts with repeated anchor tokens and average the model’s predictions over hundreds of random permutations of the intervening context. This approach ensures that any observed position-dependent effects are driven purely by temporal structure rather than token identity or local semantics. Across four transformer LLMs and three state-space/recurrent models, we observe a robust serial recall signature: models allocate disproportionate probability mass to the tokens that previously followed the anchor, but the strength of this signal is modulated by serial position, yielding model-specific primacy/recency profiles. We then introduce an overlapping-episode probe in which only a short cue from one episode is re-presented; retrieval is reliably weakest for episodes embedded in the middle of the prompt, consistent with “lost-in-the-middle” behavior. Mechanistically, ablating high-induction-score attention heads in transformers reduces serial recall and episodic separation. For state-space models, ablating a small fraction of high-attribution channels produces analogous degradations, suggesting a sparse subspace supporting induction-style copying. Together, these results clarify how temporal biases shape retrieval across architectures and provide controlled probes for studying long-context behavior."
+  },
+  {
+    "objectID": "til.html",
+    "href": "til.html",
+    "title": "Today I Learned (TIL)",
+    "section": "",
+    "text": "All 5\n      \n      python 2\n      \n      bash 1\n      \n      c 1\n      \n      cpp 1\n      \n      fastai 1\n      \n      linux 1\n      \n      pkl 1\n      \n      pytorch 1\n      \n      rust 1\n      \n      sqlite 1\n      \n      terminal 1\n      \n    \n     RSS\n  \n  \n  \n    2024 3\n    \n    \n    \n      \n      Nov 01\n      \n      \n        Locked SQLite DB\n      \n      \n        \n        python\n        \n        sqlite\n        \n      \n    \n    \n    \n    \n      \n      Oct 24\n      \n      \n        Viewing images in the terminal\n      \n      \n        \n        c\n        \n        cpp\n        \n      \n    \n    \n    \n    \n      \n      Mar 20\n      \n      \n        nohup and &\n      \n      \n        \n        linux\n        \n        bash\n        \n      \n    \n    \n  \n  \n  \n    2022 2\n    \n    \n    \n      \n      Nov 18\n      \n      \n        isinstance vs type and == vs is\n      \n      \n        \n        python\n        \n      \n    \n    \n    \n    \n      \n      Nov 15\n      \n      \n        Learning from pkl files\n      \n      \n        \n        pkl\n        \n        pytorch\n        \n      \n    \n    \n  \n  \n  \n\nNo matching items"
   }
 ]
