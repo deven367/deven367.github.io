@@ -14,5 +14,12 @@ Disallow: /
 User-agent: anthropic-ai
 Disallow: /
 
+# Block Common Crawl to prevent downstream dataset ingestion
+User-agent: CCBot
+Disallow: /
+
 User-agent: *
 Allow: /
+
+Sitemap: https://stilltrying.io/sitemap.xml
+
