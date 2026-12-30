@@ -1,16 +1,20 @@
 ---
 title: "Today I Learned (TIL)"
 listing:
+  id: til
   contents: TIL
   sort: "date desc"
-  type: table
-  categories: true
-  sort-ui: [date, title, categories]
-  filter-ui: true
+  date-format: "YYYY-MM-DD"
+  template: ejs/til.ejs
+  sort-ui: false
+  filter-ui: false
   feed: true
-  fields: [date, title, categories]
 
-page-layout: full
+anchor-sections: false
 title-block-banner: true
 ---
+
+::: {#til}
+:::
+
 <a rel="me" href="https://sigmoid.social/@isaac_flath"></a>
