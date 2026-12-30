@@ -114,7 +114,8 @@
 #listing-blog .node-card:hover { border-color: var(--hairline); }
 #listing-blog .node-top { display: flex; align-items: baseline; justify-content: space-between; gap: .6rem; }
 #listing-blog h3 { font-size: 1.05rem; line-height: 1.35; }
-#listing-blog time { font: .75rem var(--bs-font-monospace); color: var(--bs-secondary-color); white-space: nowrap; }
+#listing-blog time,
+#listing-blog .meta { font: .75rem var(--bs-font-monospace); color: var(--bs-secondary-color); white-space: nowrap; }
 #listing-blog .node-card p:empty,
 #listing-til .desc:empty { display: none; }
 #listing-blog .node-card p { margin: .25rem 0 0; font-size: .88rem; line-height: 1.45; color: var(--bs-secondary-color); }
