@@ -7,7 +7,7 @@ kind: Web apps
 categories: [python, zotero, fsrs, sqlite, reading, web-app, agents]
 ---
 
-[GitHub](https://github.com/deven367/marginalia) · [Website](https://stilltrying.io/marginalia/)
+[GitHub](https://github.com/deven367/marginalia) · [Website](https://stilltrying.io/marginalia/) · [PyPI](https://pypi.org/project/zotero-marginalia/)
 
 Marginalia reads your Zotero library strictly read-only, turns margin questions and color-coded highlights into a structured reading-gaps diagnosis, and quizzes you with a local FSRS spaced-repetition trainer.
 
@@ -20,10 +20,10 @@ Marginalia reads your Zotero library strictly read-only, turns margin questions 
 
 ## Quick Start
 
-Install from GitHub with [uv](https://docs.astral.sh/uv/getting-started/installation/) (note: `marginalia` on PyPI is an unrelated package):
+Install from PyPI with [uv](https://docs.astral.sh/uv/getting-started/installation/) (or `pip install zotero-marginalia`):
 
 ```bash
-uv tool install git+https://github.com/deven367/marginalia
+uv tool install zotero-marginalia
 mkdir -p ~/marginalia-data && cd ~/marginalia-data
 
 export ZOTERO_API_KEY="..."   # read-only key
@@ -31,3 +31,5 @@ marginalia sync
 marginalia report --no-llm
 marginalia serve              # http://127.0.0.1:8781/
 ```
+
+Or run one-off commands without installing via `uvx zotero-marginalia <command>`.
