@@ -402,7 +402,7 @@ gtag('config', 'G-W16WSWL8WW', { 'anonymize_ip': true});
 
 
 
-<p><a href="https://github.com/deven367/marginalia">GitHub</a> · <a href="https://stilltrying.io/marginalia/">Website</a></p>
+<p><a href="https://github.com/deven367/marginalia">GitHub</a> · <a href="https://stilltrying.io/marginalia/">Website</a> · <a href="https://pypi.org/project/zotero-marginalia/">PyPI</a></p>
 <p>Marginalia reads your Zotero library strictly read-only, turns margin questions and color-coded highlights into a structured reading-gaps diagnosis, and quizzes you with a local FSRS spaced-repetition trainer.</p>
 <section id="highlights" class="level2">
 <h2 class="anchored" data-anchor-id="highlights">Highlights</h2>
@@ -415,14 +415,15 @@ gtag('config', 'G-W16WSWL8WW', { 'anonymize_ip': true});
 </section>
 <section id="quick-start" class="level2">
 <h2 class="anchored" data-anchor-id="quick-start">Quick Start</h2>
-<p>Install from GitHub with <a href="https://docs.astral.sh/uv/getting-started/installation/">uv</a> (note: <code>marginalia</code> on PyPI is an unrelated package):</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> tool install git+https://github.com/deven367/marginalia</span>
+<p>Install from PyPI with <a href="https://docs.astral.sh/uv/getting-started/installation/">uv</a> (or <code>pip install zotero-marginalia</code>):</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> tool install zotero-marginalia</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">mkdir</span> <span class="at">-p</span> ~/marginalia-data <span class="kw">&amp;&amp;</span> <span class="bu">cd</span> ~/marginalia-data</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="bu">export</span> <span class="va">ZOTERO_API_KEY</span><span class="op">=</span><span class="st">"..."</span>   <span class="co"># read-only key</span></span>
 <span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="ex">marginalia</span> sync</span>
 <span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="ex">marginalia</span> report <span class="at">--no-llm</span></span>
 <span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="ex">marginalia</span> serve              <span class="co"># http://127.0.0.1:8781/</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Or run one-off commands without installing via <code>uvx zotero-marginalia &lt;command&gt;</code>.</p>
 
 
 </section>

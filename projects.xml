@@ -22,7 +22,7 @@
 
 
 
-<p><a href="https://github.com/deven367/marginalia">GitHub</a> · <a href="https://stilltrying.io/marginalia/">Website</a></p>
+<p><a href="https://github.com/deven367/marginalia">GitHub</a> · <a href="https://stilltrying.io/marginalia/">Website</a> · <a href="https://pypi.org/project/zotero-marginalia/">PyPI</a></p>
 <p>Marginalia reads your Zotero library strictly read-only, turns margin questions and color-coded highlights into a structured reading-gaps diagnosis, and quizzes you with a local FSRS spaced-repetition trainer.</p>
 <section id="highlights" class="level2">
 <h2 class="anchored" data-anchor-id="highlights">Highlights</h2>
@@ -35,10 +35,10 @@
 </section>
 <section id="quick-start" class="level2">
 <h2 class="anchored" data-anchor-id="quick-start">Quick Start</h2>
-<p>Install from GitHub with <a href="https://docs.astral.sh/uv/getting-started/installation/">uv</a> (note: <code>marginalia</code> on PyPI is an unrelated package):</p>
+<p>Install from PyPI with <a href="https://docs.astral.sh/uv/getting-started/installation/">uv</a> (or <code>pip install zotero-marginalia</code>):</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><span class="ex" style="color: null;
 background-color: null;
-font-style: inherit;">uv</span> tool install git+https://github.com/deven367/marginalia</span>
+font-style: inherit;">uv</span> tool install zotero-marginalia</span>
 <span id="cb1-2"><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">mkdir</span> <span class="at" style="color: #657422;
@@ -74,6 +74,7 @@ background-color: null;
 font-style: inherit;">marginalia</span> serve              <span class="co" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;"># http://127.0.0.1:8781/</span></span></code></pre></div></div>
+<p>Or run one-off commands without installing via <code>uvx zotero-marginalia &lt;command&gt;</code>.</p>
 
 
 </section>

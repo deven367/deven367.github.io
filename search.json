@@ -165,7 +165,7 @@
     "href": "projects/marginalia.html",
     "title": "Marginalia",
     "section": "",
-    "text": "GitHub · Website\nMarginalia reads your Zotero library strictly read-only, turns margin questions and color-coded highlights into a structured reading-gaps diagnosis, and quizzes you with a local FSRS spaced-repetition trainer."
+    "text": "GitHub · Website · PyPI\nMarginalia reads your Zotero library strictly read-only, turns margin questions and color-coded highlights into a structured reading-gaps diagnosis, and quizzes you with a local FSRS spaced-repetition trainer."
   },
   {
     "objectID": "projects/marginalia.html#highlights",
@@ -179,7 +179,7 @@
     "href": "projects/marginalia.html#quick-start",
     "title": "Marginalia",
     "section": "Quick Start",
-    "text": "Quick Start\nInstall from GitHub with uv (note: marginalia on PyPI is an unrelated package):\nuv tool install git+https://github.com/deven367/marginalia\nmkdir -p ~/marginalia-data && cd ~/marginalia-data\n\nexport ZOTERO_API_KEY=\"...\"   # read-only key\nmarginalia sync\nmarginalia report --no-llm\nmarginalia serve              # http://127.0.0.1:8781/"
+    "text": "Quick Start\nInstall from PyPI with uv (or pip install zotero-marginalia):\nuv tool install zotero-marginalia\nmkdir -p ~/marginalia-data && cd ~/marginalia-data\n\nexport ZOTERO_API_KEY=\"...\"   # read-only key\nmarginalia sync\nmarginalia report --no-llm\nmarginalia serve              # http://127.0.0.1:8781/\nOr run one-off commands without installing via uvx zotero-marginalia &lt;command&gt;."
   },
   {
     "objectID": "projects/unblunder.html",
