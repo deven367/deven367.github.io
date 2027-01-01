@@ -10,7 +10,85 @@
 <atom:link href="https://stilltrying.io/projects.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.11.10</generator>
-<lastBuildDate>Sun, 13 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Marginalia</title>
+  <dc:creator>Deven Mistry</dc:creator>
+  <link>https://stilltrying.io/projects/marginalia.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+<p><a href="https://github.com/deven367/marginalia">GitHub</a> · <a href="https://stilltrying.io/marginalia/">Website</a></p>
+<p>Marginalia reads your Zotero library strictly read-only, turns margin questions and color-coded highlights into a structured reading-gaps diagnosis, and quizzes you with a local FSRS spaced-repetition trainer.</p>
+<section id="highlights" class="level2">
+<h2 class="anchored" data-anchor-id="highlights">Highlights</h2>
+<ul>
+<li><strong>Color-coded Zotero triage.</strong> Yellow highlights feed the defense sampler, red and orange highlights (plus any comment with <code>?</code> or lookup cues) become open loops, and green highlights become an experiment queue.</li>
+<li><strong>Paper-grounded open loops.</strong> In LLM mode (OpenRouter or local <code>llama.cpp</code>), Marginalia extracts surrounding PDF pages and drafts a reference answer only when it can verify a supporting quote; <code>--no-llm</code> runs deterministic heuristics with no LLM API calls.</li>
+<li><strong>Local FSRS active-defense trainer.</strong> <code>marginalia serve</code> opens a Manuscript Folio web app on <code>127.0.0.1:8781</code> with Daily Drill, Gaps &amp; Loops, Experiment Queue, and Triage &amp; Hygiene views, plus a live <code>/api/insights</code> JSON endpoint for Glance widgets.</li>
+<li><strong>Agent-ready setup.</strong> A bundled <code>SKILL.md</code> lets Claude Code, Codex, or other coding agents install, sync, generate reports, and launch the trainer in one line.</li>
+</ul>
+</section>
+<section id="quick-start" class="level2">
+<h2 class="anchored" data-anchor-id="quick-start">Quick Start</h2>
+<p>Install from GitHub with <a href="https://docs.astral.sh/uv/getting-started/installation/">uv</a> (note: <code>marginalia</code> on PyPI is an unrelated package):</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">uv</span> tool install git+https://github.com/deven367/marginalia</span>
+<span id="cb1-2"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">mkdir</span> <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">-p</span> ~/marginalia-data <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">&amp;&amp;</span> <span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">cd</span> ~/marginalia-data</span>
+<span id="cb1-3"></span>
+<span id="cb1-4"><span class="bu" style="color: null;
+background-color: null;
+font-style: inherit;">export</span> <span class="va" style="color: #111111;
+background-color: null;
+font-style: inherit;">ZOTERO_API_KEY</span><span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span><span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"..."</span>   <span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># read-only key</span></span>
+<span id="cb1-5"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">marginalia</span> sync</span>
+<span id="cb1-6"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">marginalia</span> report <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">--no-llm</span></span>
+<span id="cb1-7"><span class="ex" style="color: null;
+background-color: null;
+font-style: inherit;">marginalia</span> serve              <span class="co" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;"># http://127.0.0.1:8781/</span></span></code></pre></div></div>
+
+
+</section>
+
+ ]]></description>
+  <category>python</category>
+  <category>zotero</category>
+  <category>fsrs</category>
+  <category>sqlite</category>
+  <category>reading</category>
+  <category>web-app</category>
+  <category>agents</category>
+  <guid>https://stilltrying.io/projects/marginalia.html</guid>
+  <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+</item>
 <item>
   <title>unblunder</title>
   <dc:creator>Deven Mistry</dc:creator>
